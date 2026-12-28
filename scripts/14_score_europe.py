@@ -18,8 +18,8 @@ SEL = {"hot": ("tmax_all", False), "cold": ("tmin_all", True), "windy": ("wmax4"
 def daily_fc(m):
     f = pd.read_csv(f"{fcd}/fc_{m}.csv", parse_dates=["init"])
     f = f.drop_duplicates(["init", "step", "var"])
-    if m == "graphcast":  # NOAA replaced these GraphCast-GFS files with AIGFS development output in Mar 2026
-        f = f[~f.init.between("2025-12-19", "2026-02-28")]
+    if m == "graphcast":  # the GraphCast-GFS bucket holds AIGFS output from Dec 19, 2025 on (see README)
+        f = f[f.init < "2025-12-19"]
     sids = [c for c in f.columns[5:] if c in keep]
     f = f.copy(); f["valid"] = f.init + pd.to_timedelta(f.step, "h"); f["lead"] = f.step // 24
     f["date"] = f.valid.dt.floor("D"); f["hh"] = f.valid.dt.hour

@@ -683,74 +683,74 @@ UIL,-0.579,aifs,ifs,windy,47.937,-124.563,QUILLAYUTE STATE
 VTN,0.538,aifs,ifs,windy,42.857,-100.549,VALENTINE
 WAL,-0.698,aifs,ifs,windy,37.941,-75.463,WALLOPS ISLAND STN
 YKM,-0.633,aifs,ifs,windy,46.568,-120.544,YAKIMA AIR TERMINAL
-AAF,-0.601,graphcast,gfs,hot,29.728,-85.027,APALACHICOLA MUNI (ASOS)
+AAF,-0.665,graphcast,gfs,hot,29.728,-85.027,APALACHICOLA MUNI (ASOS)
 AAT,-1.106,graphcast,gfs,hot,41.491,-120.564,ALTURAS (WAS O00)
-ABE,-0.96,graphcast,gfs,hot,40.651,-75.449,ALLENTOWN-BETHLEHEM
-ABI,-0.735,graphcast,gfs,hot,32.411,-99.682,Abilene
-ABQ,0.705,graphcast,gfs,hot,35.042,-106.616,ALBUQUERQUE INTL
-ABR,-0.633,graphcast,gfs,hot,45.45,-98.42,ABERDEEN
-ACT,-0.852,graphcast,gfs,hot,31.618,-97.228,Waco
+ABE,-0.858,graphcast,gfs,hot,40.651,-75.449,ALLENTOWN-BETHLEHEM
+ABI,0.177,graphcast,gfs,hot,32.411,-99.682,Abilene
+ABQ,0.316,graphcast,gfs,hot,35.042,-106.616,ALBUQUERQUE INTL
+ABR,-0.585,graphcast,gfs,hot,45.45,-98.42,ABERDEEN
+ACT,-0.929,graphcast,gfs,hot,31.618,-97.228,Waco
 AGC,-1.966,graphcast,gfs,hot,40.355,-79.922,PITTSBURGH/ALLEGHEN
-AIA,-0.638,graphcast,gfs,hot,42.057,-102.8,ALLIANCE
+AIA,-0.925,graphcast,gfs,hot,42.057,-102.8,ALLIANCE
 AKR,0.094,graphcast,gfs,hot,41.038,-81.467,Akron
-ALS,0.248,graphcast,gfs,hot,37.439,-105.861,ALAMOSA MUNI(AWOS)
-ALW,0.18,graphcast,gfs,hot,46.095,-118.289,WALLA WALLA RGN
-AMA,0.247,graphcast,gfs,hot,35.219,-101.706,Amarillo - Rick Husband Intl
-ANJ,-1.553,graphcast,gfs,hot,46.479,-84.368,SAULT STE MARIE
+ALS,0.238,graphcast,gfs,hot,37.439,-105.861,ALAMOSA MUNI(AWOS)
+ALW,-0.097,graphcast,gfs,hot,46.095,-118.289,WALLA WALLA RGN
+AMA,0.406,graphcast,gfs,hot,35.219,-101.706,Amarillo - Rick Husband Intl
+ANJ,-1.566,graphcast,gfs,hot,46.479,-84.368,SAULT STE MARIE
 ANW,-0.794,graphcast,gfs,hot,42.579,-99.993,AINSWORTH MUNICI
-ARG,-2.1,graphcast,gfs,hot,36.125,-90.925,WALNUT RIDGE (AWOS)
+ARG,-1.899,graphcast,gfs,hot,36.125,-90.925,WALNUT RIDGE (AWOS)
 ATY,0.135,graphcast,gfs,hot,44.914,-97.155,WATERTOWN
-AXN,0.511,graphcast,gfs,hot,45.866,-95.395,ALEXANDRIA
-BAM,-0.114,graphcast,gfs,hot,40.599,-116.874,Battle Mountain
-BFF,-0.517,graphcast,gfs,hot,41.874,-103.596,SCOTTSBLUFF
-BFL,-1.663,graphcast,gfs,hot,35.434,-119.054,BAKERSFIELD/MEADOWS
-BGR,-1.658,graphcast,gfs,hot,44.807,-68.828,BANGOR INTL ARPT
-BIL,0.291,graphcast,gfs,hot,45.807,-108.542,BILLINGS/LOGAN INTL
-BIS,-1.009,graphcast,gfs,hot,46.773,-100.746,BISMARCK
-BJI,0.39,graphcast,gfs,hot,47.509,-94.934,BEMIDJI
+AXN,0.903,graphcast,gfs,hot,45.866,-95.395,ALEXANDRIA
+BAM,-0.453,graphcast,gfs,hot,40.599,-116.874,Battle Mountain
+BFF,-0.396,graphcast,gfs,hot,41.874,-103.596,SCOTTSBLUFF
+BFL,-1.707,graphcast,gfs,hot,35.434,-119.054,BAKERSFIELD/MEADOWS
+BGR,-1.645,graphcast,gfs,hot,44.807,-68.828,BANGOR INTL ARPT
+BIL,0.288,graphcast,gfs,hot,45.807,-108.542,BILLINGS/LOGAN INTL
+BIS,-0.993,graphcast,gfs,hot,46.773,-100.746,BISMARCK
+BJI,0.416,graphcast,gfs,hot,47.509,-94.934,BEMIDJI
 BKE,0.125,graphcast,gfs,hot,44.837,-117.809,BAKER MUNICIPAL
-BLH,-0.044,graphcast,gfs,hot,33.619,-114.717,BLYTHE AIRPORT
+BLH,0.168,graphcast,gfs,hot,33.619,-114.717,BLYTHE AIRPORT
 BLI,1.698,graphcast,gfs,hot,48.793,-122.538,BELLINGHAM INTL
-BLU,-0.763,graphcast,gfs,hot,39.275,-120.71,Blue Canyon - Nyack
-BNA,-2.906,graphcast,gfs,hot,36.119,-86.689,NASHVILLE METRO
-BNO,-0.027,graphcast,gfs,hot,43.595,-118.956,BURNS MUNI (AMO
-BOI,0.175,graphcast,gfs,hot,43.567,-116.241,BOISE MUNICIPAL
+BLU,-0.847,graphcast,gfs,hot,39.275,-120.71,Blue Canyon - Nyack
+BNA,-2.691,graphcast,gfs,hot,36.119,-86.689,NASHVILLE METRO
+BNO,-0.266,graphcast,gfs,hot,43.595,-118.956,BURNS MUNI (AMO
+BOI,0.253,graphcast,gfs,hot,43.567,-116.241,BOISE MUNICIPAL
 BOS,-1.358,graphcast,gfs,hot,42.361,-71.01,BOSTON/LOGAN INTL
-BPI,-0.008,graphcast,gfs,hot,42.585,-110.111,Big Piney - Marbleton
-BRO,-0.028,graphcast,gfs,hot,25.915,-97.423,BROWNSVILLE INTL
-BTM,0.633,graphcast,gfs,hot,45.955,-112.498,BUTTE/BERT MOONEY
-BTR,-0.573,graphcast,gfs,hot,30.537,-91.147,BATON ROUGE/RYAN
+BPI,-0.146,graphcast,gfs,hot,42.585,-110.111,Big Piney - Marbleton
+BRO,0.392,graphcast,gfs,hot,25.915,-97.423,BROWNSVILLE INTL
+BTM,0.483,graphcast,gfs,hot,45.955,-112.498,BUTTE/BERT MOONEY
+BTR,-0.597,graphcast,gfs,hot,30.537,-91.147,BATON ROUGE/RYAN
 BTV,-1.627,graphcast,gfs,hot,44.47,-73.15,BURLINGTON INTL
 BUF,-1.173,graphcast,gfs,hot,42.941,-78.736,BUFFALO INTL ARPT
-BZN,0.81,graphcast,gfs,hot,45.788,-111.161,BOZEMAN/GALLATIN
+BZN,0.205,graphcast,gfs,hot,45.788,-111.161,BOZEMAN/GALLATIN
 CAO,0.222,graphcast,gfs,hot,36.449,-103.154,Clayton
 CBM,-2.319,graphcast,gfs,hot,33.644,-88.444,COLUMBUS AFB
-CDC,-1.224,graphcast,gfs,hot,37.7,-113.1,CEDAR CITY MUNI
-CEC,-0.896,graphcast,gfs,hot,41.784,-124.238,Crescent City
+CDC,-1.154,graphcast,gfs,hot,37.7,-113.1,CEDAR CITY MUNI
+CEC,-0.921,graphcast,gfs,hot,41.784,-124.238,Crescent City
 CEF,-0.718,graphcast,gfs,hot,42.194,-72.535,CHICOPEE/WESTOVER
 CHA,0.266,graphcast,gfs,hot,35.035,-85.204,CHATTANOOGA/LOVELL
-CMX,-2.356,graphcast,gfs,hot,47.168,-88.489,HANCOCK
-COS,0.211,graphcast,gfs,hot,38.806,-104.701,COLORADO SPRINGS
-CPR,0.252,graphcast,gfs,hot,42.908,-106.464,CASPER/NATRONA INTL
-CPW,-1.337,graphcast,gfs,hot,37.45,-106.8,WOLF CREEK PASS (CDOT)
-CQX,-0.935,graphcast,gfs,hot,41.688,-69.993,CHATHAM MUNI ARPT
-CRP,-0.423,graphcast,gfs,hot,27.773,-97.513,CORPUS CHRISTI INTL
+CMX,-2.888,graphcast,gfs,hot,47.168,-88.489,HANCOCK
+COS,0.192,graphcast,gfs,hot,38.806,-104.701,COLORADO SPRINGS
+CPR,0.189,graphcast,gfs,hot,42.908,-106.464,CASPER/NATRONA INTL
+CPW,-1.347,graphcast,gfs,hot,37.45,-106.8,WOLF CREEK PASS (CDOT)
+CQX,-1.007,graphcast,gfs,hot,41.688,-69.993,CHATHAM MUNI ARPT
+CRP,-0.492,graphcast,gfs,hot,27.773,-97.513,CORPUS CHRISTI INTL
 CTB,-0.064,graphcast,gfs,hot,48.608,-112.376,CUT BANK (AWOS)
-CVS,0.737,graphcast,gfs,hot,34.383,-103.322,CANNON AFB/CLOVIS
+CVS,0.259,graphcast,gfs,hot,34.383,-103.322,CANNON AFB/CLOVIS
 CXY,-1.482,graphcast,gfs,hot,40.217,-76.852,HARRISBURG/CAPITAL
-DAG,-0.666,graphcast,gfs,hot,34.854,-116.786,BARSTOW-DAGGETT
-DAL,-0.279,graphcast,gfs,hot,32.847,-96.852,DALLAS/LOVE FIELD
-DCA,-1.336,graphcast,gfs,hot,38.847,-77.035,WASHINGTON/NATIONAL
-DDC,0.15,graphcast,gfs,hot,37.763,-99.965,Dodge City
-DET,0.976,graphcast,gfs,hot,42.409,-83.01,DETROIT/CITY AIR
-DGW,-0.287,graphcast,gfs,hot,42.797,-105.386,DOUGLAS/CONVERSE COUNTY AIRPORT
-DIK,-1.235,graphcast,gfs,hot,46.797,-102.802,DICKINSON
-DLF,-0.406,graphcast,gfs,hot,29.36,-100.778,LAUGHLIN AFB
-DLH,-0.591,graphcast,gfs,hot,46.842,-92.194,DULUTH
+DAG,-0.703,graphcast,gfs,hot,34.854,-116.786,BARSTOW-DAGGETT
+DAL,0.002,graphcast,gfs,hot,32.847,-96.852,DALLAS/LOVE FIELD
+DCA,-2.314,graphcast,gfs,hot,38.847,-77.035,WASHINGTON/NATIONAL
+DDC,-0.426,graphcast,gfs,hot,37.763,-99.965,Dodge City
+DET,1.129,graphcast,gfs,hot,42.409,-83.01,DETROIT/CITY AIR
+DGW,-0.359,graphcast,gfs,hot,42.797,-105.386,DOUGLAS/CONVERSE COUNTY AIRPORT
+DIK,-1.015,graphcast,gfs,hot,46.797,-102.802,DICKINSON
+DLF,-0.425,graphcast,gfs,hot,29.36,-100.778,LAUGHLIN AFB
+DLH,-0.056,graphcast,gfs,hot,46.842,-92.194,DULUTH
 DRA,-1.038,graphcast,gfs,hot,36.621,-116.028,MERCURY/DESERT ROCK
 DSM,-1.679,graphcast,gfs,hot,41.534,-93.653,Des Moines
-DVL,-0.353,graphcast,gfs,hot,48.115,-98.908,DEVILS_LAKE
-EAU,-0.392,graphcast,gfs,hot,44.866,-91.484,EAU CLAIRE
+DVL,-0.287,graphcast,gfs,hot,48.115,-98.908,DEVILS_LAKE
+EAU,0.348,graphcast,gfs,hot,44.866,-91.484,EAU CLAIRE
 EED,-0.203,graphcast,gfs,hot,34.766,-114.623,NEEDLES AIRPORT
 EGE,0.776,graphcast,gfs,hot,39.643,-106.918,EAGLE CO. REGIONAL
 EKO,0.575,graphcast,gfs,hot,40.824,-115.786,ELKO
@@ -758,138 +758,138 @@ ELM,-0.845,graphcast,gfs,hot,42.157,-76.899,Elmira / Corning
 ELP,0.42,graphcast,gfs,hot,31.811,-106.376,EL PASO INTL ARPT
 ELY,-0.354,graphcast,gfs,hot,39.295,-114.845,ELY/YELLAND FLD
 END,-1.777,graphcast,gfs,hot,36.339,-97.916,VANCE AFB/ENID
-ERI,-0.257,graphcast,gfs,hot,42.08,-80.18,ERIE INTL AIRPORT
-ESC,-0.288,graphcast,gfs,hot,45.723,-87.094,ESCANABA
-EVV,-2.765,graphcast,gfs,hot,38.044,-87.52,EVANSVILLE
-FAR,0.603,graphcast,gfs,hot,46.925,-96.811,FARGO
+ERI,-0.159,graphcast,gfs,hot,42.08,-80.18,ERIE INTL AIRPORT
+ESC,-0.081,graphcast,gfs,hot,45.723,-87.094,ESCANABA
+EVV,-3.053,graphcast,gfs,hot,38.044,-87.52,EVANSVILLE
+FAR,0.606,graphcast,gfs,hot,46.925,-96.811,FARGO
 FHU,-0.203,graphcast,gfs,hot,31.588,-110.344,FORT HUACHUCA/LIBBY
-FMN,1.015,graphcast,gfs,hot,36.744,-108.229,FARMINGTON REGIONAL
-FMY,0.316,graphcast,gfs,hot,26.585,-81.861,FORT MYERS/PAGE FLD
+FMN,0.813,graphcast,gfs,hot,36.744,-108.229,FARMINGTON REGIONAL
+FMY,0.243,graphcast,gfs,hot,26.585,-81.861,FORT MYERS/PAGE FLD
 FRI,-3.087,graphcast,gfs,hot,39.053,-96.764,Fort Riley
-FRM,-0.353,graphcast,gfs,hot,43.644,-94.416,FAIRMONT MUNI
-FSD,0.999,graphcast,gfs,hot,43.577,-96.754,SIOUX FALLS
+FRM,-0.272,graphcast,gfs,hot,43.644,-94.416,FAIRMONT MUNI
+FSD,0.962,graphcast,gfs,hot,43.577,-96.754,SIOUX FALLS
 FTK,-1.953,graphcast,gfs,hot,37.907,-85.972,FORT KNOX/GODMAN
-FWA,-1.171,graphcast,gfs,hot,40.972,-85.206,Fort Wayne
+FWA,-1.109,graphcast,gfs,hot,40.972,-85.206,Fort Wayne
 GCC,-0.779,graphcast,gfs,hot,44.349,-105.539,Gillette
 GCK,-0.646,graphcast,gfs,hot,37.928,-100.724,GARDEN_CITY
-GEG,0.098,graphcast,gfs,hot,47.622,-117.528,SPOKANE INTL ARPT
-GGW,0.773,graphcast,gfs,hot,48.214,-106.621,GLASGOW INTL ARPT
+GEG,-0.007,graphcast,gfs,hot,47.622,-117.528,SPOKANE INTL ARPT
+GGW,0.301,graphcast,gfs,hot,48.214,-106.621,GLASGOW INTL ARPT
 GJT,0.133,graphcast,gfs,hot,39.134,-108.54,GRAND JUNCTION
-GLD,-0.411,graphcast,gfs,hot,39.367,-101.693,GOODLAND
-GLH,-2.037,graphcast,gfs,hot,33.483,-90.986,GREENVILLE MUNI
-GNV,0.23,graphcast,gfs,hot,29.692,-82.276,GAINESVILLE RGNL
+GLD,0.076,graphcast,gfs,hot,39.367,-101.693,GOODLAND
+GLH,-1.696,graphcast,gfs,hot,33.483,-90.986,GREENVILLE MUNI
+GNV,-0.37,graphcast,gfs,hot,29.692,-82.276,GAINESVILLE RGNL
 GPI,-0.455,graphcast,gfs,hot,48.304,-114.264,KALISPELL
-GPT,-0.318,graphcast,gfs,hot,30.407,-89.07,GULFPORT-BILOXI
+GPT,-0.256,graphcast,gfs,hot,30.407,-89.07,GULFPORT-BILOXI
 GRB,0.969,graphcast,gfs,hot,44.479,-88.137,Ashwaubenon
-GRI,-1.57,graphcast,gfs,hot,40.968,-98.31,GRAND ISLAND
+GRI,-1.316,graphcast,gfs,hot,40.968,-98.31,GRAND ISLAND
 GSO,-1.519,graphcast,gfs,hot,36.098,-79.944,GREENSBORO/PIEDMONT_(ASOS)
 GTB,-0.834,graphcast,gfs,hot,44.056,-75.72,FORT DRUM/WHEELER
-GUP,0.441,graphcast,gfs,hot,35.511,-108.789,GALLUP MUNI/CLARKE
-HLN,0.667,graphcast,gfs,hot,46.606,-111.964,HELENA REGIONAL
-HMN,0.573,graphcast,gfs,hot,32.852,-106.108,HOLLOMAN AFB
-HOU,0.116,graphcast,gfs,hot,29.638,-95.282,HOUSTON/WILL HOBBY
-HRO,-2.852,graphcast,gfs,hot,36.262,-93.155,HARRISON/BOONE CO.
-HUL,-0.419,graphcast,gfs,hot,46.123,-67.792,HOULTON INTL ARPT
-HVE,-0.13,graphcast,gfs,hot,38.418,-110.704,Hanksville
+GUP,0.383,graphcast,gfs,hot,35.511,-108.789,GALLUP MUNI/CLARKE
+HLN,-0.107,graphcast,gfs,hot,46.606,-111.964,HELENA REGIONAL
+HMN,0.175,graphcast,gfs,hot,32.852,-106.108,HOLLOMAN AFB
+HOU,-0.343,graphcast,gfs,hot,29.638,-95.282,HOUSTON/WILL HOBBY
+HRO,-2.739,graphcast,gfs,hot,36.262,-93.155,HARRISON/BOONE CO.
+HUL,-1.106,graphcast,gfs,hot,46.123,-67.792,HOULTON INTL ARPT
+HVE,-0.49,graphcast,gfs,hot,38.418,-110.704,Hanksville
 HVR,1.306,graphcast,gfs,hot,48.543,-109.763,Havre
-ILM,-1.129,graphcast,gfs,hot,34.27,-77.9,Wilmington Intl
-INL,-0.31,graphcast,gfs,hot,48.56,-93.396,International Falls
-INW,-0.413,graphcast,gfs,hot,35.022,-110.722,WINSLOW (AUT)
+ILM,-1.103,graphcast,gfs,hot,34.27,-77.9,Wilmington Intl
+INL,-0.328,graphcast,gfs,hot,48.56,-93.396,International Falls
+INW,-0.377,graphcast,gfs,hot,35.022,-110.722,WINSLOW (AUT)
 IWD,-1.402,graphcast,gfs,hot,46.528,-90.131,IRONWOOD
-JDN,1.165,graphcast,gfs,hot,47.326,-106.948,JORDAN (RAMOS)
-JMS,0.004,graphcast,gfs,hot,46.93,-98.68,JAMESTOWN
-JXN,0.723,graphcast,gfs,hot,42.26,-84.459,JACKSON/REYNOLDS
-LAR,-0.175,graphcast,gfs,hot,41.312,-105.675,LARAMIE/GEN. BREES
-LBB,0.19,graphcast,gfs,hot,33.664,-101.823,LUBBOCK INTL ARPT
+JDN,0.924,graphcast,gfs,hot,47.326,-106.948,JORDAN (RAMOS)
+JMS,0.3,graphcast,gfs,hot,46.93,-98.68,JAMESTOWN
+JXN,0.259,graphcast,gfs,hot,42.26,-84.459,JACKSON/REYNOLDS
+LAR,-0.247,graphcast,gfs,hot,41.312,-105.675,LARAMIE/GEN. BREES
+LBB,-0.167,graphcast,gfs,hot,33.664,-101.823,LUBBOCK INTL ARPT
 LBF,-0.171,graphcast,gfs,hot,41.122,-100.669,North Platte
 LCK,-1.473,graphcast,gfs,hot,39.814,-82.928,RICKENBACKER ANG
-LFI,-0.345,graphcast,gfs,hot,37.083,-76.36,LANGLEY AFB/HAMPTON
-LGA,-1.103,graphcast,gfs,hot,40.779,-73.88,New York/LaGuardia
-LGB,0.225,graphcast,gfs,hot,33.812,-118.147,LONG BEACH AIRPORT
-LIT,-2.362,graphcast,gfs,hot,34.727,-92.236,LITTLE ROCK/ADAMS
-LLJ,0.501,graphcast,gfs,hot,44.523,-114.215,Challis
-LMT,-0.858,graphcast,gfs,hot,42.147,-121.724,KLAMATH FALLS/KINGS
-LND,-0.132,graphcast,gfs,hot,42.815,-108.73,LANDER/HUNT FIELD
-LNK,-2.409,graphcast,gfs,hot,40.831,-96.763,Lincoln
+LFI,-0.054,graphcast,gfs,hot,37.083,-76.36,LANGLEY AFB/HAMPTON
+LGA,-1.236,graphcast,gfs,hot,40.779,-73.88,New York/LaGuardia
+LGB,-0.013,graphcast,gfs,hot,33.812,-118.147,LONG BEACH AIRPORT
+LIT,-2.777,graphcast,gfs,hot,34.727,-92.236,LITTLE ROCK/ADAMS
+LLJ,0.43,graphcast,gfs,hot,44.523,-114.215,Challis
+LMT,-0.896,graphcast,gfs,hot,42.147,-121.724,KLAMATH FALLS/KINGS
+LND,-0.542,graphcast,gfs,hot,42.815,-108.73,LANDER/HUNT FIELD
+LNK,-2.504,graphcast,gfs,hot,40.831,-96.763,Lincoln
 LOL,0.082,graphcast,gfs,hot,40.068,-118.57,Lovelock / Derby Field
-LRD,0.183,graphcast,gfs,hot,27.544,-99.462,LAREDO INTL AIRPORT
-LSE,0.575,graphcast,gfs,hot,43.879,-91.253,La Crosse
-LSF,-1.131,graphcast,gfs,hot,32.337,-84.991,FORT BENNING
+LRD,0.105,graphcast,gfs,hot,27.544,-99.462,LAREDO INTL AIRPORT
+LSE,0.423,graphcast,gfs,hot,43.879,-91.253,La Crosse
+LSF,-1.569,graphcast,gfs,hot,32.337,-84.991,FORT BENNING
 LSV,0.325,graphcast,gfs,hot,36.236,-115.034,NELLIS AFB
-LUK,-2.291,graphcast,gfs,hot,39.103,-84.419,CINCINNAT/LUNKEN
-LVS,0.478,graphcast,gfs,hot,35.654,-105.142,LAS VEGAS MUNICIPAL
-MAF,0.927,graphcast,gfs,hot,31.947,-102.208,Midland Intl
-MCN,-2.342,graphcast,gfs,hot,32.693,-83.649,MACON/LEWIS WILSON
-MCW,-0.891,graphcast,gfs,hot,43.154,-93.326,MASON CITY
-MDW,-0.87,graphcast,gfs,hot,41.786,-87.752,CHICAGO
+LUK,-2.458,graphcast,gfs,hot,39.103,-84.419,CINCINNAT/LUNKEN
+LVS,0.448,graphcast,gfs,hot,35.654,-105.142,LAS VEGAS MUNICIPAL
+MAF,0.704,graphcast,gfs,hot,31.947,-102.208,Midland Intl
+MCN,-2.178,graphcast,gfs,hot,32.693,-83.649,MACON/LEWIS WILSON
+MCW,-1.008,graphcast,gfs,hot,43.154,-93.326,MASON CITY
+MDW,-0.916,graphcast,gfs,hot,41.786,-87.752,CHICAGO
 MEM,-3.574,graphcast,gfs,hot,35.061,-89.985,MEMPHIS INTL ARPT
-MIA,-0.363,graphcast,gfs,hot,25.788,-80.317,MIAMI INTL AIRPORT
-MKC,-2.278,graphcast,gfs,hot,39.123,-94.593,KANSAS CITY/DNTN
-MKE,-1.113,graphcast,gfs,hot,42.947,-87.897,MILWAUKEE
+MIA,-0.262,graphcast,gfs,hot,25.788,-80.317,MIAMI INTL AIRPORT
+MKC,-2.133,graphcast,gfs,hot,39.123,-94.593,KANSAS CITY/DNTN
+MKE,-0.396,graphcast,gfs,hot,42.947,-87.897,MILWAUKEE
 MKO,-2.445,graphcast,gfs,hot,35.657,-95.361,MUSKOGEE/DAVIS FLD
-MLB,0.891,graphcast,gfs,hot,28.103,-80.645,Melbourne Orlando Intl
-MLF,-0.513,graphcast,gfs,hot,38.427,-113.012,MILFORD MUNICIPAL
-MLI,-1.341,graphcast,gfs,hot,41.448,-90.508,Moline
+MLB,0.943,graphcast,gfs,hot,28.103,-80.645,Melbourne Orlando Intl
+MLF,-0.715,graphcast,gfs,hot,38.427,-113.012,MILFORD MUNICIPAL
+MLI,-0.725,graphcast,gfs,hot,41.448,-90.508,Moline
 MLS,-0.1,graphcast,gfs,hot,46.428,-105.886,MILES CITY
 MLU,-2.523,graphcast,gfs,hot,32.511,-92.038,MONROE REGIONAL
-MOT,-0.588,graphcast,gfs,hot,48.259,-101.28,MINOT_INTL
+MOT,-0.531,graphcast,gfs,hot,48.259,-101.28,MINOT_INTL
 MQI,-0.13,graphcast,gfs,hot,35.919,-75.696,MANTEO/DARE_CO_RGNL
-MRC,-1.555,graphcast,gfs,hot,35.554,-87.179,Columbia
-MSN,-0.487,graphcast,gfs,hot,43.141,-89.345,MADISON
+MRC,-1.567,graphcast,gfs,hot,35.554,-87.179,Columbia
+MSN,-0.603,graphcast,gfs,hot,43.141,-89.345,MADISON
 MSO,0.039,graphcast,gfs,hot,46.921,-114.092,MISSOULA/BELL FIELD
-MSY,-0.154,graphcast,gfs,hot,29.993,-90.251,New Orleans - Louis Armstrong
-MUO,0.235,graphcast,gfs,hot,43.044,-115.872,MOUNTAIN HOME AFB
-MWN,-0.572,graphcast,gfs,hot,44.271,-71.304,Mount Washington
+MSY,-0.412,graphcast,gfs,hot,29.993,-90.251,New Orleans - Louis Armstrong
+MUO,0.121,graphcast,gfs,hot,43.044,-115.872,MOUNTAIN HOME AFB
+MWN,0.203,graphcast,gfs,hot,44.271,-71.304,Mount Washington
 MXF,-2.019,graphcast,gfs,hot,32.383,-86.366,MAXWELL AFB/MONTGOM
 MYR,-0.666,graphcast,gfs,hot,33.68,-78.93,MYRTLE BEACH(CIV)
 OAK,1.262,graphcast,gfs,hot,37.718,-122.233,Oakland
-OKC,-2.54,graphcast,gfs,hot,35.389,-97.601,Oklahoma City
-OLF,0.031,graphcast,gfs,hot,48.094,-105.575,WOLF POINT INTL
-OMA,-2.505,graphcast,gfs,hot,41.31,-95.899,OMAHA/EPPLEY
-OMH,-1.241,graphcast,gfs,hot,38.247,-78.046,ORANGE/ORANGE CO
-OMK,0.648,graphcast,gfs,hot,48.464,-119.518,OMAK AIRPORT
-ONP,0.876,graphcast,gfs,hot,44.58,-124.058,NEWPORT MUNICIP
+OKC,-2.574,graphcast,gfs,hot,35.389,-97.601,Oklahoma City
+OLF,0.007,graphcast,gfs,hot,48.094,-105.575,WOLF POINT INTL
+OMA,-2.658,graphcast,gfs,hot,41.31,-95.899,OMAHA/EPPLEY
+OMH,-1.325,graphcast,gfs,hot,38.247,-78.046,ORANGE/ORANGE CO
+OMK,0.399,graphcast,gfs,hot,48.464,-119.518,OMAK AIRPORT
+ONP,0.865,graphcast,gfs,hot,44.58,-124.058,NEWPORT MUNICIP
 OSC,-2.486,graphcast,gfs,hot,44.452,-83.394,OSCODA/WURTSMITH
-PBF,-2.662,graphcast,gfs,hot,34.175,-91.935,PINE BLUFF/GRIDER
-PDT,-0.005,graphcast,gfs,hot,45.695,-118.841,PENDLETON MUNICIPAL
-PGA,-0.245,graphcast,gfs,hot,36.926,-111.448,Page
-PHL,-0.209,graphcast,gfs,hot,39.873,-75.227,Philadelphia Intl
+PBF,-2.57,graphcast,gfs,hot,34.175,-91.935,PINE BLUFF/GRIDER
+PDT,0.032,graphcast,gfs,hot,45.695,-118.841,PENDLETON MUNICIPAL
+PGA,-0.523,graphcast,gfs,hot,36.926,-111.448,Page
+PHL,-0.598,graphcast,gfs,hot,39.873,-75.227,Philadelphia Intl
 PHX,0.145,graphcast,gfs,hot,33.434,-112.012,PHOENIX/SKY HARBOR
-PIA,-0.728,graphcast,gfs,hot,40.668,-89.684,PEORIA
+PIA,-1.089,graphcast,gfs,hot,40.668,-89.684,PEORIA
 PIH,-0.326,graphcast,gfs,hot,42.91,-112.596,POCATELLO MUNICIPAL
 PIR,-1.744,graphcast,gfs,hot,44.383,-100.286,PIERRE
-PKB,-0.835,graphcast,gfs,hot,39.34,-81.444,Parkersburg
+PKB,-1.047,graphcast,gfs,hot,39.34,-81.444,Parkersburg
 PLN,-0.965,graphcast,gfs,hot,45.571,-84.797,PELLSTON
 PNS,-0.897,graphcast,gfs,hot,30.478,-87.187,PENSACOLA REGIONAL
 POB,-1.171,graphcast,gfs,hot,35.171,-79.014,POPE_AFB
 PQI,-1.322,graphcast,gfs,hot,46.689,-68.045,PRESQUE ISLE (AWOS)
-PRB,-1.87,graphcast,gfs,hot,35.669,-120.629,Paso Robles
+PRB,-2.489,graphcast,gfs,hot,35.669,-120.629,Paso Robles
 PRC,-0.129,graphcast,gfs,hot,34.65,-112.42,PRESCOTT/LOVE FLD
-PSN,-1.486,graphcast,gfs,hot,31.78,-95.706,PALESTINE
-PSX,-0.31,graphcast,gfs,hot,28.73,-96.25,PALACIOS MUNICIPAL
+PSN,-0.5,graphcast,gfs,hot,31.78,-95.706,PALESTINE
+PSX,-0.179,graphcast,gfs,hot,28.73,-96.25,PALACIOS MUNICIPAL
 RBG,1.046,graphcast,gfs,hot,43.239,-123.356,ROSEBURG MUNICIPAL
-RBL,-0.591,graphcast,gfs,hot,40.152,-122.254,RED BLUFF MUNICIPAL
+RBL,-0.449,graphcast,gfs,hot,40.152,-122.254,RED BLUFF MUNICIPAL
 RCA,-3.085,graphcast,gfs,hot,44.145,-103.104,ELLSWORTH AFB
 RDM,-0.827,graphcast,gfs,hot,44.254,-121.15,REDMOND (AWOS)
 RKS,-0.383,graphcast,gfs,hot,41.594,-109.065,ROCK SPRINGS
 RME,0.6,graphcast,gfs,hot,43.224,-75.395,Griffiss AFB / Rome
-RNO,-0.281,graphcast,gfs,hot,39.484,-119.771,Reno - Tahoe
+RNO,-0.093,graphcast,gfs,hot,39.484,-119.771,Reno - Tahoe
 ROW,0.582,graphcast,gfs,hot,33.3,-104.53,ROSWELL/INDUSTRIAL
-RRT,0.915,graphcast,gfs,hot,48.941,-95.348,WARROAD
+RRT,0.086,graphcast,gfs,hot,48.941,-95.348,WARROAD
 RSL,-2.317,graphcast,gfs,hot,38.872,-98.812,RUSSELL
 RWL,0.241,graphcast,gfs,hot,41.806,-107.2,RAWLINS MUNICIPAL
-SAN,-2.018,graphcast,gfs,hot,32.734,-117.184,SAN DIEGO/LINDBERG
-SAT,-0.75,graphcast,gfs,hot,29.53,-98.467,San Antonio
+SAN,-2.578,graphcast,gfs,hot,32.734,-117.184,SAN DIEGO/LINDBERG
+SAT,-0.771,graphcast,gfs,hot,29.53,-98.467,San Antonio
 SAW,-0.001,graphcast,gfs,hot,46.354,-87.395,GWINN/SAWYER AFB
 SCK,-1.522,graphcast,gfs,hot,37.894,-121.238,STOCKTON METRO
-SHR,-1.451,graphcast,gfs,hot,44.77,-106.97,SHERIDAN CO. ARPT
-SJT,-0.363,graphcast,gfs,hot,31.352,-100.495,SAN ANGELO/MATHIS
-SLC,-0.889,graphcast,gfs,hot,40.78,-111.97,SALT LAKE CITY INTL
-SLE,1.716,graphcast,gfs,hot,44.91,-123.002,SALEM/MCNARY
-SPA,-1.696,graphcast,gfs,hot,34.916,-81.956,Spartanburg
-SPI,-0.342,graphcast,gfs,hot,39.845,-89.684,SPRINGFIELD
+SHR,-2.126,graphcast,gfs,hot,44.77,-106.97,SHERIDAN CO. ARPT
+SJT,-0.223,graphcast,gfs,hot,31.352,-100.495,SAN ANGELO/MATHIS
+SLC,-0.827,graphcast,gfs,hot,40.78,-111.97,SALT LAKE CITY INTL
+SLE,1.392,graphcast,gfs,hot,44.91,-123.002,SALEM/MCNARY
+SPA,-1.843,graphcast,gfs,hot,34.916,-81.956,Spartanburg
+SPI,-1.466,graphcast,gfs,hot,39.845,-89.684,SPRINGFIELD
 SSC,-1.73,graphcast,gfs,hot,33.97,-80.47,SHAW AFB/SUMTER
-SSI,-0.338,graphcast,gfs,hot,31.152,-81.391,BRUNSWICK/MALCOLM
+SSI,-1.257,graphcast,gfs,hot,31.152,-81.391,BRUNSWICK/MALCOLM
 STL,-0.995,graphcast,gfs,hot,38.752,-90.373,ST. LOUIS
 STP,0.426,graphcast,gfs,hot,44.934,-93.06,ST. PAUL
 STS,-0.518,graphcast,gfs,hot,38.504,-122.811,Santa Rosa
@@ -897,19 +897,19 @@ SVC,-0.023,graphcast,gfs,hot,32.637,-108.156,SILVER CITY/GRANT
 SZL,-1.195,graphcast,gfs,hot,38.73,-93.548,WHITEMAN AFB
 TAN,-0.476,graphcast,gfs,hot,41.876,-71.021,TAUNTON MUNI AIRPORT
 TCM,-1.048,graphcast,gfs,hot,47.138,-122.476,MC CHORD AFB/TACOMA
-TDZ,-1.116,graphcast,gfs,hot,41.563,-83.476,TOLEDO
-TLH,-0.06,graphcast,gfs,hot,30.394,-84.351,TALLAHASSEE RGNL
-TPA,-0.243,graphcast,gfs,hot,27.962,-82.54,TAMPA INTL AIRPORT
+TDZ,-0.639,graphcast,gfs,hot,41.563,-83.476,TOLEDO
+TLH,0.196,graphcast,gfs,hot,30.394,-84.351,TALLAHASSEE RGNL
+TPA,-0.215,graphcast,gfs,hot,27.962,-82.54,TAMPA INTL AIRPORT
 TPH,-0.049,graphcast,gfs,hot,38.05,-117.09,TONOPAH AIRPORT
 TRI,-1.122,graphcast,gfs,hot,36.475,-82.407,BRISTOL/TRI-CITY
-TUL,-3.009,graphcast,gfs,hot,36.198,-95.888,TULSA INTL ARPT(AW)
+TUL,-2.97,graphcast,gfs,hot,36.198,-95.888,TULSA INTL ARPT(AW)
 TUS,-0.279,graphcast,gfs,hot,32.12,-110.938,TUCSON INTL AIRPORT
-TVF,1.241,graphcast,gfs,hot,48.066,-96.185,THIEF RIVER
+TVF,1.266,graphcast,gfs,hot,48.066,-96.185,THIEF RIVER
 TYS,-1.541,graphcast,gfs,hot,35.818,-83.986,KNOXVILLE MUNICIPAL
 UCY,-3.435,graphcast,gfs,hot,36.38,-88.986,Everett-Stewart
-UIL,0.128,graphcast,gfs,hot,47.937,-124.563,QUILLAYUTE STATE
-VTN,-0.459,graphcast,gfs,hot,42.857,-100.549,VALENTINE
-WAL,-0.363,graphcast,gfs,hot,37.941,-75.463,WALLOPS ISLAND STN
+UIL,-0.005,graphcast,gfs,hot,47.937,-124.563,QUILLAYUTE STATE
+VTN,-0.346,graphcast,gfs,hot,42.857,-100.549,VALENTINE
+WAL,-0.385,graphcast,gfs,hot,37.941,-75.463,WALLOPS ISLAND STN
 YKM,-0.18,graphcast,gfs,hot,46.568,-120.544,YAKIMA AIR TERMINAL
 AAF,0.385,graphcast,gfs,cold,29.728,-85.027,APALACHICOLA MUNI (ASOS)
 AAT,1.985,graphcast,gfs,cold,41.491,-120.564,ALTURAS (WAS O00)
@@ -922,50 +922,50 @@ AGC,1.339,graphcast,gfs,cold,40.355,-79.922,PITTSBURGH/ALLEGHEN
 AIA,-0.837,graphcast,gfs,cold,42.057,-102.8,ALLIANCE
 AKR,1.111,graphcast,gfs,cold,41.038,-81.467,Akron
 ALS,-2.387,graphcast,gfs,cold,37.439,-105.861,ALAMOSA MUNI(AWOS)
-ALW,0.502,graphcast,gfs,cold,46.095,-118.289,WALLA WALLA RGN
-AMA,-0.446,graphcast,gfs,cold,35.219,-101.706,Amarillo - Rick Husband Intl
+ALW,0.204,graphcast,gfs,cold,46.095,-118.289,WALLA WALLA RGN
+AMA,-0.856,graphcast,gfs,cold,35.219,-101.706,Amarillo - Rick Husband Intl
 ANJ,0.306,graphcast,gfs,cold,46.479,-84.368,SAULT STE MARIE
 ANW,-2.768,graphcast,gfs,cold,42.579,-99.993,AINSWORTH MUNICI
 ARG,-0.109,graphcast,gfs,cold,36.125,-90.925,WALNUT RIDGE (AWOS)
 ATY,-0.41,graphcast,gfs,cold,44.914,-97.155,WATERTOWN
 AXN,0.96,graphcast,gfs,cold,45.866,-95.395,ALEXANDRIA
-BAM,-1.244,graphcast,gfs,cold,40.599,-116.874,Battle Mountain
+BAM,-1.81,graphcast,gfs,cold,40.599,-116.874,Battle Mountain
 BFF,-0.639,graphcast,gfs,cold,41.874,-103.596,SCOTTSBLUFF
 BFL,-0.498,graphcast,gfs,cold,35.434,-119.054,BAKERSFIELD/MEADOWS
-BGR,0.731,graphcast,gfs,cold,44.807,-68.828,BANGOR INTL ARPT
+BGR,0.14,graphcast,gfs,cold,44.807,-68.828,BANGOR INTL ARPT
 BIL,-1.582,graphcast,gfs,cold,45.807,-108.542,BILLINGS/LOGAN INTL
 BIS,0.601,graphcast,gfs,cold,46.773,-100.746,BISMARCK
 BJI,-1.399,graphcast,gfs,cold,47.509,-94.934,BEMIDJI
 BKE,1.095,graphcast,gfs,cold,44.837,-117.809,BAKER MUNICIPAL
-BLH,0.395,graphcast,gfs,cold,33.619,-114.717,BLYTHE AIRPORT
+BLH,0.49,graphcast,gfs,cold,33.619,-114.717,BLYTHE AIRPORT
 BLI,0.037,graphcast,gfs,cold,48.793,-122.538,BELLINGHAM INTL
-BLU,0.972,graphcast,gfs,cold,39.275,-120.71,Blue Canyon - Nyack
+BLU,0.5,graphcast,gfs,cold,39.275,-120.71,Blue Canyon - Nyack
 BNA,-0.839,graphcast,gfs,cold,36.119,-86.689,NASHVILLE METRO
 BNO,4.483,graphcast,gfs,cold,43.595,-118.956,BURNS MUNI (AMO
-BOI,-0.607,graphcast,gfs,cold,43.567,-116.241,BOISE MUNICIPAL
-BOS,-0.997,graphcast,gfs,cold,42.361,-71.01,BOSTON/LOGAN INTL
+BOI,-0.847,graphcast,gfs,cold,43.567,-116.241,BOISE MUNICIPAL
+BOS,-0.363,graphcast,gfs,cold,42.361,-71.01,BOSTON/LOGAN INTL
 BPI,-1.35,graphcast,gfs,cold,42.585,-110.111,Big Piney - Marbleton
 BRO,-2.582,graphcast,gfs,cold,25.915,-97.423,BROWNSVILLE INTL
 BTM,0.592,graphcast,gfs,cold,45.955,-112.498,BUTTE/BERT MOONEY
 BTR,-0.153,graphcast,gfs,cold,30.537,-91.147,BATON ROUGE/RYAN
-BTV,0.774,graphcast,gfs,cold,44.47,-73.15,BURLINGTON INTL
-BUF,-0.163,graphcast,gfs,cold,42.941,-78.736,BUFFALO INTL ARPT
+BTV,0.624,graphcast,gfs,cold,44.47,-73.15,BURLINGTON INTL
+BUF,0.129,graphcast,gfs,cold,42.941,-78.736,BUFFALO INTL ARPT
 BZN,2.055,graphcast,gfs,cold,45.788,-111.161,BOZEMAN/GALLATIN
 CAO,-0.977,graphcast,gfs,cold,36.449,-103.154,Clayton
 CBM,0.305,graphcast,gfs,cold,33.644,-88.444,COLUMBUS AFB
-CDC,-0.381,graphcast,gfs,cold,37.7,-113.1,CEDAR CITY MUNI
+CDC,-0.638,graphcast,gfs,cold,37.7,-113.1,CEDAR CITY MUNI
 CEC,-0.091,graphcast,gfs,cold,41.784,-124.238,Crescent City
 CEF,1.839,graphcast,gfs,cold,42.194,-72.535,CHICOPEE/WESTOVER
-CHA,-0.672,graphcast,gfs,cold,35.035,-85.204,CHATTANOOGA/LOVELL
-CMX,0.38,graphcast,gfs,cold,47.168,-88.489,HANCOCK
+CHA,0.141,graphcast,gfs,cold,35.035,-85.204,CHATTANOOGA/LOVELL
+CMX,-0.079,graphcast,gfs,cold,47.168,-88.489,HANCOCK
 COS,-1.223,graphcast,gfs,cold,38.806,-104.701,COLORADO SPRINGS
 CPR,-1.524,graphcast,gfs,cold,42.908,-106.464,CASPER/NATRONA INTL
 CPW,-0.747,graphcast,gfs,cold,37.45,-106.8,WOLF CREEK PASS (CDOT)
-CQX,0.577,graphcast,gfs,cold,41.688,-69.993,CHATHAM MUNI ARPT
-CRP,-1.508,graphcast,gfs,cold,27.773,-97.513,CORPUS CHRISTI INTL
+CQX,0.022,graphcast,gfs,cold,41.688,-69.993,CHATHAM MUNI ARPT
+CRP,-1.215,graphcast,gfs,cold,27.773,-97.513,CORPUS CHRISTI INTL
 CTB,0.261,graphcast,gfs,cold,48.608,-112.376,CUT BANK (AWOS)
-CVS,-1.933,graphcast,gfs,cold,34.383,-103.322,CANNON AFB/CLOVIS
-CXY,1.44,graphcast,gfs,cold,40.217,-76.852,HARRISBURG/CAPITAL
+CVS,-0.751,graphcast,gfs,cold,34.383,-103.322,CANNON AFB/CLOVIS
+CXY,1.756,graphcast,gfs,cold,40.217,-76.852,HARRISBURG/CAPITAL
 DAG,1.199,graphcast,gfs,cold,34.854,-116.786,BARSTOW-DAGGETT
 DAL,-1.313,graphcast,gfs,cold,32.847,-96.852,DALLAS/LOVE FIELD
 DCA,0.525,graphcast,gfs,cold,38.847,-77.035,WASHINGTON/NATIONAL
@@ -977,25 +977,25 @@ DLF,-0.051,graphcast,gfs,cold,29.36,-100.778,LAUGHLIN AFB
 DLH,-1.445,graphcast,gfs,cold,46.842,-92.194,DULUTH
 DRA,0.599,graphcast,gfs,cold,36.621,-116.028,MERCURY/DESERT ROCK
 DSM,-0.623,graphcast,gfs,cold,41.534,-93.653,Des Moines
-DVL,0.35,graphcast,gfs,cold,48.115,-98.908,DEVILS_LAKE
+DVL,-0.669,graphcast,gfs,cold,48.115,-98.908,DEVILS_LAKE
 EAU,-1.765,graphcast,gfs,cold,44.866,-91.484,EAU CLAIRE
-EED,0.497,graphcast,gfs,cold,34.766,-114.623,NEEDLES AIRPORT
+EED,0.605,graphcast,gfs,cold,34.766,-114.623,NEEDLES AIRPORT
 EGE,0.932,graphcast,gfs,cold,39.643,-106.918,EAGLE CO. REGIONAL
-EKO,-2.505,graphcast,gfs,cold,40.824,-115.786,ELKO
-ELM,0.66,graphcast,gfs,cold,42.157,-76.899,Elmira / Corning
+EKO,-2.52,graphcast,gfs,cold,40.824,-115.786,ELKO
+ELM,0.106,graphcast,gfs,cold,42.157,-76.899,Elmira / Corning
 ELP,-0.765,graphcast,gfs,cold,31.811,-106.376,EL PASO INTL ARPT
-ELY,-0.782,graphcast,gfs,cold,39.295,-114.845,ELY/YELLAND FLD
+ELY,-0.736,graphcast,gfs,cold,39.295,-114.845,ELY/YELLAND FLD
 END,-0.921,graphcast,gfs,cold,36.339,-97.916,VANCE AFB/ENID
 ERI,1.928,graphcast,gfs,cold,42.08,-80.18,ERIE INTL AIRPORT
 ESC,-1.476,graphcast,gfs,cold,45.723,-87.094,ESCANABA
 EVV,0.063,graphcast,gfs,cold,38.044,-87.52,EVANSVILLE
 FAR,0.227,graphcast,gfs,cold,46.925,-96.811,FARGO
 FHU,-0.318,graphcast,gfs,cold,31.588,-110.344,FORT HUACHUCA/LIBBY
-FMN,-0.681,graphcast,gfs,cold,36.744,-108.229,FARMINGTON REGIONAL
-FMY,-0.218,graphcast,gfs,cold,26.585,-81.861,FORT MYERS/PAGE FLD
+FMN,-1.027,graphcast,gfs,cold,36.744,-108.229,FARMINGTON REGIONAL
+FMY,-0.316,graphcast,gfs,cold,26.585,-81.861,FORT MYERS/PAGE FLD
 FRI,2.697,graphcast,gfs,cold,39.053,-96.764,Fort Riley
 FRM,-0.203,graphcast,gfs,cold,43.644,-94.416,FAIRMONT MUNI
-FSD,-0.753,graphcast,gfs,cold,43.577,-96.754,SIOUX FALLS
+FSD,-0.987,graphcast,gfs,cold,43.577,-96.754,SIOUX FALLS
 FTK,1.514,graphcast,gfs,cold,37.907,-85.972,FORT KNOX/GODMAN
 FWA,0.32,graphcast,gfs,cold,40.972,-85.206,Fort Wayne
 GCC,0.506,graphcast,gfs,cold,44.349,-105.539,Gillette
@@ -1003,21 +1003,21 @@ GCK,1.005,graphcast,gfs,cold,37.928,-100.724,GARDEN_CITY
 GEG,-0.28,graphcast,gfs,cold,47.622,-117.528,SPOKANE INTL ARPT
 GGW,-1.463,graphcast,gfs,cold,48.214,-106.621,GLASGOW INTL ARPT
 GJT,-1.189,graphcast,gfs,cold,39.134,-108.54,GRAND JUNCTION
-GLD,-0.351,graphcast,gfs,cold,39.367,-101.693,GOODLAND
-GLH,-0.814,graphcast,gfs,cold,33.483,-90.986,GREENVILLE MUNI
-GNV,-1.354,graphcast,gfs,cold,29.692,-82.276,GAINESVILLE RGNL
+GLD,-0.766,graphcast,gfs,cold,39.367,-101.693,GOODLAND
+GLH,-1.216,graphcast,gfs,cold,33.483,-90.986,GREENVILLE MUNI
+GNV,-1.265,graphcast,gfs,cold,29.692,-82.276,GAINESVILLE RGNL
 GPI,0.991,graphcast,gfs,cold,48.304,-114.264,KALISPELL
 GPT,-0.021,graphcast,gfs,cold,30.407,-89.07,GULFPORT-BILOXI
 GRB,0.241,graphcast,gfs,cold,44.479,-88.137,Ashwaubenon
-GRI,-1.352,graphcast,gfs,cold,40.968,-98.31,GRAND ISLAND
-GSO,-0.927,graphcast,gfs,cold,36.098,-79.944,GREENSBORO/PIEDMONT_(ASOS)
-GTB,1.599,graphcast,gfs,cold,44.056,-75.72,FORT DRUM/WHEELER
+GRI,-1.405,graphcast,gfs,cold,40.968,-98.31,GRAND ISLAND
+GSO,-0.624,graphcast,gfs,cold,36.098,-79.944,GREENSBORO/PIEDMONT_(ASOS)
+GTB,1.444,graphcast,gfs,cold,44.056,-75.72,FORT DRUM/WHEELER
 GUP,-1.269,graphcast,gfs,cold,35.511,-108.789,GALLUP MUNI/CLARKE
 HLN,-1.622,graphcast,gfs,cold,46.606,-111.964,HELENA REGIONAL
-HMN,-1.406,graphcast,gfs,cold,32.852,-106.108,HOLLOMAN AFB
+HMN,-1.468,graphcast,gfs,cold,32.852,-106.108,HOLLOMAN AFB
 HOU,-1.911,graphcast,gfs,cold,29.638,-95.282,HOUSTON/WILL HOBBY
-HRO,-0.744,graphcast,gfs,cold,36.262,-93.155,HARRISON/BOONE CO.
-HUL,0.583,graphcast,gfs,cold,46.123,-67.792,HOULTON INTL ARPT
+HRO,-0.572,graphcast,gfs,cold,36.262,-93.155,HARRISON/BOONE CO.
+HUL,0.432,graphcast,gfs,cold,46.123,-67.792,HOULTON INTL ARPT
 HVE,-1.494,graphcast,gfs,cold,38.418,-110.704,Hanksville
 HVR,0.718,graphcast,gfs,cold,48.543,-109.763,Havre
 ILM,-0.383,graphcast,gfs,cold,34.27,-77.9,Wilmington Intl
@@ -1028,12 +1028,12 @@ JDN,0.556,graphcast,gfs,cold,47.326,-106.948,JORDAN (RAMOS)
 JMS,-0.337,graphcast,gfs,cold,46.93,-98.68,JAMESTOWN
 JXN,0.516,graphcast,gfs,cold,42.26,-84.459,JACKSON/REYNOLDS
 LAR,1.569,graphcast,gfs,cold,41.312,-105.675,LARAMIE/GEN. BREES
-LBB,-1.257,graphcast,gfs,cold,33.664,-101.823,LUBBOCK INTL ARPT
-LBF,-1.631,graphcast,gfs,cold,41.122,-100.669,North Platte
+LBB,-1.193,graphcast,gfs,cold,33.664,-101.823,LUBBOCK INTL ARPT
+LBF,-1.592,graphcast,gfs,cold,41.122,-100.669,North Platte
 LCK,2.255,graphcast,gfs,cold,39.814,-82.928,RICKENBACKER ANG
 LFI,-1.022,graphcast,gfs,cold,37.083,-76.36,LANGLEY AFB/HAMPTON
-LGA,-0.277,graphcast,gfs,cold,40.779,-73.88,New York/LaGuardia
-LGB,-0.191,graphcast,gfs,cold,33.812,-118.147,LONG BEACH AIRPORT
+LGA,-0.053,graphcast,gfs,cold,40.779,-73.88,New York/LaGuardia
+LGB,0.154,graphcast,gfs,cold,33.812,-118.147,LONG BEACH AIRPORT
 LIT,-0.687,graphcast,gfs,cold,34.727,-92.236,LITTLE ROCK/ADAMS
 LLJ,0.075,graphcast,gfs,cold,44.523,-114.215,Challis
 LMT,6.214,graphcast,gfs,cold,42.147,-121.724,KLAMATH FALLS/KINGS
@@ -1045,38 +1045,38 @@ LSE,0.095,graphcast,gfs,cold,43.879,-91.253,La Crosse
 LSF,0.338,graphcast,gfs,cold,32.337,-84.991,FORT BENNING
 LSV,0.919,graphcast,gfs,cold,36.236,-115.034,NELLIS AFB
 LUK,1.918,graphcast,gfs,cold,39.103,-84.419,CINCINNAT/LUNKEN
-LVS,-1.4,graphcast,gfs,cold,35.654,-105.142,LAS VEGAS MUNICIPAL
-MAF,-1.595,graphcast,gfs,cold,31.947,-102.208,Midland Intl
-MCN,-0.452,graphcast,gfs,cold,32.693,-83.649,MACON/LEWIS WILSON
+LVS,-1.26,graphcast,gfs,cold,35.654,-105.142,LAS VEGAS MUNICIPAL
+MAF,-1.419,graphcast,gfs,cold,31.947,-102.208,Midland Intl
+MCN,-0.098,graphcast,gfs,cold,32.693,-83.649,MACON/LEWIS WILSON
 MCW,-0.106,graphcast,gfs,cold,43.154,-93.326,MASON CITY
-MDW,-2.125,graphcast,gfs,cold,41.786,-87.752,CHICAGO
+MDW,-1.946,graphcast,gfs,cold,41.786,-87.752,CHICAGO
 MEM,-1.338,graphcast,gfs,cold,35.061,-89.985,MEMPHIS INTL ARPT
-MIA,-1.247,graphcast,gfs,cold,25.788,-80.317,MIAMI INTL AIRPORT
+MIA,-1.233,graphcast,gfs,cold,25.788,-80.317,MIAMI INTL AIRPORT
 MKC,-1.737,graphcast,gfs,cold,39.123,-94.593,KANSAS CITY/DNTN
 MKE,-0.874,graphcast,gfs,cold,42.947,-87.897,MILWAUKEE
 MKO,-0.66,graphcast,gfs,cold,35.657,-95.361,MUSKOGEE/DAVIS FLD
 MLB,-0.147,graphcast,gfs,cold,28.103,-80.645,Melbourne Orlando Intl
-MLF,-1.009,graphcast,gfs,cold,38.427,-113.012,MILFORD MUNICIPAL
-MLI,-0.608,graphcast,gfs,cold,41.448,-90.508,Moline
+MLF,-0.643,graphcast,gfs,cold,38.427,-113.012,MILFORD MUNICIPAL
+MLI,-0.065,graphcast,gfs,cold,41.448,-90.508,Moline
 MLS,1.966,graphcast,gfs,cold,46.428,-105.886,MILES CITY
-MLU,-1.171,graphcast,gfs,cold,32.511,-92.038,MONROE REGIONAL
+MLU,-1.055,graphcast,gfs,cold,32.511,-92.038,MONROE REGIONAL
 MOT,-0.125,graphcast,gfs,cold,48.259,-101.28,MINOT_INTL
-MQI,-0.101,graphcast,gfs,cold,35.919,-75.696,MANTEO/DARE_CO_RGNL
-MRC,0.07,graphcast,gfs,cold,35.554,-87.179,Columbia
+MQI,-0.153,graphcast,gfs,cold,35.919,-75.696,MANTEO/DARE_CO_RGNL
+MRC,0.018,graphcast,gfs,cold,35.554,-87.179,Columbia
 MSN,-1.043,graphcast,gfs,cold,43.141,-89.345,MADISON
 MSO,-1.253,graphcast,gfs,cold,46.921,-114.092,MISSOULA/BELL FIELD
 MSY,-0.859,graphcast,gfs,cold,29.993,-90.251,New Orleans - Louis Armstrong
 MUO,-1.943,graphcast,gfs,cold,43.044,-115.872,MOUNTAIN HOME AFB
-MWN,1.749,graphcast,gfs,cold,44.271,-71.304,Mount Washington
+MWN,1.336,graphcast,gfs,cold,44.271,-71.304,Mount Washington
 MXF,0.057,graphcast,gfs,cold,32.383,-86.366,MAXWELL AFB/MONTGOM
 MYR,-0.812,graphcast,gfs,cold,33.68,-78.93,MYRTLE BEACH(CIV)
-OAK,-0.436,graphcast,gfs,cold,37.718,-122.233,Oakland
+OAK,-0.339,graphcast,gfs,cold,37.718,-122.233,Oakland
 OKC,-0.341,graphcast,gfs,cold,35.389,-97.601,Oklahoma City
 OLF,0.595,graphcast,gfs,cold,48.094,-105.575,WOLF POINT INTL
 OMA,-0.75,graphcast,gfs,cold,41.31,-95.899,OMAHA/EPPLEY
-OMH,3.266,graphcast,gfs,cold,38.247,-78.046,ORANGE/ORANGE CO
+OMH,2.063,graphcast,gfs,cold,38.247,-78.046,ORANGE/ORANGE CO
 OMK,-0.057,graphcast,gfs,cold,48.464,-119.518,OMAK AIRPORT
-ONP,0.336,graphcast,gfs,cold,44.58,-124.058,NEWPORT MUNICIP
+ONP,0.386,graphcast,gfs,cold,44.58,-124.058,NEWPORT MUNICIP
 OSC,-1.202,graphcast,gfs,cold,44.452,-83.394,OSCODA/WURTSMITH
 PBF,-1.061,graphcast,gfs,cold,34.175,-91.935,PINE BLUFF/GRIDER
 PDT,-0.001,graphcast,gfs,cold,45.695,-118.841,PENDLETON MUNICIPAL
@@ -1087,286 +1087,286 @@ PIA,-1.83,graphcast,gfs,cold,40.668,-89.684,PEORIA
 PIH,1.645,graphcast,gfs,cold,42.91,-112.596,POCATELLO MUNICIPAL
 PIR,-2.279,graphcast,gfs,cold,44.383,-100.286,PIERRE
 PKB,3.942,graphcast,gfs,cold,39.34,-81.444,Parkersburg
-PLN,1.02,graphcast,gfs,cold,45.571,-84.797,PELLSTON
-PNS,-0.03,graphcast,gfs,cold,30.478,-87.187,PENSACOLA REGIONAL
+PLN,1.298,graphcast,gfs,cold,45.571,-84.797,PELLSTON
+PNS,0.056,graphcast,gfs,cold,30.478,-87.187,PENSACOLA REGIONAL
 POB,-0.908,graphcast,gfs,cold,35.171,-79.014,POPE_AFB
-PQI,2.852,graphcast,gfs,cold,46.689,-68.045,PRESQUE ISLE (AWOS)
-PRB,-0.672,graphcast,gfs,cold,35.669,-120.629,Paso Robles
+PQI,2.079,graphcast,gfs,cold,46.689,-68.045,PRESQUE ISLE (AWOS)
+PRB,-0.576,graphcast,gfs,cold,35.669,-120.629,Paso Robles
 PRC,0.579,graphcast,gfs,cold,34.65,-112.42,PRESCOTT/LOVE FLD
 PSN,-0.922,graphcast,gfs,cold,31.78,-95.706,PALESTINE
 PSX,-1.911,graphcast,gfs,cold,28.73,-96.25,PALACIOS MUNICIPAL
-RBG,0.206,graphcast,gfs,cold,43.239,-123.356,ROSEBURG MUNICIPAL
+RBG,0.275,graphcast,gfs,cold,43.239,-123.356,ROSEBURG MUNICIPAL
 RBL,0.099,graphcast,gfs,cold,40.152,-122.254,RED BLUFF MUNICIPAL
 RCA,-0.947,graphcast,gfs,cold,44.145,-103.104,ELLSWORTH AFB
 RDM,-0.17,graphcast,gfs,cold,44.254,-121.15,REDMOND (AWOS)
-RKS,-1.112,graphcast,gfs,cold,41.594,-109.065,ROCK SPRINGS
+RKS,-0.54,graphcast,gfs,cold,41.594,-109.065,ROCK SPRINGS
 RME,-0.218,graphcast,gfs,cold,43.224,-75.395,Griffiss AFB / Rome
-RNO,-1.255,graphcast,gfs,cold,39.484,-119.771,Reno - Tahoe
-ROW,-2.058,graphcast,gfs,cold,33.3,-104.53,ROSWELL/INDUSTRIAL
-RRT,-2.897,graphcast,gfs,cold,48.941,-95.348,WARROAD
-RSL,0.291,graphcast,gfs,cold,38.872,-98.812,RUSSELL
+RNO,-0.85,graphcast,gfs,cold,39.484,-119.771,Reno - Tahoe
+ROW,-1.41,graphcast,gfs,cold,33.3,-104.53,ROSWELL/INDUSTRIAL
+RRT,-2.876,graphcast,gfs,cold,48.941,-95.348,WARROAD
+RSL,0.632,graphcast,gfs,cold,38.872,-98.812,RUSSELL
 RWL,0.463,graphcast,gfs,cold,41.806,-107.2,RAWLINS MUNICIPAL
-SAN,-0.072,graphcast,gfs,cold,32.734,-117.184,SAN DIEGO/LINDBERG
+SAN,-0.084,graphcast,gfs,cold,32.734,-117.184,SAN DIEGO/LINDBERG
 SAT,-0.315,graphcast,gfs,cold,29.53,-98.467,San Antonio
 SAW,-1.572,graphcast,gfs,cold,46.354,-87.395,GWINN/SAWYER AFB
-SCK,-2.451,graphcast,gfs,cold,37.894,-121.238,STOCKTON METRO
+SCK,-1.183,graphcast,gfs,cold,37.894,-121.238,STOCKTON METRO
 SHR,-0.506,graphcast,gfs,cold,44.77,-106.97,SHERIDAN CO. ARPT
-SJT,-0.565,graphcast,gfs,cold,31.352,-100.495,SAN ANGELO/MATHIS
+SJT,-1.122,graphcast,gfs,cold,31.352,-100.495,SAN ANGELO/MATHIS
 SLC,-2.444,graphcast,gfs,cold,40.78,-111.97,SALT LAKE CITY INTL
-SLE,-1.032,graphcast,gfs,cold,44.91,-123.002,SALEM/MCNARY
-SPA,-1.01,graphcast,gfs,cold,34.916,-81.956,Spartanburg
+SLE,-0.559,graphcast,gfs,cold,44.91,-123.002,SALEM/MCNARY
+SPA,-0.84,graphcast,gfs,cold,34.916,-81.956,Spartanburg
 SPI,-0.236,graphcast,gfs,cold,39.845,-89.684,SPRINGFIELD
 SSC,-1.002,graphcast,gfs,cold,33.97,-80.47,SHAW AFB/SUMTER
-SSI,0.875,graphcast,gfs,cold,31.152,-81.391,BRUNSWICK/MALCOLM
-STL,-1.856,graphcast,gfs,cold,38.752,-90.373,ST. LOUIS
-STP,-1.065,graphcast,gfs,cold,44.934,-93.06,ST. PAUL
-STS,-0.596,graphcast,gfs,cold,38.504,-122.811,Santa Rosa
+SSI,0.75,graphcast,gfs,cold,31.152,-81.391,BRUNSWICK/MALCOLM
+STL,-1.769,graphcast,gfs,cold,38.752,-90.373,ST. LOUIS
+STP,-1.101,graphcast,gfs,cold,44.934,-93.06,ST. PAUL
+STS,-0.945,graphcast,gfs,cold,38.504,-122.811,Santa Rosa
 SVC,0.467,graphcast,gfs,cold,32.637,-108.156,SILVER CITY/GRANT
 SZL,-0.77,graphcast,gfs,cold,38.73,-93.548,WHITEMAN AFB
-TAN,-0.421,graphcast,gfs,cold,41.876,-71.021,TAUNTON MUNI AIRPORT
+TAN,0.229,graphcast,gfs,cold,41.876,-71.021,TAUNTON MUNI AIRPORT
 TCM,-1.551,graphcast,gfs,cold,47.138,-122.476,MC CHORD AFB/TACOMA
 TDZ,-0.414,graphcast,gfs,cold,41.563,-83.476,TOLEDO
 TLH,0.342,graphcast,gfs,cold,30.394,-84.351,TALLAHASSEE RGNL
 TPA,-0.289,graphcast,gfs,cold,27.962,-82.54,TAMPA INTL AIRPORT
-TPH,-0.072,graphcast,gfs,cold,38.05,-117.09,TONOPAH AIRPORT
+TPH,-0.085,graphcast,gfs,cold,38.05,-117.09,TONOPAH AIRPORT
 TRI,1.324,graphcast,gfs,cold,36.475,-82.407,BRISTOL/TRI-CITY
 TUL,-0.723,graphcast,gfs,cold,36.198,-95.888,TULSA INTL ARPT(AW)
 TUS,0.648,graphcast,gfs,cold,32.12,-110.938,TUCSON INTL AIRPORT
 TVF,-1.458,graphcast,gfs,cold,48.066,-96.185,THIEF RIVER
-TYS,0.935,graphcast,gfs,cold,35.818,-83.986,KNOXVILLE MUNICIPAL
+TYS,0.764,graphcast,gfs,cold,35.818,-83.986,KNOXVILLE MUNICIPAL
 UCY,-0.843,graphcast,gfs,cold,36.38,-88.986,Everett-Stewart
-UIL,0.76,graphcast,gfs,cold,47.937,-124.563,QUILLAYUTE STATE
+UIL,0.379,graphcast,gfs,cold,47.937,-124.563,QUILLAYUTE STATE
 VTN,-2.257,graphcast,gfs,cold,42.857,-100.549,VALENTINE
-WAL,-0.66,graphcast,gfs,cold,37.941,-75.463,WALLOPS ISLAND STN
-YKM,-2.494,graphcast,gfs,cold,46.568,-120.544,YAKIMA AIR TERMINAL
-AAF,1.371,graphcast,gfs,windy,29.728,-85.027,APALACHICOLA MUNI (ASOS)
-AAT,-2.706,graphcast,gfs,windy,41.491,-120.564,ALTURAS (WAS O00)
-ABE,-0.162,graphcast,gfs,windy,40.651,-75.449,ALLENTOWN-BETHLEHEM
-ABI,-0.084,graphcast,gfs,windy,32.411,-99.682,Abilene
-ABQ,-0.438,graphcast,gfs,windy,35.042,-106.616,ALBUQUERQUE INTL
-ABR,-0.001,graphcast,gfs,windy,45.45,-98.42,ABERDEEN
-ACT,0.394,graphcast,gfs,windy,31.618,-97.228,Waco
-AGC,0.061,graphcast,gfs,windy,40.355,-79.922,PITTSBURGH/ALLEGHEN
-AIA,-0.402,graphcast,gfs,windy,42.057,-102.8,ALLIANCE
-AKR,-0.272,graphcast,gfs,windy,41.038,-81.467,Akron
-ALS,-0.857,graphcast,gfs,windy,37.439,-105.861,ALAMOSA MUNI(AWOS)
-ALW,0.075,graphcast,gfs,windy,46.095,-118.289,WALLA WALLA RGN
-AMA,-0.884,graphcast,gfs,windy,35.219,-101.706,Amarillo - Rick Husband Intl
-ANJ,-1.065,graphcast,gfs,windy,46.479,-84.368,SAULT STE MARIE
-ANW,-0.267,graphcast,gfs,windy,42.579,-99.993,AINSWORTH MUNICI
-ARG,-1.71,graphcast,gfs,windy,36.125,-90.925,WALNUT RIDGE (AWOS)
-ATY,0.169,graphcast,gfs,windy,44.914,-97.155,WATERTOWN
-AXN,0.091,graphcast,gfs,windy,45.866,-95.395,ALEXANDRIA
-BAM,-1.02,graphcast,gfs,windy,40.599,-116.874,Battle Mountain
-BFF,-1.88,graphcast,gfs,windy,41.874,-103.596,SCOTTSBLUFF
-BFL,-2.26,graphcast,gfs,windy,35.434,-119.054,BAKERSFIELD/MEADOWS
-BGR,-0.391,graphcast,gfs,windy,44.807,-68.828,BANGOR INTL ARPT
-BIL,-1.523,graphcast,gfs,windy,45.807,-108.542,BILLINGS/LOGAN INTL
-BIS,0.794,graphcast,gfs,windy,46.773,-100.746,BISMARCK
-BJI,0.049,graphcast,gfs,windy,47.509,-94.934,BEMIDJI
-BKE,-1.751,graphcast,gfs,windy,44.837,-117.809,BAKER MUNICIPAL
-BLH,-1.321,graphcast,gfs,windy,33.619,-114.717,BLYTHE AIRPORT
-BLI,1.215,graphcast,gfs,windy,48.793,-122.538,BELLINGHAM INTL
-BLU,0.048,graphcast,gfs,windy,39.275,-120.71,Blue Canyon - Nyack
-BNA,-0.253,graphcast,gfs,windy,36.119,-86.689,NASHVILLE METRO
-BNO,-0.604,graphcast,gfs,windy,43.595,-118.956,BURNS MUNI (AMO
-BOI,-0.59,graphcast,gfs,windy,43.567,-116.241,BOISE MUNICIPAL
-BOS,0.25,graphcast,gfs,windy,42.361,-71.01,BOSTON/LOGAN INTL
-BPI,-0.673,graphcast,gfs,windy,42.585,-110.111,Big Piney - Marbleton
-BRO,-0.148,graphcast,gfs,windy,25.915,-97.423,BROWNSVILLE INTL
-BTM,-0.664,graphcast,gfs,windy,45.955,-112.498,BUTTE/BERT MOONEY
-BTR,-0.816,graphcast,gfs,windy,30.537,-91.147,BATON ROUGE/RYAN
-BTV,0.117,graphcast,gfs,windy,44.47,-73.15,BURLINGTON INTL
-BUF,0.379,graphcast,gfs,windy,42.941,-78.736,BUFFALO INTL ARPT
-BZN,-2.928,graphcast,gfs,windy,45.788,-111.161,BOZEMAN/GALLATIN
-CAO,-1.21,graphcast,gfs,windy,36.449,-103.154,Clayton
-CBM,-0.217,graphcast,gfs,windy,33.644,-88.444,COLUMBUS AFB
-CDC,-1.337,graphcast,gfs,windy,37.7,-113.1,CEDAR CITY MUNI
-CEC,1.665,graphcast,gfs,windy,41.784,-124.238,Crescent City
-CEF,0.028,graphcast,gfs,windy,42.194,-72.535,CHICOPEE/WESTOVER
-CHA,0.091,graphcast,gfs,windy,35.035,-85.204,CHATTANOOGA/LOVELL
-CMX,0.374,graphcast,gfs,windy,47.168,-88.489,HANCOCK
-COS,-1.742,graphcast,gfs,windy,38.806,-104.701,COLORADO SPRINGS
-CPR,1.091,graphcast,gfs,windy,42.908,-106.464,CASPER/NATRONA INTL
-CPW,-1.397,graphcast,gfs,windy,37.45,-106.8,WOLF CREEK PASS (CDOT)
-CQX,0.626,graphcast,gfs,windy,41.688,-69.993,CHATHAM MUNI ARPT
-CRP,0.451,graphcast,gfs,windy,27.773,-97.513,CORPUS CHRISTI INTL
-CTB,-1.584,graphcast,gfs,windy,48.608,-112.376,CUT BANK (AWOS)
-CVS,-0.533,graphcast,gfs,windy,34.383,-103.322,CANNON AFB/CLOVIS
-CXY,-0.993,graphcast,gfs,windy,40.217,-76.852,HARRISBURG/CAPITAL
-DAG,-1.03,graphcast,gfs,windy,34.854,-116.786,BARSTOW-DAGGETT
-DAL,0.433,graphcast,gfs,windy,32.847,-96.852,DALLAS/LOVE FIELD
-DCA,-0.423,graphcast,gfs,windy,38.847,-77.035,WASHINGTON/NATIONAL
-DDC,-1.347,graphcast,gfs,windy,37.763,-99.965,Dodge City
-DET,-0.234,graphcast,gfs,windy,42.409,-83.01,DETROIT/CITY AIR
-DGW,-0.363,graphcast,gfs,windy,42.797,-105.386,DOUGLAS/CONVERSE COUNTY AIRPORT
-DIK,0.349,graphcast,gfs,windy,46.797,-102.802,DICKINSON
-DLF,-0.583,graphcast,gfs,windy,29.36,-100.778,LAUGHLIN AFB
-DLH,-0.474,graphcast,gfs,windy,46.842,-92.194,DULUTH
-DRA,-2.615,graphcast,gfs,windy,36.621,-116.028,MERCURY/DESERT ROCK
-DSM,-0.171,graphcast,gfs,windy,41.534,-93.653,Des Moines
-DVL,-0.746,graphcast,gfs,windy,48.115,-98.908,DEVILS_LAKE
-EAU,-0.668,graphcast,gfs,windy,44.866,-91.484,EAU CLAIRE
-EED,-0.569,graphcast,gfs,windy,34.766,-114.623,NEEDLES AIRPORT
-EGE,-1.488,graphcast,gfs,windy,39.643,-106.918,EAGLE CO. REGIONAL
-EKO,-1.561,graphcast,gfs,windy,40.824,-115.786,ELKO
-ELM,-0.495,graphcast,gfs,windy,42.157,-76.899,Elmira / Corning
-ELP,-0.929,graphcast,gfs,windy,31.811,-106.376,EL PASO INTL ARPT
-ELY,-1.981,graphcast,gfs,windy,39.295,-114.845,ELY/YELLAND FLD
-END,-0.525,graphcast,gfs,windy,36.339,-97.916,VANCE AFB/ENID
-ERI,-0.608,graphcast,gfs,windy,42.08,-80.18,ERIE INTL AIRPORT
-ESC,-0.245,graphcast,gfs,windy,45.723,-87.094,ESCANABA
-EVV,-0.041,graphcast,gfs,windy,38.044,-87.52,EVANSVILLE
-FAR,-0.015,graphcast,gfs,windy,46.925,-96.811,FARGO
-FHU,-1.52,graphcast,gfs,windy,31.588,-110.344,FORT HUACHUCA/LIBBY
-FMN,-0.06,graphcast,gfs,windy,36.744,-108.229,FARMINGTON REGIONAL
-FMY,-1.908,graphcast,gfs,windy,26.585,-81.861,FORT MYERS/PAGE FLD
-FRI,-1.571,graphcast,gfs,windy,39.053,-96.764,Fort Riley
-FRM,0.285,graphcast,gfs,windy,43.644,-94.416,FAIRMONT MUNI
-FSD,0.033,graphcast,gfs,windy,43.577,-96.754,SIOUX FALLS
-FTK,-0.823,graphcast,gfs,windy,37.907,-85.972,FORT KNOX/GODMAN
-FWA,0.539,graphcast,gfs,windy,40.972,-85.206,Fort Wayne
-GCC,-1.193,graphcast,gfs,windy,44.349,-105.539,Gillette
-GCK,-0.899,graphcast,gfs,windy,37.928,-100.724,GARDEN_CITY
-GEG,0.114,graphcast,gfs,windy,47.622,-117.528,SPOKANE INTL ARPT
-GGW,-0.512,graphcast,gfs,windy,48.214,-106.621,GLASGOW INTL ARPT
-GJT,-1.496,graphcast,gfs,windy,39.134,-108.54,GRAND JUNCTION
-GLD,-1.158,graphcast,gfs,windy,39.367,-101.693,GOODLAND
-GLH,-0.752,graphcast,gfs,windy,33.483,-90.986,GREENVILLE MUNI
-GNV,0.423,graphcast,gfs,windy,29.692,-82.276,GAINESVILLE RGNL
-GPI,-0.666,graphcast,gfs,windy,48.304,-114.264,KALISPELL
-GPT,0.148,graphcast,gfs,windy,30.407,-89.07,GULFPORT-BILOXI
-GRB,-1.098,graphcast,gfs,windy,44.479,-88.137,Ashwaubenon
-GRI,-0.351,graphcast,gfs,windy,40.968,-98.31,GRAND ISLAND
-GSO,-0.656,graphcast,gfs,windy,36.098,-79.944,GREENSBORO/PIEDMONT_(ASOS)
-GTB,-0.96,graphcast,gfs,windy,44.056,-75.72,FORT DRUM/WHEELER
-GUP,-1.315,graphcast,gfs,windy,35.511,-108.789,GALLUP MUNI/CLARKE
-HLN,-1.218,graphcast,gfs,windy,46.606,-111.964,HELENA REGIONAL
-HMN,-1.091,graphcast,gfs,windy,32.852,-106.108,HOLLOMAN AFB
-HOU,-0.209,graphcast,gfs,windy,29.638,-95.282,HOUSTON/WILL HOBBY
-HRO,-1.78,graphcast,gfs,windy,36.262,-93.155,HARRISON/BOONE CO.
-HUL,-0.204,graphcast,gfs,windy,46.123,-67.792,HOULTON INTL ARPT
-HVE,0.434,graphcast,gfs,windy,38.418,-110.704,Hanksville
-HVR,0.076,graphcast,gfs,windy,48.543,-109.763,Havre
-ILM,-0.421,graphcast,gfs,windy,34.27,-77.9,Wilmington Intl
-INL,0.334,graphcast,gfs,windy,48.56,-93.396,International Falls
-INW,-0.999,graphcast,gfs,windy,35.022,-110.722,WINSLOW (AUT)
-IWD,0.451,graphcast,gfs,windy,46.528,-90.131,IRONWOOD
-JDN,-0.532,graphcast,gfs,windy,47.326,-106.948,JORDAN (RAMOS)
-JMS,0.359,graphcast,gfs,windy,46.93,-98.68,JAMESTOWN
-JXN,-0.243,graphcast,gfs,windy,42.26,-84.459,JACKSON/REYNOLDS
-LAR,0.121,graphcast,gfs,windy,41.312,-105.675,LARAMIE/GEN. BREES
-LBB,-0.237,graphcast,gfs,windy,33.664,-101.823,LUBBOCK INTL ARPT
-LBF,-1.471,graphcast,gfs,windy,41.122,-100.669,North Platte
-LCK,-0.05,graphcast,gfs,windy,39.814,-82.928,RICKENBACKER ANG
-LFI,-0.047,graphcast,gfs,windy,37.083,-76.36,LANGLEY AFB/HAMPTON
-LGA,-0.345,graphcast,gfs,windy,40.779,-73.88,New York/LaGuardia
-LGB,-1.941,graphcast,gfs,windy,33.812,-118.147,LONG BEACH AIRPORT
-LIT,-0.698,graphcast,gfs,windy,34.727,-92.236,LITTLE ROCK/ADAMS
-LLJ,-1.772,graphcast,gfs,windy,44.523,-114.215,Challis
-LMT,-4.216,graphcast,gfs,windy,42.147,-121.724,KLAMATH FALLS/KINGS
-LND,-1.049,graphcast,gfs,windy,42.815,-108.73,LANDER/HUNT FIELD
-LNK,0.054,graphcast,gfs,windy,40.831,-96.763,Lincoln
-LOL,-2.678,graphcast,gfs,windy,40.068,-118.57,Lovelock / Derby Field
-LRD,-0.107,graphcast,gfs,windy,27.544,-99.462,LAREDO INTL AIRPORT
-LSE,-0.406,graphcast,gfs,windy,43.879,-91.253,La Crosse
-LSF,-0.16,graphcast,gfs,windy,32.337,-84.991,FORT BENNING
-LSV,-2.009,graphcast,gfs,windy,36.236,-115.034,NELLIS AFB
-LUK,0.212,graphcast,gfs,windy,39.103,-84.419,CINCINNAT/LUNKEN
-LVS,-1.95,graphcast,gfs,windy,35.654,-105.142,LAS VEGAS MUNICIPAL
-MAF,-0.497,graphcast,gfs,windy,31.947,-102.208,Midland Intl
-MCN,-0.579,graphcast,gfs,windy,32.693,-83.649,MACON/LEWIS WILSON
-MCW,-0.407,graphcast,gfs,windy,43.154,-93.326,MASON CITY
-MDW,0.934,graphcast,gfs,windy,41.786,-87.752,CHICAGO
-MEM,-1.06,graphcast,gfs,windy,35.061,-89.985,MEMPHIS INTL ARPT
-MIA,-1.735,graphcast,gfs,windy,25.788,-80.317,MIAMI INTL AIRPORT
-MKC,-0.495,graphcast,gfs,windy,39.123,-94.593,KANSAS CITY/DNTN
-MKE,-0.243,graphcast,gfs,windy,42.947,-87.897,MILWAUKEE
-MKO,-0.444,graphcast,gfs,windy,35.657,-95.361,MUSKOGEE/DAVIS FLD
-MLB,-0.129,graphcast,gfs,windy,28.103,-80.645,Melbourne Orlando Intl
-MLF,-1.435,graphcast,gfs,windy,38.427,-113.012,MILFORD MUNICIPAL
-MLI,0.895,graphcast,gfs,windy,41.448,-90.508,Moline
-MLS,-1.892,graphcast,gfs,windy,46.428,-105.886,MILES CITY
-MLU,-0.748,graphcast,gfs,windy,32.511,-92.038,MONROE REGIONAL
-MOT,-0.551,graphcast,gfs,windy,48.259,-101.28,MINOT_INTL
-MQI,-1.208,graphcast,gfs,windy,35.919,-75.696,MANTEO/DARE_CO_RGNL
-MRC,-0.136,graphcast,gfs,windy,35.554,-87.179,Columbia
-MSN,-0.654,graphcast,gfs,windy,43.141,-89.345,MADISON
-MSO,-0.533,graphcast,gfs,windy,46.921,-114.092,MISSOULA/BELL FIELD
-MSY,-0.624,graphcast,gfs,windy,29.993,-90.251,New Orleans - Louis Armstrong
-MUO,-1.605,graphcast,gfs,windy,43.044,-115.872,MOUNTAIN HOME AFB
-MWN,-0.8,graphcast,gfs,windy,44.271,-71.304,Mount Washington
-MXF,-1.011,graphcast,gfs,windy,32.383,-86.366,MAXWELL AFB/MONTGOM
-MYR,-1.225,graphcast,gfs,windy,33.68,-78.93,MYRTLE BEACH(CIV)
-OAK,-1.451,graphcast,gfs,windy,37.718,-122.233,Oakland
-OKC,0.011,graphcast,gfs,windy,35.389,-97.601,Oklahoma City
-OLF,-0.661,graphcast,gfs,windy,48.094,-105.575,WOLF POINT INTL
-OMA,-0.656,graphcast,gfs,windy,41.31,-95.899,OMAHA/EPPLEY
-OMH,-0.787,graphcast,gfs,windy,38.247,-78.046,ORANGE/ORANGE CO
-OMK,-1.023,graphcast,gfs,windy,48.464,-119.518,OMAK AIRPORT
-ONP,-0.243,graphcast,gfs,windy,44.58,-124.058,NEWPORT MUNICIP
-OSC,0.002,graphcast,gfs,windy,44.452,-83.394,OSCODA/WURTSMITH
-PBF,-0.118,graphcast,gfs,windy,34.175,-91.935,PINE BLUFF/GRIDER
-PDT,-0.88,graphcast,gfs,windy,45.695,-118.841,PENDLETON MUNICIPAL
-PGA,-0.376,graphcast,gfs,windy,36.926,-111.448,Page
-PHL,-0.33,graphcast,gfs,windy,39.873,-75.227,Philadelphia Intl
-PHX,-1.305,graphcast,gfs,windy,33.434,-112.012,PHOENIX/SKY HARBOR
-PIA,-0.707,graphcast,gfs,windy,40.668,-89.684,PEORIA
-PIH,-0.919,graphcast,gfs,windy,42.91,-112.596,POCATELLO MUNICIPAL
-PIR,-1.222,graphcast,gfs,windy,44.383,-100.286,PIERRE
-PKB,-0.187,graphcast,gfs,windy,39.34,-81.444,Parkersburg
-PLN,-0.27,graphcast,gfs,windy,45.571,-84.797,PELLSTON
-PNS,0.291,graphcast,gfs,windy,30.478,-87.187,PENSACOLA REGIONAL
-POB,-0.677,graphcast,gfs,windy,35.171,-79.014,POPE_AFB
-PQI,0.134,graphcast,gfs,windy,46.689,-68.045,PRESQUE ISLE (AWOS)
-PRB,-0.376,graphcast,gfs,windy,35.669,-120.629,Paso Robles
-PRC,-2.675,graphcast,gfs,windy,34.65,-112.42,PRESCOTT/LOVE FLD
-PSN,-0.314,graphcast,gfs,windy,31.78,-95.706,PALESTINE
-PSX,0.204,graphcast,gfs,windy,28.73,-96.25,PALACIOS MUNICIPAL
-RBG,-0.001,graphcast,gfs,windy,43.239,-123.356,ROSEBURG MUNICIPAL
-RBL,0.668,graphcast,gfs,windy,40.152,-122.254,RED BLUFF MUNICIPAL
-RCA,-1.061,graphcast,gfs,windy,44.145,-103.104,ELLSWORTH AFB
-RDM,-1.01,graphcast,gfs,windy,44.254,-121.15,REDMOND (AWOS)
-RKS,-1.655,graphcast,gfs,windy,41.594,-109.065,ROCK SPRINGS
-RME,-0.487,graphcast,gfs,windy,43.224,-75.395,Griffiss AFB / Rome
-RNO,-1.157,graphcast,gfs,windy,39.484,-119.771,Reno - Tahoe
-ROW,1.187,graphcast,gfs,windy,33.3,-104.53,ROSWELL/INDUSTRIAL
-RRT,0.29,graphcast,gfs,windy,48.941,-95.348,WARROAD
-RSL,-0.458,graphcast,gfs,windy,38.872,-98.812,RUSSELL
-RWL,-0.99,graphcast,gfs,windy,41.806,-107.2,RAWLINS MUNICIPAL
-SAN,-0.311,graphcast,gfs,windy,32.734,-117.184,SAN DIEGO/LINDBERG
-SAT,-1.491,graphcast,gfs,windy,29.53,-98.467,San Antonio
-SAW,-1.172,graphcast,gfs,windy,46.354,-87.395,GWINN/SAWYER AFB
-SCK,-0.918,graphcast,gfs,windy,37.894,-121.238,STOCKTON METRO
-SHR,-0.962,graphcast,gfs,windy,44.77,-106.97,SHERIDAN CO. ARPT
-SJT,-0.685,graphcast,gfs,windy,31.352,-100.495,SAN ANGELO/MATHIS
-SLC,-1.582,graphcast,gfs,windy,40.78,-111.97,SALT LAKE CITY INTL
-SLE,-0.183,graphcast,gfs,windy,44.91,-123.002,SALEM/MCNARY
-SPA,-0.729,graphcast,gfs,windy,34.916,-81.956,Spartanburg
-SPI,-0.552,graphcast,gfs,windy,39.845,-89.684,SPRINGFIELD
-SSC,-0.726,graphcast,gfs,windy,33.97,-80.47,SHAW AFB/SUMTER
-SSI,0.205,graphcast,gfs,windy,31.152,-81.391,BRUNSWICK/MALCOLM
-STL,-0.589,graphcast,gfs,windy,38.752,-90.373,ST. LOUIS
-STP,0.642,graphcast,gfs,windy,44.934,-93.06,ST. PAUL
-STS,-0.565,graphcast,gfs,windy,38.504,-122.811,Santa Rosa
-SVC,-1.281,graphcast,gfs,windy,32.637,-108.156,SILVER CITY/GRANT
-SZL,-1.997,graphcast,gfs,windy,38.73,-93.548,WHITEMAN AFB
-TAN,0.322,graphcast,gfs,windy,41.876,-71.021,TAUNTON MUNI AIRPORT
-TCM,0.046,graphcast,gfs,windy,47.138,-122.476,MC CHORD AFB/TACOMA
-TDZ,0.685,graphcast,gfs,windy,41.563,-83.476,TOLEDO
-TLH,0.356,graphcast,gfs,windy,30.394,-84.351,TALLAHASSEE RGNL
-TPA,0.327,graphcast,gfs,windy,27.962,-82.54,TAMPA INTL AIRPORT
-TPH,-1.592,graphcast,gfs,windy,38.05,-117.09,TONOPAH AIRPORT
-TRI,-0.511,graphcast,gfs,windy,36.475,-82.407,BRISTOL/TRI-CITY
-TUL,0.208,graphcast,gfs,windy,36.198,-95.888,TULSA INTL ARPT(AW)
-TUS,-1.833,graphcast,gfs,windy,32.12,-110.938,TUCSON INTL AIRPORT
-TVF,-0.852,graphcast,gfs,windy,48.066,-96.185,THIEF RIVER
-TYS,-1.125,graphcast,gfs,windy,35.818,-83.986,KNOXVILLE MUNICIPAL
-UCY,-0.521,graphcast,gfs,windy,36.38,-88.986,Everett-Stewart
+WAL,-0.644,graphcast,gfs,cold,37.941,-75.463,WALLOPS ISLAND STN
+YKM,-2.425,graphcast,gfs,cold,46.568,-120.544,YAKIMA AIR TERMINAL
+AAF,1.492,graphcast,gfs,windy,29.728,-85.027,APALACHICOLA MUNI (ASOS)
+AAT,-2.659,graphcast,gfs,windy,41.491,-120.564,ALTURAS (WAS O00)
+ABE,-0.203,graphcast,gfs,windy,40.651,-75.449,ALLENTOWN-BETHLEHEM
+ABI,-0.027,graphcast,gfs,windy,32.411,-99.682,Abilene
+ABQ,-0.461,graphcast,gfs,windy,35.042,-106.616,ALBUQUERQUE INTL
+ABR,0.023,graphcast,gfs,windy,45.45,-98.42,ABERDEEN
+ACT,-0.141,graphcast,gfs,windy,31.618,-97.228,Waco
+AGC,0.039,graphcast,gfs,windy,40.355,-79.922,PITTSBURGH/ALLEGHEN
+AIA,-1.444,graphcast,gfs,windy,42.057,-102.8,ALLIANCE
+AKR,-0.665,graphcast,gfs,windy,41.038,-81.467,Akron
+ALS,-0.824,graphcast,gfs,windy,37.439,-105.861,ALAMOSA MUNI(AWOS)
+ALW,-0.361,graphcast,gfs,windy,46.095,-118.289,WALLA WALLA RGN
+AMA,-1.067,graphcast,gfs,windy,35.219,-101.706,Amarillo - Rick Husband Intl
+ANJ,-1.045,graphcast,gfs,windy,46.479,-84.368,SAULT STE MARIE
+ANW,-0.314,graphcast,gfs,windy,42.579,-99.993,AINSWORTH MUNICI
+ARG,-1.651,graphcast,gfs,windy,36.125,-90.925,WALNUT RIDGE (AWOS)
+ATY,0.459,graphcast,gfs,windy,44.914,-97.155,WATERTOWN
+AXN,-0.417,graphcast,gfs,windy,45.866,-95.395,ALEXANDRIA
+BAM,-2.058,graphcast,gfs,windy,40.599,-116.874,Battle Mountain
+BFF,-2.381,graphcast,gfs,windy,41.874,-103.596,SCOTTSBLUFF
+BFL,-1.572,graphcast,gfs,windy,35.434,-119.054,BAKERSFIELD/MEADOWS
+BGR,-0.445,graphcast,gfs,windy,44.807,-68.828,BANGOR INTL ARPT
+BIL,-1.807,graphcast,gfs,windy,45.807,-108.542,BILLINGS/LOGAN INTL
+BIS,0.464,graphcast,gfs,windy,46.773,-100.746,BISMARCK
+BJI,0.161,graphcast,gfs,windy,47.509,-94.934,BEMIDJI
+BKE,-1.75,graphcast,gfs,windy,44.837,-117.809,BAKER MUNICIPAL
+BLH,-1.719,graphcast,gfs,windy,33.619,-114.717,BLYTHE AIRPORT
+BLI,1.184,graphcast,gfs,windy,48.793,-122.538,BELLINGHAM INTL
+BLU,0.193,graphcast,gfs,windy,39.275,-120.71,Blue Canyon - Nyack
+BNA,-0.125,graphcast,gfs,windy,36.119,-86.689,NASHVILLE METRO
+BNO,-1.354,graphcast,gfs,windy,43.595,-118.956,BURNS MUNI (AMO
+BOI,-0.289,graphcast,gfs,windy,43.567,-116.241,BOISE MUNICIPAL
+BOS,0.109,graphcast,gfs,windy,42.361,-71.01,BOSTON/LOGAN INTL
+BPI,-2.02,graphcast,gfs,windy,42.585,-110.111,Big Piney - Marbleton
+BRO,0.209,graphcast,gfs,windy,25.915,-97.423,BROWNSVILLE INTL
+BTM,-1.584,graphcast,gfs,windy,45.955,-112.498,BUTTE/BERT MOONEY
+BTR,-0.771,graphcast,gfs,windy,30.537,-91.147,BATON ROUGE/RYAN
+BTV,-0.845,graphcast,gfs,windy,44.47,-73.15,BURLINGTON INTL
+BUF,-0.178,graphcast,gfs,windy,42.941,-78.736,BUFFALO INTL ARPT
+BZN,-3.214,graphcast,gfs,windy,45.788,-111.161,BOZEMAN/GALLATIN
+CAO,-1.034,graphcast,gfs,windy,36.449,-103.154,Clayton
+CBM,-0.151,graphcast,gfs,windy,33.644,-88.444,COLUMBUS AFB
+CDC,-1.211,graphcast,gfs,windy,37.7,-113.1,CEDAR CITY MUNI
+CEC,1.449,graphcast,gfs,windy,41.784,-124.238,Crescent City
+CEF,0.141,graphcast,gfs,windy,42.194,-72.535,CHICOPEE/WESTOVER
+CHA,-0.056,graphcast,gfs,windy,35.035,-85.204,CHATTANOOGA/LOVELL
+CMX,0.238,graphcast,gfs,windy,47.168,-88.489,HANCOCK
+COS,-1.748,graphcast,gfs,windy,38.806,-104.701,COLORADO SPRINGS
+CPR,-0.331,graphcast,gfs,windy,42.908,-106.464,CASPER/NATRONA INTL
+CPW,-2.002,graphcast,gfs,windy,37.45,-106.8,WOLF CREEK PASS (CDOT)
+CQX,0.441,graphcast,gfs,windy,41.688,-69.993,CHATHAM MUNI ARPT
+CRP,0.264,graphcast,gfs,windy,27.773,-97.513,CORPUS CHRISTI INTL
+CTB,-1.78,graphcast,gfs,windy,48.608,-112.376,CUT BANK (AWOS)
+CVS,-0.16,graphcast,gfs,windy,34.383,-103.322,CANNON AFB/CLOVIS
+CXY,-1.044,graphcast,gfs,windy,40.217,-76.852,HARRISBURG/CAPITAL
+DAG,-1.453,graphcast,gfs,windy,34.854,-116.786,BARSTOW-DAGGETT
+DAL,0.208,graphcast,gfs,windy,32.847,-96.852,DALLAS/LOVE FIELD
+DCA,-0.261,graphcast,gfs,windy,38.847,-77.035,WASHINGTON/NATIONAL
+DDC,-1.439,graphcast,gfs,windy,37.763,-99.965,Dodge City
+DET,0.078,graphcast,gfs,windy,42.409,-83.01,DETROIT/CITY AIR
+DGW,-1.408,graphcast,gfs,windy,42.797,-105.386,DOUGLAS/CONVERSE COUNTY AIRPORT
+DIK,-0.387,graphcast,gfs,windy,46.797,-102.802,DICKINSON
+DLF,-1.165,graphcast,gfs,windy,29.36,-100.778,LAUGHLIN AFB
+DLH,-0.936,graphcast,gfs,windy,46.842,-92.194,DULUTH
+DRA,-2.914,graphcast,gfs,windy,36.621,-116.028,MERCURY/DESERT ROCK
+DSM,0.241,graphcast,gfs,windy,41.534,-93.653,Des Moines
+DVL,-0.513,graphcast,gfs,windy,48.115,-98.908,DEVILS_LAKE
+EAU,-0.952,graphcast,gfs,windy,44.866,-91.484,EAU CLAIRE
+EED,-1.036,graphcast,gfs,windy,34.766,-114.623,NEEDLES AIRPORT
+EGE,-2.289,graphcast,gfs,windy,39.643,-106.918,EAGLE CO. REGIONAL
+EKO,-1.365,graphcast,gfs,windy,40.824,-115.786,ELKO
+ELM,-0.453,graphcast,gfs,windy,42.157,-76.899,Elmira / Corning
+ELP,-0.766,graphcast,gfs,windy,31.811,-106.376,EL PASO INTL ARPT
+ELY,-2.751,graphcast,gfs,windy,39.295,-114.845,ELY/YELLAND FLD
+END,-0.429,graphcast,gfs,windy,36.339,-97.916,VANCE AFB/ENID
+ERI,-0.603,graphcast,gfs,windy,42.08,-80.18,ERIE INTL AIRPORT
+ESC,-0.229,graphcast,gfs,windy,45.723,-87.094,ESCANABA
+EVV,-0.676,graphcast,gfs,windy,38.044,-87.52,EVANSVILLE
+FAR,-0.1,graphcast,gfs,windy,46.925,-96.811,FARGO
+FHU,-1.612,graphcast,gfs,windy,31.588,-110.344,FORT HUACHUCA/LIBBY
+FMN,-1.307,graphcast,gfs,windy,36.744,-108.229,FARMINGTON REGIONAL
+FMY,-2.19,graphcast,gfs,windy,26.585,-81.861,FORT MYERS/PAGE FLD
+FRI,-1.707,graphcast,gfs,windy,39.053,-96.764,Fort Riley
+FRM,0.04,graphcast,gfs,windy,43.644,-94.416,FAIRMONT MUNI
+FSD,0.795,graphcast,gfs,windy,43.577,-96.754,SIOUX FALLS
+FTK,-0.678,graphcast,gfs,windy,37.907,-85.972,FORT KNOX/GODMAN
+FWA,0.416,graphcast,gfs,windy,40.972,-85.206,Fort Wayne
+GCC,-1.105,graphcast,gfs,windy,44.349,-105.539,Gillette
+GCK,-1.383,graphcast,gfs,windy,37.928,-100.724,GARDEN_CITY
+GEG,-0.324,graphcast,gfs,windy,47.622,-117.528,SPOKANE INTL ARPT
+GGW,-0.341,graphcast,gfs,windy,48.214,-106.621,GLASGOW INTL ARPT
+GJT,-1.301,graphcast,gfs,windy,39.134,-108.54,GRAND JUNCTION
+GLD,-0.841,graphcast,gfs,windy,39.367,-101.693,GOODLAND
+GLH,-0.528,graphcast,gfs,windy,33.483,-90.986,GREENVILLE MUNI
+GNV,0.161,graphcast,gfs,windy,29.692,-82.276,GAINESVILLE RGNL
+GPI,-0.591,graphcast,gfs,windy,48.304,-114.264,KALISPELL
+GPT,0.131,graphcast,gfs,windy,30.407,-89.07,GULFPORT-BILOXI
+GRB,-0.857,graphcast,gfs,windy,44.479,-88.137,Ashwaubenon
+GRI,-0.29,graphcast,gfs,windy,40.968,-98.31,GRAND ISLAND
+GSO,-0.583,graphcast,gfs,windy,36.098,-79.944,GREENSBORO/PIEDMONT_(ASOS)
+GTB,-0.91,graphcast,gfs,windy,44.056,-75.72,FORT DRUM/WHEELER
+GUP,-0.859,graphcast,gfs,windy,35.511,-108.789,GALLUP MUNI/CLARKE
+HLN,-1.1,graphcast,gfs,windy,46.606,-111.964,HELENA REGIONAL
+HMN,-0.914,graphcast,gfs,windy,32.852,-106.108,HOLLOMAN AFB
+HOU,-0.463,graphcast,gfs,windy,29.638,-95.282,HOUSTON/WILL HOBBY
+HRO,-1.758,graphcast,gfs,windy,36.262,-93.155,HARRISON/BOONE CO.
+HUL,-0.16,graphcast,gfs,windy,46.123,-67.792,HOULTON INTL ARPT
+HVE,-1.713,graphcast,gfs,windy,38.418,-110.704,Hanksville
+HVR,-0.926,graphcast,gfs,windy,48.543,-109.763,Havre
+ILM,-0.785,graphcast,gfs,windy,34.27,-77.9,Wilmington Intl
+INL,0.284,graphcast,gfs,windy,48.56,-93.396,International Falls
+INW,-1.281,graphcast,gfs,windy,35.022,-110.722,WINSLOW (AUT)
+IWD,0.462,graphcast,gfs,windy,46.528,-90.131,IRONWOOD
+JDN,-1.417,graphcast,gfs,windy,47.326,-106.948,JORDAN (RAMOS)
+JMS,0.331,graphcast,gfs,windy,46.93,-98.68,JAMESTOWN
+JXN,-0.088,graphcast,gfs,windy,42.26,-84.459,JACKSON/REYNOLDS
+LAR,-1.912,graphcast,gfs,windy,41.312,-105.675,LARAMIE/GEN. BREES
+LBB,-0.495,graphcast,gfs,windy,33.664,-101.823,LUBBOCK INTL ARPT
+LBF,-1.296,graphcast,gfs,windy,41.122,-100.669,North Platte
+LCK,-0.117,graphcast,gfs,windy,39.814,-82.928,RICKENBACKER ANG
+LFI,-0.016,graphcast,gfs,windy,37.083,-76.36,LANGLEY AFB/HAMPTON
+LGA,-0.262,graphcast,gfs,windy,40.779,-73.88,New York/LaGuardia
+LGB,-1.689,graphcast,gfs,windy,33.812,-118.147,LONG BEACH AIRPORT
+LIT,-0.425,graphcast,gfs,windy,34.727,-92.236,LITTLE ROCK/ADAMS
+LLJ,-1.732,graphcast,gfs,windy,44.523,-114.215,Challis
+LMT,-4.149,graphcast,gfs,windy,42.147,-121.724,KLAMATH FALLS/KINGS
+LND,-0.755,graphcast,gfs,windy,42.815,-108.73,LANDER/HUNT FIELD
+LNK,-0.151,graphcast,gfs,windy,40.831,-96.763,Lincoln
+LOL,-2.586,graphcast,gfs,windy,40.068,-118.57,Lovelock / Derby Field
+LRD,0.717,graphcast,gfs,windy,27.544,-99.462,LAREDO INTL AIRPORT
+LSE,-0.376,graphcast,gfs,windy,43.879,-91.253,La Crosse
+LSF,0.11,graphcast,gfs,windy,32.337,-84.991,FORT BENNING
+LSV,-2.079,graphcast,gfs,windy,36.236,-115.034,NELLIS AFB
+LUK,0.192,graphcast,gfs,windy,39.103,-84.419,CINCINNAT/LUNKEN
+LVS,-1.475,graphcast,gfs,windy,35.654,-105.142,LAS VEGAS MUNICIPAL
+MAF,-0.948,graphcast,gfs,windy,31.947,-102.208,Midland Intl
+MCN,-0.257,graphcast,gfs,windy,32.693,-83.649,MACON/LEWIS WILSON
+MCW,-0.435,graphcast,gfs,windy,43.154,-93.326,MASON CITY
+MDW,0.349,graphcast,gfs,windy,41.786,-87.752,CHICAGO
+MEM,-1.169,graphcast,gfs,windy,35.061,-89.985,MEMPHIS INTL ARPT
+MIA,-1.367,graphcast,gfs,windy,25.788,-80.317,MIAMI INTL AIRPORT
+MKC,-0.896,graphcast,gfs,windy,39.123,-94.593,KANSAS CITY/DNTN
+MKE,-0.002,graphcast,gfs,windy,42.947,-87.897,MILWAUKEE
+MKO,-0.705,graphcast,gfs,windy,35.657,-95.361,MUSKOGEE/DAVIS FLD
+MLB,-0.319,graphcast,gfs,windy,28.103,-80.645,Melbourne Orlando Intl
+MLF,-1.447,graphcast,gfs,windy,38.427,-113.012,MILFORD MUNICIPAL
+MLI,0.496,graphcast,gfs,windy,41.448,-90.508,Moline
+MLS,-2.12,graphcast,gfs,windy,46.428,-105.886,MILES CITY
+MLU,-0.246,graphcast,gfs,windy,32.511,-92.038,MONROE REGIONAL
+MOT,-0.394,graphcast,gfs,windy,48.259,-101.28,MINOT_INTL
+MQI,-0.051,graphcast,gfs,windy,35.919,-75.696,MANTEO/DARE_CO_RGNL
+MRC,-0.167,graphcast,gfs,windy,35.554,-87.179,Columbia
+MSN,-0.96,graphcast,gfs,windy,43.141,-89.345,MADISON
+MSO,-0.67,graphcast,gfs,windy,46.921,-114.092,MISSOULA/BELL FIELD
+MSY,-0.671,graphcast,gfs,windy,29.993,-90.251,New Orleans - Louis Armstrong
+MUO,-1.602,graphcast,gfs,windy,43.044,-115.872,MOUNTAIN HOME AFB
+MWN,-0.912,graphcast,gfs,windy,44.271,-71.304,Mount Washington
+MXF,-0.923,graphcast,gfs,windy,32.383,-86.366,MAXWELL AFB/MONTGOM
+MYR,-1.228,graphcast,gfs,windy,33.68,-78.93,MYRTLE BEACH(CIV)
+OAK,-1.392,graphcast,gfs,windy,37.718,-122.233,Oakland
+OKC,-0.127,graphcast,gfs,windy,35.389,-97.601,Oklahoma City
+OLF,-0.114,graphcast,gfs,windy,48.094,-105.575,WOLF POINT INTL
+OMA,-0.528,graphcast,gfs,windy,41.31,-95.899,OMAHA/EPPLEY
+OMH,-0.647,graphcast,gfs,windy,38.247,-78.046,ORANGE/ORANGE CO
+OMK,-0.9,graphcast,gfs,windy,48.464,-119.518,OMAK AIRPORT
+ONP,-0.357,graphcast,gfs,windy,44.58,-124.058,NEWPORT MUNICIP
+OSC,-0.198,graphcast,gfs,windy,44.452,-83.394,OSCODA/WURTSMITH
+PBF,0.157,graphcast,gfs,windy,34.175,-91.935,PINE BLUFF/GRIDER
+PDT,-2.191,graphcast,gfs,windy,45.695,-118.841,PENDLETON MUNICIPAL
+PGA,-0.045,graphcast,gfs,windy,36.926,-111.448,Page
+PHL,-0.221,graphcast,gfs,windy,39.873,-75.227,Philadelphia Intl
+PHX,-1.378,graphcast,gfs,windy,33.434,-112.012,PHOENIX/SKY HARBOR
+PIA,-1.235,graphcast,gfs,windy,40.668,-89.684,PEORIA
+PIH,-1.337,graphcast,gfs,windy,42.91,-112.596,POCATELLO MUNICIPAL
+PIR,-1.395,graphcast,gfs,windy,44.383,-100.286,PIERRE
+PKB,-0.424,graphcast,gfs,windy,39.34,-81.444,Parkersburg
+PLN,-0.935,graphcast,gfs,windy,45.571,-84.797,PELLSTON
+PNS,0.197,graphcast,gfs,windy,30.478,-87.187,PENSACOLA REGIONAL
+POB,-0.604,graphcast,gfs,windy,35.171,-79.014,POPE_AFB
+PQI,0.004,graphcast,gfs,windy,46.689,-68.045,PRESQUE ISLE (AWOS)
+PRB,-0.303,graphcast,gfs,windy,35.669,-120.629,Paso Robles
+PRC,-1.946,graphcast,gfs,windy,34.65,-112.42,PRESCOTT/LOVE FLD
+PSN,-0.081,graphcast,gfs,windy,31.78,-95.706,PALESTINE
+PSX,0.052,graphcast,gfs,windy,28.73,-96.25,PALACIOS MUNICIPAL
+RBG,-0.017,graphcast,gfs,windy,43.239,-123.356,ROSEBURG MUNICIPAL
+RBL,0.71,graphcast,gfs,windy,40.152,-122.254,RED BLUFF MUNICIPAL
+RCA,-1.362,graphcast,gfs,windy,44.145,-103.104,ELLSWORTH AFB
+RDM,-1.825,graphcast,gfs,windy,44.254,-121.15,REDMOND (AWOS)
+RKS,-1.444,graphcast,gfs,windy,41.594,-109.065,ROCK SPRINGS
+RME,-0.836,graphcast,gfs,windy,43.224,-75.395,Griffiss AFB / Rome
+RNO,-1.974,graphcast,gfs,windy,39.484,-119.771,Reno - Tahoe
+ROW,1.363,graphcast,gfs,windy,33.3,-104.53,ROSWELL/INDUSTRIAL
+RRT,0.257,graphcast,gfs,windy,48.941,-95.348,WARROAD
+RSL,-0.442,graphcast,gfs,windy,38.872,-98.812,RUSSELL
+RWL,-0.958,graphcast,gfs,windy,41.806,-107.2,RAWLINS MUNICIPAL
+SAN,-0.277,graphcast,gfs,windy,32.734,-117.184,SAN DIEGO/LINDBERG
+SAT,-1.601,graphcast,gfs,windy,29.53,-98.467,San Antonio
+SAW,-1.184,graphcast,gfs,windy,46.354,-87.395,GWINN/SAWYER AFB
+SCK,-0.692,graphcast,gfs,windy,37.894,-121.238,STOCKTON METRO
+SHR,-3.232,graphcast,gfs,windy,44.77,-106.97,SHERIDAN CO. ARPT
+SJT,-0.65,graphcast,gfs,windy,31.352,-100.495,SAN ANGELO/MATHIS
+SLC,-1.799,graphcast,gfs,windy,40.78,-111.97,SALT LAKE CITY INTL
+SLE,-1.137,graphcast,gfs,windy,44.91,-123.002,SALEM/MCNARY
+SPA,-0.703,graphcast,gfs,windy,34.916,-81.956,Spartanburg
+SPI,-0.963,graphcast,gfs,windy,39.845,-89.684,SPRINGFIELD
+SSC,-1.048,graphcast,gfs,windy,33.97,-80.47,SHAW AFB/SUMTER
+SSI,0.402,graphcast,gfs,windy,31.152,-81.391,BRUNSWICK/MALCOLM
+STL,-0.611,graphcast,gfs,windy,38.752,-90.373,ST. LOUIS
+STP,0.487,graphcast,gfs,windy,44.934,-93.06,ST. PAUL
+STS,-0.587,graphcast,gfs,windy,38.504,-122.811,Santa Rosa
+SVC,-1.123,graphcast,gfs,windy,32.637,-108.156,SILVER CITY/GRANT
+SZL,-2.162,graphcast,gfs,windy,38.73,-93.548,WHITEMAN AFB
+TAN,0.094,graphcast,gfs,windy,41.876,-71.021,TAUNTON MUNI AIRPORT
+TCM,-0.279,graphcast,gfs,windy,47.138,-122.476,MC CHORD AFB/TACOMA
+TDZ,-0.04,graphcast,gfs,windy,41.563,-83.476,TOLEDO
+TLH,0.476,graphcast,gfs,windy,30.394,-84.351,TALLAHASSEE RGNL
+TPA,0.178,graphcast,gfs,windy,27.962,-82.54,TAMPA INTL AIRPORT
+TPH,-2.358,graphcast,gfs,windy,38.05,-117.09,TONOPAH AIRPORT
+TRI,-0.701,graphcast,gfs,windy,36.475,-82.407,BRISTOL/TRI-CITY
+TUL,-0.633,graphcast,gfs,windy,36.198,-95.888,TULSA INTL ARPT(AW)
+TUS,-1.564,graphcast,gfs,windy,32.12,-110.938,TUCSON INTL AIRPORT
+TVF,-0.731,graphcast,gfs,windy,48.066,-96.185,THIEF RIVER
+TYS,-1.196,graphcast,gfs,windy,35.818,-83.986,KNOXVILLE MUNICIPAL
+UCY,-0.892,graphcast,gfs,windy,36.38,-88.986,Everett-Stewart
 UIL,-0.891,graphcast,gfs,windy,47.937,-124.563,QUILLAYUTE STATE
-VTN,-1.234,graphcast,gfs,windy,42.857,-100.549,VALENTINE
-WAL,-0.161,graphcast,gfs,windy,37.941,-75.463,WALLOPS ISLAND STN
-YKM,-0.276,graphcast,gfs,windy,46.568,-120.544,YAKIMA AIR TERMINAL
+VTN,-1.451,graphcast,gfs,windy,42.857,-100.549,VALENTINE
+WAL,-0.139,graphcast,gfs,windy,37.941,-75.463,WALLOPS ISLAND STN
+YKM,-0.369,graphcast,gfs,windy,46.568,-120.544,YAKIMA AIR TERMINAL
 AAF,-0.192,aigfs,gfs,hot,29.728,-85.027,APALACHICOLA MUNI (ASOS)
 AAT,-0.809,aigfs,gfs,hot,41.491,-120.564,ALTURAS (WAS O00)
 ABE,0.177,aigfs,gfs,hot,40.651,-75.449,ALLENTOWN-BETHLEHEM

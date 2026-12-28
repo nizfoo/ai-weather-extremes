@@ -9,8 +9,9 @@ fc = pd.concat([pd.read_csv(f, header=None, names=["model","version","init","ste
                 for f in glob.glob(f"{D}/forecasts/fc_*.csv")])
 fc["valid"] = pd.to_datetime(fc.valid); fc["init"] = pd.to_datetime(fc.init)
 fc = fc.drop_duplicates(["model","init","step","var"])
-# NOAA replaced GraphCast-GFS files for inits 2025-12-19..2026-02-28 with AIGFS development output (rewritten Mar 2026)
-fc = fc[~((fc.model == "graphcast") & fc.init.between("2025-12-19", "2026-02-28"))]
+# NOAA's GraphCast-GFS bucket holds AIGFS output from 2025-12-19 on (announced on its AWS registry page; the
+# Mar-May 2026 files match operational AIGFS to 0.02 C), so GraphCast-GFS is scored only up to 2025-12-18.
+fc = fc[~((fc.model == "graphcast") & (fc.init >= "2025-12-19"))]
 p = fc.pivot_table(index=["model","version","init","step","valid"], columns="var", values="value").reset_index()
 p["wspd"] = np.hypot(p.u10, p.v10)
 p["lead"] = p.step // 24; p["date"] = p.valid.dt.floor("D"); p["hh"] = p.valid.dt.hour

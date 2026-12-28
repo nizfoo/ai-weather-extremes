@@ -18,7 +18,7 @@ airport's own most extreme days, Mar 2024 to Dec 2026.
 | Pair | AI model | Physics partner |
 |---|---|---|
 | ECMWF | AIFS (experimental, then AIFS Single from Feb 2025) | IFS HRES |
-| NOAA | GraphCast-GFS (Mar 2024 to May 2026) | GFS |
+| NOAA | GraphCast-GFS (Apr 2024 to Dec 18, 2025) | GFS |
 | NOAA | AIGFS (operational from Apr 2026 in the archive; development test runs for Jan 2025 to Feb 2026) | GFS |
 
 Stations: 178 European and 228 US airports (one per 2-degree box), plus an initial single-station pilot (ETAR).
@@ -31,7 +31,7 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
    top/bottom 5% at each airport (so bias doesn't matter), every AI model flags as many extreme days as its
    physics partner, typically 1 to 7 percentage points more.
 2. **They undersell the size.** Beyond its usual gap with GFS, GraphCast-GFS runs 0.4 to 0.7 °C too cool on each
-   airport's 10 hottest days and 0.6 to 1.1 m/s too calm on its windiest hours, in both Europe and the US.
+   airport's 10 hottest days and 0.7 to 1.3 m/s too calm on its windiest hours, in both Europe and the US.
 3. **NOAA's AIGFS removes most of that.** On the same 2025 days its development runs are 0.4 to 0.8 °C warmer than
    GraphCast-GFS on the hottest days and 0.7 to 1.0 m/s windier on the windiest hours, and close to GFS.
 4. **ECMWF's AIFS matches IFS in Europe.** In the US it runs about 0.3 °C cool on heat and 0.5 to 1.1 °C too warm
@@ -41,20 +41,28 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
    0.4 to 0.5 °C for AIFS and GraphCast-GFS.
 6. **The two physics models differ about as much as AI differs from physics.** GFS runs 0.8 to 0.9 °C warmer than
    IFS on Europe's coldest nights.
+7. **A simple correction undoes the undersell.** A quantile stretch, learned from one small table per model and
+   tested on airports and days it never saw, lifts AI warning skill for each airport's top 5% heat, cold and wind
+   days well past the raw physics models, at the cost of more false alarms. See [correction/](correction/README.md).
 
 ![Europe](figures/europe/headline.png)
 ![US](figures/us/headline.png)
 
 ## Note on NOAA's GraphCast-GFS archive
 
-In `s3://noaa-nws-graphcastgfs-pds`, the dates `graphcastgfs.20251219` to `graphcastgfs.20260228` (72 days) hold
-AIGFS development output, not GraphCast-GFS, although the paths still say graphcastgfs. The bucket's
+From Dec 19, 2025 on, the files under the GraphCast-GFS paths in `s3://noaa-nws-graphcastgfs-pds` hold AIGFS output,
+not GraphCast-GFS, although the paths still say graphcastgfs. The bucket's
 [AWS registry page](https://registry.opendata.aws/noaa-nws-graphcastgfs-pds) does say that the GraphCastGFS-based
 EAGLE SOLO v1.0 ended on Dec 18, 2025 and that AIGFSdev2.1 forecasts began on Dec 19, 2025. What it doesn't say:
-the files now in place were written in March 2026, are about 85 MB instead of about 272 MB, and the 00Z files have
-the same checksums as `hindcast_aigfsdev2.5/`, so they look like a later development version that replaced the
-original files. Files from Mar 1, 2026 are GraphCast-sized again. Anyone pulling a continuous GraphCast-GFS series
-by path gets a different model for that winter. This analysis drops those days from GraphCast-GFS.
+the files for Dec 19, 2025 to Feb 28, 2026 were written in March 2026, are about 85 MB instead of about 272 MB, and
+the 00Z files have the same checksums as `hindcast_aigfsdev2.5/`. Files from Mar 1, 2026 are GraphCast-sized again,
+but their values match the operational AIGFS (`aigfs.YYYYMMDD/`) to within 0.02 °C and 0.002 m/s. Anyone pulling a
+continuous GraphCast-GFS series by path gets AIGFS after Dec 18, 2025.
+
+**Correction, Dec 28, 2026:** the first version of this repo dropped only Dec 19, 2025 to Feb 28, 2026 and kept
+Mar 1 to May 10, 2026 as GraphCast-GFS. All results now stop GraphCast-GFS at Dec 18, 2025. The damping gets
+slightly larger, and no conclusion changes: on the windiest hours at day 1, GraphCast-GFS minus GFS moved from
+−1.13 to −1.27 m/s in Europe and from −0.77 to −0.93 m/s in the US; heat moved by 0.05 °C or less.
 
 ## Method
 

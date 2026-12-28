@@ -8,9 +8,9 @@ aifs,windy,2280,-1.967,-1.695
 gfs,hot,2280,2.632,0.047
 gfs,cold,2280,-0.496,0.078
 gfs,windy,2280,1.346,-0.469
-graphcast,hot,2280,0.394,-0.08
-graphcast,cold,2280,0.495,0.38
-graphcast,windy,2280,-0.493,-1.614
+graphcast,hot,2280,0.388,-0.033
+graphcast,cold,2280,0.498,0.445
+graphcast,windy,2280,-2.126,-1.704
 aigfs,hot,2280,1.024,-0.016
 aigfs,cold,2280,0.297,-0.29
 aigfs,windy,2280,0.405,-0.853
