@@ -1,0 +1,271 @@
+region,model,var,lead,bias,mae,n
+Africa,aifs,tmax4,1,-0.78,1.49,118561
+Africa,aifs,tmax4,3,-0.783,1.57,118282
+Africa,aifs,tmax4,5,-0.767,1.699,118011
+Africa,aifs,tmin4,1,0.298,1.245,96408
+Africa,aifs,tmin4,3,0.333,1.303,96185
+Africa,aifs,tmin4,5,0.362,1.398,95942
+Africa,aifs,wmax4,1,-0.974,1.605,75579
+Africa,aifs,wmax4,3,-1.046,1.679,75393
+Africa,aifs,wmax4,5,-1.068,1.771,75210
+Africa,aigfs,tmax4,1,-0.76,1.7,29993
+Africa,aigfs,tmax4,3,-0.723,1.769,29767
+Africa,aigfs,tmax4,5,-0.689,1.908,29465
+Africa,aigfs,tmin4,1,0.789,1.7,24532
+Africa,aigfs,tmin4,3,0.781,1.722,24322
+Africa,aigfs,tmin4,5,0.813,1.784,24069
+Africa,aigfs,wmax4,1,-0.196,1.55,19397
+Africa,aigfs,wmax4,3,-0.29,1.614,19233
+Africa,aigfs,wmax4,5,-0.312,1.724,19038
+Africa,aigfs_hc,tmax4,1,-0.718,1.629,50973
+Africa,aigfs_hc,tmax4,3,-0.674,1.697,51000
+Africa,aigfs_hc,tmax4,5,-0.656,1.861,51009
+Africa,aigfs_hc,tmin4,1,0.696,1.668,41373
+Africa,aigfs_hc,tmin4,3,0.664,1.696,41415
+Africa,aigfs_hc,tmin4,5,0.653,1.765,41431
+Africa,aigfs_hc,wmax4,1,0.014,1.565,32324
+Africa,aigfs_hc,wmax4,3,-0.036,1.652,32347
+Africa,aigfs_hc,wmax4,5,-0.041,1.787,32350
+Africa,gfs,tmax4,1,-0.725,1.784,125936
+Africa,gfs,tmax4,3,-0.7,1.897,125936
+Africa,gfs,tmax4,5,-0.673,2.094,125936
+Africa,gfs,tmin4,1,0.768,1.758,102487
+Africa,gfs,tmin4,3,0.763,1.837,102487
+Africa,gfs,tmin4,5,0.778,1.935,102487
+Africa,gfs,wmax4,1,0.208,1.61,80245
+Africa,gfs,wmax4,3,0.183,1.699,80245
+Africa,gfs,wmax4,5,0.205,1.865,80245
+Africa,graphcast,tmax4,1,-0.729,1.579,72985
+Africa,graphcast,tmax4,3,-0.691,1.64,72989
+Africa,graphcast,tmax4,5,-0.669,1.793,72982
+Africa,graphcast,tmin4,1,-0.055,1.291,59252
+Africa,graphcast,tmin4,3,-0.079,1.33,59246
+Africa,graphcast,tmin4,5,-0.059,1.422,59245
+Africa,graphcast,wmax4,1,-0.997,1.639,46154
+Africa,graphcast,wmax4,3,-1.015,1.694,46161
+Africa,graphcast,wmax4,5,-1.014,1.783,46156
+Africa,ifs,tmax4,1,-1.009,1.649,125936
+Africa,ifs,tmax4,3,-1.011,1.75,125679
+Africa,ifs,tmax4,5,-0.999,1.905,125424
+Africa,ifs,tmin4,1,-0.275,1.351,102487
+Africa,ifs,tmin4,3,-0.305,1.423,102283
+Africa,ifs,tmin4,5,-0.314,1.538,102077
+Africa,ifs,wmax4,1,-0.677,1.494,80245
+Africa,ifs,wmax4,3,-0.691,1.569,80076
+Africa,ifs,wmax4,5,-0.666,1.68,79909
+Central America & Caribbean,aifs,tmax4,1,-1.81,2.048,31197
+Central America & Caribbean,aifs,tmax4,3,-1.812,2.071,31130
+Central America & Caribbean,aifs,tmax4,5,-1.811,2.094,31060
+Central America & Caribbean,aifs,tmin4,1,0.327,1.17,25284
+Central America & Caribbean,aifs,tmin4,3,0.348,1.185,25228
+Central America & Caribbean,aifs,tmin4,5,0.352,1.208,25169
+Central America & Caribbean,aifs,wmax4,1,-1.134,1.874,24548
+Central America & Caribbean,aifs,wmax4,3,-1.152,1.893,24497
+Central America & Caribbean,aifs,wmax4,5,-1.175,1.935,24437
+Central America & Caribbean,aigfs,tmax4,1,-1.664,1.986,7592
+Central America & Caribbean,aigfs,tmax4,3,-1.674,2.023,7528
+Central America & Caribbean,aigfs,tmax4,5,-1.659,2.038,7469
+Central America & Caribbean,aigfs,tmin4,1,-0.597,1.417,6097
+Central America & Caribbean,aigfs,tmin4,3,-0.608,1.445,6053
+Central America & Caribbean,aigfs,tmin4,5,-0.604,1.471,6001
+Central America & Caribbean,aigfs,wmax4,1,-0.783,1.775,5866
+Central America & Caribbean,aigfs,wmax4,3,-0.856,1.845,5822
+Central America & Caribbean,aigfs,wmax4,5,-0.9,1.912,5771
+Central America & Caribbean,aigfs_hc,tmax4,1,-1.339,1.837,13861
+Central America & Caribbean,aigfs_hc,tmax4,3,-1.309,1.844,13856
+Central America & Caribbean,aigfs_hc,tmax4,5,-1.273,1.867,13856
+Central America & Caribbean,aigfs_hc,tmin4,1,-0.432,1.585,11278
+Central America & Caribbean,aigfs_hc,tmin4,3,-0.447,1.65,11276
+Central America & Caribbean,aigfs_hc,tmin4,5,-0.422,1.675,11269
+Central America & Caribbean,aigfs_hc,wmax4,1,-0.764,1.875,10984
+Central America & Caribbean,aigfs_hc,wmax4,3,-0.863,1.956,10981
+Central America & Caribbean,aigfs_hc,wmax4,5,-0.873,2.024,10979
+Central America & Caribbean,gfs,tmax4,1,-1.597,2.023,33462
+Central America & Caribbean,gfs,tmax4,3,-1.697,2.131,33462
+Central America & Caribbean,gfs,tmax4,5,-1.759,2.219,33462
+Central America & Caribbean,gfs,tmin4,1,-0.553,1.485,27162
+Central America & Caribbean,gfs,tmin4,3,-0.593,1.525,27162
+Central America & Caribbean,gfs,tmin4,5,-0.588,1.558,27162
+Central America & Caribbean,gfs,wmax4,1,-0.504,1.747,26379
+Central America & Caribbean,gfs,wmax4,3,-0.532,1.825,26379
+Central America & Caribbean,gfs,wmax4,5,-0.531,1.89,26379
+Central America & Caribbean,graphcast,tmax4,1,-1.594,1.94,19720
+Central America & Caribbean,graphcast,tmax4,3,-1.558,1.957,19720
+Central America & Caribbean,graphcast,tmax4,5,-1.558,2.003,19719
+Central America & Caribbean,graphcast,tmin4,1,0.213,1.184,16061
+Central America & Caribbean,graphcast,tmin4,3,0.219,1.208,16062
+Central America & Caribbean,graphcast,tmin4,5,0.207,1.244,16062
+Central America & Caribbean,graphcast,wmax4,1,-1.139,1.87,15603
+Central America & Caribbean,graphcast,wmax4,3,-1.177,1.883,15602
+Central America & Caribbean,graphcast,wmax4,5,-1.195,1.92,15602
+Central America & Caribbean,ifs,tmax4,1,-1.845,2.105,33462
+Central America & Caribbean,ifs,tmax4,3,-1.874,2.162,33400
+Central America & Caribbean,ifs,tmax4,5,-1.894,2.206,33337
+Central America & Caribbean,ifs,tmin4,1,-0.281,1.305,27162
+Central America & Caribbean,ifs,tmin4,3,-0.326,1.33,27111
+Central America & Caribbean,ifs,tmin4,5,-0.346,1.367,27059
+Central America & Caribbean,ifs,wmax4,1,-0.948,1.711,26379
+Central America & Caribbean,ifs,wmax4,3,-1.015,1.767,26330
+Central America & Caribbean,ifs,wmax4,5,-0.997,1.808,26279
+South America,aifs,tmax4,1,-0.616,1.587,115274
+South America,aifs,tmax4,3,-0.603,1.677,115053
+South America,aifs,tmax4,5,-0.599,1.823,114836
+South America,aifs,tmin4,1,-0.214,1.285,84828
+South America,aifs,tmin4,3,-0.156,1.324,84659
+South America,aifs,tmin4,5,-0.11,1.404,84488
+South America,aifs,wmax4,1,-1.518,1.843,77500
+South America,aifs,wmax4,3,-1.574,1.895,77354
+South America,aifs,wmax4,5,-1.589,1.964,77195
+South America,aigfs,tmax4,1,-0.527,1.867,29213
+South America,aigfs,tmax4,3,-0.51,1.968,28968
+South America,aigfs,tmax4,5,-0.4,2.168,28724
+South America,aigfs,tmin4,1,-0.652,1.771,21861
+South America,aigfs,tmin4,3,-0.674,1.851,21688
+South America,aigfs,tmin4,5,-0.626,1.963,21512
+South America,aigfs,wmax4,1,-1.136,1.692,19849
+South America,aigfs,wmax4,3,-1.198,1.782,19697
+South America,aigfs,wmax4,5,-1.195,1.881,19536
+South America,aigfs_hc,tmax4,1,-0.585,1.879,51014
+South America,aigfs_hc,tmax4,3,-0.515,1.956,51019
+South America,aigfs_hc,tmax4,5,-0.403,2.116,51020
+South America,aigfs_hc,tmin4,1,-0.703,1.725,37126
+South America,aigfs_hc,tmin4,3,-0.665,1.776,37122
+South America,aigfs_hc,tmin4,5,-0.584,1.84,37108
+South America,aigfs_hc,wmax4,1,-1.101,1.754,34158
+South America,aigfs_hc,wmax4,3,-1.122,1.821,34166
+South America,aigfs_hc,wmax4,5,-1.12,1.899,34165
+South America,gfs,tmax4,1,-0.335,2.288,123699
+South America,gfs,tmax4,3,-0.332,2.463,123699
+South America,gfs,tmax4,5,-0.417,2.635,123699
+South America,gfs,tmin4,1,-0.456,1.742,91026
+South America,gfs,tmin4,3,-0.373,1.824,91026
+South America,gfs,tmin4,5,-0.368,1.931,91026
+South America,gfs,wmax4,1,-0.915,1.647,83105
+South America,gfs,wmax4,3,-0.877,1.703,83105
+South America,gfs,wmax4,5,-0.861,1.792,83105
+South America,graphcast,tmax4,1,-0.849,1.758,72003
+South America,graphcast,tmax4,3,-0.9,1.852,72032
+South America,graphcast,tmax4,5,-0.934,2.016,72045
+South America,graphcast,tmin4,1,-0.2,1.381,53048
+South America,graphcast,tmin4,3,-0.252,1.42,53059
+South America,graphcast,tmin4,5,-0.255,1.512,53066
+South America,graphcast,wmax4,1,-1.537,1.876,48328
+South America,graphcast,wmax4,3,-1.566,1.919,48348
+South America,graphcast,wmax4,5,-1.575,1.979,48360
+South America,ifs,tmax4,1,-1.025,1.879,123699
+South America,ifs,tmax4,3,-1.034,2.003,123462
+South America,ifs,tmax4,5,-1.047,2.159,123232
+South America,ifs,tmin4,1,-0.323,1.432,91026
+South America,ifs,tmin4,3,-0.284,1.5,90858
+South America,ifs,tmin4,5,-0.28,1.598,90688
+South America,ifs,wmax4,1,-1.187,1.638,83105
+South America,ifs,wmax4,3,-1.179,1.67,82949
+South America,ifs,wmax4,5,-1.163,1.737,82792
+South Asia,aifs,tmax4,1,-0.28,1.291,43587
+South Asia,aifs,tmax4,3,-0.368,1.374,43511
+South Asia,aifs,tmax4,5,-0.349,1.454,43415
+South Asia,aifs,tmin4,1,0.44,1.178,30926
+South Asia,aifs,tmin4,3,0.428,1.192,30873
+South Asia,aifs,tmin4,5,0.456,1.231,30813
+South Asia,aifs,wmax4,1,-1.148,1.448,27196
+South Asia,aifs,wmax4,3,-1.22,1.52,27142
+South Asia,aifs,wmax4,5,-1.252,1.564,27081
+South Asia,aigfs,tmax4,1,0.201,1.719,11523
+South Asia,aigfs,tmax4,3,0.224,1.802,11421
+South Asia,aigfs,tmax4,5,0.267,1.884,11329
+South Asia,aigfs,tmin4,1,0.413,1.433,8088
+South Asia,aigfs,tmin4,3,0.4,1.424,8020
+South Asia,aigfs,tmin4,5,0.426,1.449,7954
+South Asia,aigfs,wmax4,1,-0.383,1.281,7138
+South Asia,aigfs,wmax4,3,-0.464,1.323,7074
+South Asia,aigfs,wmax4,5,-0.469,1.371,7019
+South Asia,aigfs_hc,tmax4,1,0.238,1.612,18853
+South Asia,aigfs_hc,tmax4,3,0.298,1.698,18868
+South Asia,aigfs_hc,tmax4,5,0.371,1.773,18868
+South Asia,aigfs_hc,tmin4,1,0.328,1.483,13477
+South Asia,aigfs_hc,tmin4,3,0.338,1.515,13482
+South Asia,aigfs_hc,tmin4,5,0.375,1.551,13492
+South Asia,aigfs_hc,wmax4,1,-0.081,1.214,11899
+South Asia,aigfs_hc,wmax4,3,-0.087,1.24,11906
+South Asia,aigfs_hc,wmax4,5,-0.074,1.278,11910
+South Asia,gfs,tmax4,1,0.573,2.048,46494
+South Asia,gfs,tmax4,3,0.672,2.268,46494
+South Asia,gfs,tmax4,5,0.71,2.389,46494
+South Asia,gfs,tmin4,1,0.496,1.69,32929
+South Asia,gfs,tmin4,3,0.556,1.816,32929
+South Asia,gfs,tmin4,5,0.571,1.883,32929
+South Asia,gfs,wmax4,1,0.207,1.349,28991
+South Asia,gfs,wmax4,3,0.272,1.445,28991
+South Asia,gfs,wmax4,5,0.309,1.506,28991
+South Asia,graphcast,tmax4,1,-0.236,1.342,26639
+South Asia,graphcast,tmax4,3,-0.695,1.465,26638
+South Asia,graphcast,tmax4,5,-0.966,1.645,26634
+South Asia,graphcast,tmin4,1,0.015,1.117,18823
+South Asia,graphcast,tmin4,3,-0.185,1.116,18827
+South Asia,graphcast,tmin4,5,-0.28,1.144,18821
+South Asia,graphcast,wmax4,1,-1.052,1.426,16500
+South Asia,graphcast,wmax4,3,-1.087,1.467,16504
+South Asia,graphcast,wmax4,5,-1.1,1.508,16501
+South Asia,ifs,tmax4,1,-0.567,1.449,46494
+South Asia,ifs,tmax4,3,-0.499,1.58,46408
+South Asia,ifs,tmax4,5,-0.4,1.666,46324
+South Asia,ifs,tmin4,1,-0.714,1.323,32929
+South Asia,ifs,tmin4,3,-0.758,1.409,32871
+South Asia,ifs,tmin4,5,-0.731,1.454,32808
+South Asia,ifs,wmax4,1,-0.891,1.344,28991
+South Asia,ifs,wmax4,3,-0.886,1.38,28938
+South Asia,ifs,wmax4,5,-0.904,1.419,28879
+Southeast Asia & Pacific,aifs,tmax4,1,-1.241,1.713,74575
+Southeast Asia & Pacific,aifs,tmax4,3,-1.306,1.782,74413
+Southeast Asia & Pacific,aifs,tmax4,5,-1.316,1.827,74246
+Southeast Asia & Pacific,aifs,tmin4,1,0.436,1.055,65795
+Southeast Asia & Pacific,aifs,tmin4,3,0.427,1.068,65643
+Southeast Asia & Pacific,aifs,tmin4,5,0.429,1.083,65480
+Southeast Asia & Pacific,aifs,wmax4,1,-0.548,1.649,62713
+Southeast Asia & Pacific,aifs,wmax4,3,-0.65,1.695,62567
+Southeast Asia & Pacific,aifs,wmax4,5,-0.677,1.726,62416
+Southeast Asia & Pacific,aigfs,tmax4,1,-1.466,1.957,18656
+Southeast Asia & Pacific,aigfs,tmax4,3,-1.472,1.978,18509
+Southeast Asia & Pacific,aigfs,tmax4,5,-1.437,1.992,18358
+Southeast Asia & Pacific,aigfs,tmin4,1,-0.287,1.371,16385
+Southeast Asia & Pacific,aigfs,tmin4,3,-0.281,1.387,16254
+Southeast Asia & Pacific,aigfs,tmin4,5,-0.251,1.394,16126
+Southeast Asia & Pacific,aigfs,wmax4,1,-0.186,1.664,15716
+Southeast Asia & Pacific,aigfs,wmax4,3,-0.267,1.708,15597
+Southeast Asia & Pacific,aigfs,wmax4,5,-0.268,1.75,15480
+Southeast Asia & Pacific,aigfs_hc,tmax4,1,-1.166,1.79,32668
+Southeast Asia & Pacific,aigfs_hc,tmax4,3,-1.163,1.82,32662
+Southeast Asia & Pacific,aigfs_hc,tmax4,5,-1.18,1.876,32663
+Southeast Asia & Pacific,aigfs_hc,tmin4,1,-0.09,1.35,28949
+Southeast Asia & Pacific,aigfs_hc,tmin4,3,-0.094,1.375,28948
+Southeast Asia & Pacific,aigfs_hc,tmin4,5,-0.089,1.391,28954
+Southeast Asia & Pacific,aigfs_hc,wmax4,1,-0.027,1.64,27512
+Southeast Asia & Pacific,aigfs_hc,wmax4,3,-0.107,1.694,27508
+Southeast Asia & Pacific,aigfs_hc,wmax4,5,-0.109,1.738,27511
+Southeast Asia & Pacific,gfs,tmax4,1,-1.484,2.153,80023
+Southeast Asia & Pacific,gfs,tmax4,3,-1.593,2.266,80023
+Southeast Asia & Pacific,gfs,tmax4,5,-1.656,2.342,80023
+Southeast Asia & Pacific,gfs,tmin4,1,-0.265,1.301,70587
+Southeast Asia & Pacific,gfs,tmin4,3,-0.325,1.341,70587
+Southeast Asia & Pacific,gfs,tmin4,5,-0.35,1.375,70587
+Southeast Asia & Pacific,gfs,wmax4,1,0.154,1.622,67279
+Southeast Asia & Pacific,gfs,wmax4,3,0.125,1.668,67279
+Southeast Asia & Pacific,gfs,wmax4,5,0.156,1.725,67279
+Southeast Asia & Pacific,graphcast,tmax4,1,-1.636,1.954,46467
+Southeast Asia & Pacific,graphcast,tmax4,3,-1.682,2.013,46462
+Southeast Asia & Pacific,graphcast,tmax4,5,-1.681,2.052,46470
+Southeast Asia & Pacific,graphcast,tmin4,1,0.3,1.083,41058
+Southeast Asia & Pacific,graphcast,tmin4,3,0.28,1.121,41064
+Southeast Asia & Pacific,graphcast,tmin4,5,0.265,1.146,41067
+Southeast Asia & Pacific,graphcast,wmax4,1,-0.52,1.659,38990
+Southeast Asia & Pacific,graphcast,wmax4,3,-0.603,1.674,38996
+Southeast Asia & Pacific,graphcast,wmax4,5,-0.626,1.696,39003
+Southeast Asia & Pacific,ifs,tmax4,1,-1.696,2.003,80023
+Southeast Asia & Pacific,ifs,tmax4,3,-1.694,2.059,79868
+Southeast Asia & Pacific,ifs,tmax4,5,-1.679,2.094,79725
+Southeast Asia & Pacific,ifs,tmin4,1,-0.255,1.148,70587
+Southeast Asia & Pacific,ifs,tmin4,3,-0.266,1.178,70455
+Southeast Asia & Pacific,ifs,tmin4,5,-0.266,1.199,70320
+Southeast Asia & Pacific,ifs,wmax4,1,-0.2,1.525,67279
+Southeast Asia & Pacific,ifs,wmax4,3,-0.232,1.565,67155
+Southeast Asia & Pacific,ifs,wmax4,5,-0.233,1.596,67041

@@ -1,7 +1,8 @@
 # AI weather models on extremes: a station-based stress test
 
 Open verification of ECMWF's AIFS and NOAA's GraphCast-GFS and AIGFS against their physics partners (IFS, GFS)
-on record heat, cold and wind at 406 airports in Europe and the US, scored against METAR observations,
+on record heat, cold and wind at 406 airports in Europe and the US and 460 more in Africa, Asia, Latin America and
+the Pacific islands, scored against METAR observations,
 Mar 2024 to Dec 2026. Code, result tables and figures are all here and rebuild from public archives.
 
 **In short:** the AI models flag extreme days as often as the physics models, but undersell how extreme they are.
@@ -21,7 +22,8 @@ airport's own most extreme days, Mar 2024 to Dec 2026.
 | NOAA | GraphCast-GFS (Apr 2024 to Dec 18, 2025) | GFS |
 | NOAA | AIGFS (operational from Apr 2026 in the archive; development test runs for Jan 2025 to Feb 2026) | GFS |
 
-Stations: 178 European and 228 US airports (one per 2-degree box), plus an initial single-station pilot (ETAR).
+Stations: 178 European and 228 US airports (one per 2-degree box), 460 airports in 83 countries outside Europe and the US
+([global_south/](global_south/README.md)), plus an initial single-station pilot (ETAR).
 
 ## Findings
 
@@ -44,9 +46,16 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
 7. **A simple correction undoes the undersell.** A quantile stretch, learned from one small table per model and
    tested on airports and days it never saw, lifts AI warning skill for each airport's top 5% heat, cold and wind
    days well past the raw physics models, at the cost of more false alarms. See [correction/](correction/README.md).
+8. **The same holds outside Europe and the US.** At 460 airports in Africa, South Asia, Southeast Asia and the
+   Pacific, South America, and Central America and the Caribbean, no region shows AI models falling apart: AI-minus-physics
+   gaps are about as large as in Europe and the US or smaller. AIFS runs 0.2 °C cooler than IFS on heat there
+   (0.3 °C in Africa and Southeast Asia), so "AIFS matches IFS on heat" is a European result. GraphCast-GFS damping is
+   mostly a mid-latitude problem. Every model catches far fewer of the extremes there than in Europe and the US, and
+   many airports' records are too gappy to use. See [global_south/](global_south/README.md).
 
 ![Europe](figures/europe/headline.png)
 ![US](figures/us/headline.png)
+![Outside Europe and the US, by region](global_south/figures/gs_vs_europe_us_day3.png)
 
 ## Note on NOAA's GraphCast-GFS archive
 
@@ -122,7 +131,7 @@ If you use the results or code, please cite this repository (GitHub's "Cite this
 
 ## License
 
-Code in `scripts/` is under the [MIT License](LICENSE). The write-up, figures, result tables and station lists are
+Code in `scripts/`, `correction/scripts/` and `global_south/scripts/` is under the [MIT License](LICENSE). The write-up, figures, result tables and station lists are
 under [CC BY 4.0](LICENSE-CONTENT.md): free to use and adapt with credit. Results derived from ECMWF open data
 carry ECMWF's CC BY 4.0 attribution ("Contains modified ECMWF data"); please also credit NOAA and the Iowa
 Environmental Mesonet as listed above.

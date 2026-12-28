@@ -1,0 +1,7 @@
+region,boxes_checked,median_share_days_heat,median_share_days_cold,median_share_days_wind,airports_heat,airports_cold,airports_wind
+Africa,257.0,0.7,0.54,0.36,139.0,113.0,90.0
+Central America & Caribbean,92.0,0.22,0.0,0.0,35.0,28.0,28.0
+South America,207.0,0.83,0.54,0.45,128.0,94.0,87.0
+South Asia,84.0,0.78,0.01,0.01,50.0,35.0,32.0
+Southeast Asia & Pacific,106.0,0.9,0.91,0.85,84.0,73.0,73.0
+All,746.0,0.79,0.48,0.37,436.0,343.0,310.0

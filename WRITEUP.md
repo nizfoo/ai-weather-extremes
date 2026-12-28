@@ -97,6 +97,28 @@ Each AI model flags as many extreme days as its physics partner or more, and mos
 
 Taken together: AI guidance is at least as good at saying an extreme day is coming, but more conservative about how extreme. Older GraphCast-style models are too conservative; physics models more often oversell.
 
+## Outside Europe and the US: 460 airports
+
+The same test at airports in Africa, South Asia, Southeast Asia and the Pacific islands, South America, and Central America and the Caribbean, where free AI forecasts are most often offered as the way to get good forecasts and have been checked least. Of 1,017 airports checked, 460 in 83 countries had usable records (436 for heat, 343 for cold nights, 310 for wind; an airport counts for a category if at least 70% of its days have the reports that category needs). Each airport’s day runs on local solar time, which reproduces the European choice of hours exactly.
+
+Extreme-day gap beyond the normal-day gap, 3-day lead:
+
+| Pair | Extreme | Europe | US | Outside Europe and the US |
+| --- | --- | --- | --- | --- |
+| AIFS − IFS | Hottest days | +0.07 °C | −0.30 °C | −0.20 °C |
+| AIFS − IFS | Coldest nights | +0.22 °C | +0.53 °C | −0.06 °C |
+| GraphCast-GFS − GFS | Hottest days | −0.42 °C | −0.59 °C | −0.35 °C |
+| GraphCast-GFS − GFS | Windiest hours | −0.83 m/s | −0.59 m/s | −0.23 m/s |
+| AIGFS − GFS | Hottest days | +0.04 °C | −0.24 °C | 0.00 °C |
+
+- No region shows the AI models falling apart; gaps are about as large as in Europe and the US or smaller.
+- AIFS runs a little cooler than IFS on heat in every region outside Europe (−0.26 °C in Africa, −0.29 °C in Southeast Asia).
+- GraphCast-GFS damping is a mid-latitude problem: −0.78 m/s on wind at subtropical airports, none in the deep tropics. Its large heat gap in South America (−0.97 °C) comes mostly from GFS, which has no heat undersell there; against IFS, GraphCast is only about 0.2 °C more muted.
+- AI models still flag more of the extreme days than physics (1.7 to 5.1 points), but every model catches far fewer of them than in Europe and the US: about a third of the hottest 5% of days at day 3, against well over half.
+- Night closures limit what can be checked: most South Asian airports in the archive stop reporting at night, so its cold and wind results rest on about 30 airports, and Central America and the Caribbean is thinner still.
+
+Regional tables, coverage and caveats: [global_south/](global_south/README.md).
+
 ## Correcting the undersell
 
 A follow-up tests a simple fix: a quantile stretch that maps each model’s forecast anomalies onto the observed ones, learned from one small table per model. Scored on 203 airports and on days it never saw, it lifts the AI models’ warning skill for each airport’s top 5% heat, cold and wind days well past the raw physics models (AIFS at day 3: 0.43 to 0.57 on heat, 0.11 to 0.27 on wind, equitable threat score), at the cost of more false alarms and slightly larger errors on ordinary days. With both corrected, AIFS and GraphCast-GFS match or beat IFS and GFS; AIGFS trails GFS a little on heat. Details, the table and a script to apply it: [correction/](correction/README.md).
@@ -147,6 +169,7 @@ Below zero means the AI model ran colder or calmer than its physics partner, bey
 2. Look into the AIFS warm miss on US cold outbreaks at day 5, case by case, to see which events drive it.
 3. Ask NOAA to label which model each date in the GraphCast-GFS bucket holds.
 4. Done: a correction for the undersell, tested out of sample. See [correction/](correction/README.md).
+5. Done: the same test outside Europe and the US. See [global_south/](global_south/README.md).
 
 ## Files
 

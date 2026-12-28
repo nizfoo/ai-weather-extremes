@@ -1,0 +1,145 @@
+group,ai,base,category,n_stations,excess_gap,lo,hi
+Europe,aifs,ifs,hot,178,0.068,-0.08,0.206
+Europe,aifs,ifs,cold,178,0.225,0.031,0.45
+Europe,aifs,ifs,windy,178,-0.147,-0.245,-0.051
+Europe,graphcast,gfs,hot,178,-0.424,-0.648,-0.219
+Europe,graphcast,gfs,cold,178,-0.581,-0.747,-0.365
+Europe,graphcast,gfs,windy,178,-0.833,-1.026,-0.635
+Europe,aigfs,gfs,hot,178,0.039,-0.432,0.482
+Europe,aigfs,gfs,cold,178,-0.216,-0.293,-0.082
+Europe,aigfs,gfs,windy,178,-0.046,-0.152,0.069
+Europe,gfs,ifs,hot,178,-0.008,-0.301,0.333
+Europe,gfs,ifs,cold,178,0.902,0.716,1.061
+Europe,gfs,ifs,windy,178,0.697,0.559,0.831
+Europe,aigfs_hc,gfs,hot,178,0.225,0.123,0.33
+Europe,aigfs_hc,gfs,cold,178,-0.35,-0.699,0.019
+Europe,aigfs_hc,gfs,windy,178,0.105,-0.032,0.261
+Europe,aigfs_hc,graphcast,hot,178,0.605,0.379,0.776
+Europe,aigfs_hc,graphcast,cold,178,0.186,0.052,0.314
+Europe,aigfs_hc,graphcast,windy,178,0.921,0.8,1.042
+United States,aifs,ifs,hot,228,-0.299,-0.469,-0.125
+United States,aifs,ifs,cold,228,0.526,0.064,0.975
+United States,aifs,ifs,windy,228,-0.238,-0.305,-0.175
+United States,graphcast,gfs,hot,228,-0.587,-0.914,-0.301
+United States,graphcast,gfs,cold,228,-0.264,-0.651,0.285
+United States,graphcast,gfs,windy,228,-0.594,-0.829,-0.332
+United States,aigfs,gfs,hot,228,-0.235,-0.405,-0.078
+United States,aigfs,gfs,cold,228,-0.488,-0.571,-0.344
+United States,aigfs,gfs,windy,228,0.093,0.001,0.171
+United States,gfs,ifs,hot,228,0.354,0.102,0.616
+United States,gfs,ifs,cold,228,0.45,0.056,0.711
+United States,gfs,ifs,windy,228,0.364,0.247,0.482
+United States,aigfs_hc,gfs,hot,228,0.007,-0.146,0.178
+United States,aigfs_hc,gfs,cold,228,-0.438,-0.863,0.111
+United States,aigfs_hc,gfs,windy,228,0.155,0.062,0.254
+United States,aigfs_hc,graphcast,hot,228,0.357,0.168,0.537
+United States,aigfs_hc,graphcast,cold,228,-0.317,-0.762,-0.055
+United States,aigfs_hc,graphcast,windy,228,0.881,0.754,0.985
+All five regions,aifs,ifs,hot,436,-0.2,-0.272,-0.124
+Africa,aifs,ifs,hot,139,-0.255,-0.353,-0.16
+Central America & Caribbean,aifs,ifs,hot,35,-0.226,-0.359,-0.085
+South America,aifs,ifs,hot,128,-0.123,-0.265,0.023
+South Asia,aifs,ifs,hot,50,-0.08,-0.251,0.137
+Southeast Asia & Pacific,aifs,ifs,hot,84,-0.287,-0.465,-0.093
+All five regions,aifs,ifs,cold,343,-0.063,-0.115,-0.01
+Africa,aifs,ifs,cold,113,0.015,-0.084,0.1
+Central America & Caribbean,aifs,ifs,cold,28,-0.026,-0.184,0.198
+South America,aifs,ifs,cold,94,-0.213,-0.325,-0.087
+South Asia,aifs,ifs,cold,35,0.064,-0.125,0.302
+Southeast Asia & Pacific,aifs,ifs,cold,73,-0.06,-0.132,0.02
+All five regions,aifs,ifs,windy,310,-0.011,-0.062,0.04
+Africa,aifs,ifs,windy,90,-0.066,-0.149,0.02
+Central America & Caribbean,aifs,ifs,windy,28,-0.084,-0.219,0.051
+South America,aifs,ifs,windy,87,-0.064,-0.134,0.002
+South Asia,aifs,ifs,windy,32,0.067,-0.082,0.208
+Southeast Asia & Pacific,aifs,ifs,windy,73,0.115,-0.012,0.229
+All five regions,graphcast,gfs,hot,436,-0.354,-0.49,-0.212
+Africa,graphcast,gfs,hot,139,-0.057,-0.162,0.034
+Central America & Caribbean,graphcast,gfs,hot,35,-0.012,-0.128,0.112
+South America,graphcast,gfs,hot,128,-0.97,-1.206,-0.697
+South Asia,graphcast,gfs,hot,50,0.131,-0.222,0.494
+Southeast Asia & Pacific,graphcast,gfs,hot,84,-0.318,-0.553,-0.089
+All five regions,graphcast,gfs,cold,343,-0.161,-0.242,-0.085
+Africa,graphcast,gfs,cold,113,-0.364,-0.509,-0.213
+Central America & Caribbean,graphcast,gfs,cold,28,0.036,-0.054,0.134
+South America,graphcast,gfs,cold,94,-0.168,-0.297,-0.01
+South Asia,graphcast,gfs,cold,35,-0.043,-0.177,0.121
+Southeast Asia & Pacific,graphcast,gfs,cold,73,0.033,-0.056,0.109
+All five regions,graphcast,gfs,windy,310,-0.233,-0.303,-0.168
+Africa,graphcast,gfs,windy,90,-0.645,-0.803,-0.499
+Central America & Caribbean,graphcast,gfs,windy,28,0.086,-0.136,0.294
+South America,graphcast,gfs,windy,87,-0.186,-0.272,-0.11
+South Asia,graphcast,gfs,windy,32,-0.187,-0.409,0.038
+Southeast Asia & Pacific,graphcast,gfs,windy,73,0.077,-0.019,0.177
+All five regions,aigfs,gfs,hot,436,-0.003,-0.064,0.057
+Africa,aigfs,gfs,hot,139,0.012,-0.065,0.088
+Central America & Caribbean,aigfs,gfs,hot,35,0.18,0.057,0.32
+South America,aigfs,gfs,hot,128,-0.086,-0.259,0.053
+South Asia,aigfs,gfs,hot,50,0.183,-0.015,0.311
+Southeast Asia & Pacific,aigfs,gfs,hot,84,-0.091,-0.242,0.084
+All five regions,aigfs,gfs,cold,342,-0.038,-0.071,-0.002
+Africa,aigfs,gfs,cold,113,-0.037,-0.097,0.019
+Central America & Caribbean,aigfs,gfs,cold,27,-0.001,-0.075,0.069
+South America,aigfs,gfs,cold,94,-0.035,-0.105,0.038
+South Asia,aigfs,gfs,cold,35,-0.155,-0.273,0.012
+Southeast Asia & Pacific,aigfs,gfs,cold,73,0.001,-0.066,0.062
+All five regions,aigfs,gfs,windy,309,0.019,-0.042,0.083
+Africa,aigfs,gfs,windy,90,0.044,-0.103,0.173
+Central America & Caribbean,aigfs,gfs,windy,27,0.108,-0.009,0.21
+South America,aigfs,gfs,windy,87,-0.022,-0.099,0.064
+South Asia,aigfs,gfs,windy,32,0.062,-0.106,0.233
+Southeast Asia & Pacific,aigfs,gfs,windy,73,-0.018,-0.115,0.088
+All five regions,gfs,ifs,hot,436,0.014,-0.079,0.111
+Africa,gfs,ifs,hot,139,-0.322,-0.422,-0.226
+Central America & Caribbean,gfs,ifs,hot,35,-0.044,-0.164,0.071
+South America,gfs,ifs,hot,128,0.429,0.216,0.62
+South Asia,gfs,ifs,hot,50,-0.24,-0.499,0.03
+Southeast Asia & Pacific,gfs,ifs,hot,84,0.116,0.007,0.228
+All five regions,gfs,ifs,cold,343,0.185,0.124,0.248
+Africa,gfs,ifs,cold,113,0.481,0.37,0.584
+Central America & Caribbean,gfs,ifs,cold,28,-0.081,-0.201,0.075
+South America,gfs,ifs,cold,94,0.045,-0.053,0.134
+South Asia,gfs,ifs,cold,35,0.21,0.042,0.39
+Southeast Asia & Pacific,gfs,ifs,cold,73,-0.001,-0.069,0.071
+All five regions,gfs,ifs,windy,310,0.163,0.083,0.247
+Africa,gfs,ifs,windy,90,0.603,0.426,0.776
+Central America & Caribbean,gfs,ifs,windy,28,-0.209,-0.408,-0.015
+South America,gfs,ifs,windy,87,-0.03,-0.118,0.055
+South Asia,gfs,ifs,windy,32,0.085,-0.102,0.272
+Southeast Asia & Pacific,gfs,ifs,windy,73,0.028,-0.107,0.161
+All five regions,aigfs_hc,gfs,hot,436,0.017,-0.047,0.082
+Africa,aigfs_hc,gfs,hot,139,0.098,0.017,0.175
+Central America & Caribbean,aigfs_hc,gfs,hot,35,0.048,-0.105,0.175
+South America,aigfs_hc,gfs,hot,128,-0.118,-0.232,-0.006
+South Asia,aigfs_hc,gfs,hot,50,0.157,-0.137,0.439
+Southeast Asia & Pacific,aigfs_hc,gfs,hot,84,-0.005,-0.104,0.088
+All five regions,aigfs_hc,gfs,cold,343,-0.072,-0.116,-0.024
+Africa,aigfs_hc,gfs,cold,113,-0.112,-0.185,-0.035
+Central America & Caribbean,aigfs_hc,gfs,cold,28,-0.132,-0.23,0.021
+South America,aigfs_hc,gfs,cold,94,-0.101,-0.233,0.05
+South Asia,aigfs_hc,gfs,cold,35,0.02,-0.112,0.119
+Southeast Asia & Pacific,aigfs_hc,gfs,cold,73,0.008,-0.05,0.071
+All five regions,aigfs_hc,gfs,windy,310,0.019,-0.041,0.08
+Africa,aigfs_hc,gfs,windy,90,0.02,-0.109,0.151
+Central America & Caribbean,aigfs_hc,gfs,windy,28,0.242,0.1,0.39
+South America,aigfs_hc,gfs,windy,87,0.0,-0.08,0.08
+South Asia,aigfs_hc,gfs,windy,32,-0.016,-0.212,0.176
+Southeast Asia & Pacific,aigfs_hc,gfs,windy,73,-0.029,-0.16,0.109
+All five regions,aigfs_hc,graphcast,hot,436,0.242,0.19,0.297
+Africa,aigfs_hc,graphcast,hot,139,0.155,0.097,0.212
+Central America & Caribbean,aigfs_hc,graphcast,hot,35,0.1,-0.002,0.2
+South America,aigfs_hc,graphcast,hot,128,0.459,0.32,0.579
+South Asia,aigfs_hc,graphcast,hot,50,0.054,-0.023,0.156
+Southeast Asia & Pacific,aigfs_hc,graphcast,hot,84,0.229,0.144,0.311
+All five regions,aigfs_hc,graphcast,cold,343,0.114,0.05,0.177
+Africa,aigfs_hc,graphcast,cold,113,0.276,0.143,0.401
+Central America & Caribbean,aigfs_hc,graphcast,cold,28,-0.092,-0.149,-0.032
+South America,aigfs_hc,graphcast,cold,94,0.084,-0.017,0.182
+South Asia,aigfs_hc,graphcast,cold,35,0.11,-0.026,0.22
+Southeast Asia & Pacific,aigfs_hc,graphcast,cold,73,-0.012,-0.063,0.048
+All five regions,aigfs_hc,graphcast,windy,310,0.26,0.203,0.321
+Africa,aigfs_hc,graphcast,windy,90,0.634,0.508,0.775
+Central America & Caribbean,aigfs_hc,graphcast,windy,28,0.088,-0.033,0.212
+South America,aigfs_hc,graphcast,windy,87,0.202,0.117,0.298
+South Asia,aigfs_hc,graphcast,windy,32,0.309,0.194,0.427
+Southeast Asia & Pacific,aigfs_hc,graphcast,windy,73,-0.09,-0.188,0.012

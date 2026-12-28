@@ -1,0 +1,109 @@
+group,model,category,n,mean_fc_minus_obs,excess_over_station_bias,all_days_bias
+all,ifs,hot,4360,-0.154,0.999,-1.164
+all,ifs,cold,3430,-0.528,-0.211,-0.338
+all,ifs,windy,3100,0.492,1.254,-0.774
+all,aifs,hot,4360,-0.768,0.091,-0.867
+all,aifs,cold,3430,0.295,0.052,0.228
+all,aifs,windy,3100,-0.504,0.615,-1.134
+all,gfs,hot,4360,1.093,1.772,-0.689
+all,gfs,cold,3430,-0.302,-0.408,0.072
+all,gfs,windy,3100,2.145,2.325,-0.195
+all,graphcast,hot,4360,-0.928,0.081,-1.02
+all,graphcast,cold,3430,0.094,0.113,-0.035
+all,graphcast,windy,3100,-0.436,0.655,-1.101
+all,aigfs,hot,4360,-0.041,0.719,-0.765
+all,aigfs,cold,3420,0.101,0.09,-0.009
+all,aigfs,windy,3091,0.574,1.17,-0.617
+all,aigfs_hc,hot,4360,0.33,0.982,-0.664
+all,aigfs_hc,cold,3430,-0.021,-0.059,-0.003
+all,aigfs_hc,windy,3100,0.842,1.286,-0.453
+Africa,ifs,hot,1390,-0.223,0.769,-1.011
+Africa,ifs,cold,1130,-0.612,-0.326,-0.305
+Africa,ifs,windy,900,0.224,0.912,-0.691
+Africa,aifs,hot,1390,-0.796,-0.032,-0.783
+Africa,aifs,cold,1130,0.4,0.059,0.333
+Africa,aifs,windy,900,-0.811,0.232,-1.046
+Africa,gfs,hot,1390,0.348,1.016,-0.7
+Africa,gfs,cold,1130,0.264,-0.495,0.763
+Africa,gfs,windy,900,2.791,2.607,0.183
+Africa,graphcast,hot,1390,-0.629,0.039,-0.691
+Africa,graphcast,cold,1130,0.083,0.143,-0.079
+Africa,graphcast,windy,900,-0.636,0.378,-1.015
+Africa,aigfs,hot,1390,-0.357,0.347,-0.723
+Africa,aigfs,cold,1130,1.186,0.421,0.781
+Africa,aigfs,windy,900,1.156,1.44,-0.29
+Africa,aigfs_hc,hot,1390,-0.067,0.571,-0.674
+Africa,aigfs_hc,cold,1130,0.539,-0.121,0.664
+Africa,aigfs_hc,windy,900,1.441,1.49,-0.036
+Central America & Caribbean,ifs,hot,350,-1.102,0.764,-1.874
+Central America & Caribbean,ifs,cold,280,-0.018,0.278,-0.326
+Central America & Caribbean,ifs,windy,280,-0.017,0.966,-1.015
+Central America & Caribbean,aifs,hot,350,-1.694,0.101,-1.812
+Central America & Caribbean,aifs,cold,280,0.809,0.438,0.348
+Central America & Caribbean,aifs,windy,280,-0.531,0.583,-1.152
+Central America & Caribbean,gfs,hot,350,-0.53,1.153,-1.697
+Central America & Caribbean,gfs,cold,280,-0.419,0.14,-0.593
+Central America & Caribbean,gfs,windy,280,1.025,1.516,-0.532
+Central America & Caribbean,graphcast,hot,350,-1.295,0.273,-1.558
+Central America & Caribbean,graphcast,cold,280,0.485,0.254,0.219
+Central America & Caribbean,graphcast,windy,280,-0.792,0.369,-1.177
+Central America & Caribbean,aigfs,hot,350,-0.792,0.798,-1.674
+Central America & Caribbean,aigfs,cold,270,-0.483,0.092,-0.608
+Central America & Caribbean,aigfs,windy,271,0.191,1.011,-0.856
+Central America & Caribbean,aigfs_hc,hot,350,-0.43,0.879,-1.309
+Central America & Caribbean,aigfs_hc,cold,280,-0.133,0.287,-0.447
+Central America & Caribbean,aigfs_hc,windy,280,0.043,0.903,-0.863
+South America,ifs,hot,1280,0.142,1.18,-1.034
+South America,ifs,cold,940,-0.28,-0.028,-0.284
+South America,ifs,windy,870,-0.142,1.04,-1.179
+South America,aifs,hot,1280,-0.362,0.242,-0.603
+South America,aifs,cold,940,-0.13,-0.002,-0.156
+South America,aifs,windy,870,-1.221,0.349,-1.574
+South America,gfs,hot,1280,2.323,2.663,-0.332
+South America,gfs,cold,940,-0.524,-0.192,-0.373
+South America,gfs,windy,870,0.627,1.51,-0.877
+South America,graphcast,hot,1280,-0.813,0.094,-0.9
+South America,graphcast,cold,940,0.006,0.231,-0.252
+South America,graphcast,windy,870,-1.338,0.225,-1.566
+South America,aigfs,hot,1280,0.161,0.674,-0.51
+South America,aigfs,cold,940,-0.605,0.061,-0.674
+South America,aigfs,windy,870,-0.403,0.798,-1.198
+South America,aigfs_hc,hot,1280,0.797,1.316,-0.515
+South America,aigfs_hc,cold,940,-0.452,0.142,-0.665
+South America,aigfs_hc,windy,870,-0.229,0.899,-1.122
+South Asia,ifs,hot,500,0.811,1.298,-0.499
+South Asia,ifs,cold,350,-1.07,-0.331,-0.758
+South Asia,ifs,windy,320,0.576,1.46,-0.886
+South Asia,aifs,hot,500,-0.42,-0.064,-0.368
+South Asia,aifs,cold,350,0.348,-0.095,0.428
+South Asia,aifs,windy,320,-0.427,0.792,-1.22
+South Asia,gfs,hot,500,3.216,2.55,0.672
+South Asia,gfs,cold,350,0.198,-0.402,0.556
+South Asia,gfs,windy,320,3.347,3.067,0.272
+South Asia,graphcast,hot,500,-0.802,-0.118,-0.695
+South Asia,graphcast,cold,350,-0.328,-0.154,-0.185
+South Asia,graphcast,windy,320,-0.366,0.727,-1.087
+South Asia,aigfs,hot,500,1.841,1.624,0.224
+South Asia,aigfs,cold,350,0.384,-0.021,0.4
+South Asia,aigfs,windy,320,0.838,1.288,-0.464
+South Asia,aigfs_hc,hot,500,1.701,1.414,0.298
+South Asia,aigfs_hc,cold,350,-0.014,-0.383,0.338
+South Asia,aigfs_hc,windy,320,1.438,1.514,-0.087
+Southeast Asia & Pacific,ifs,hot,840,-0.679,1.016,-1.694
+Southeast Asia & Pacific,ifs,cold,730,-0.655,-0.395,-0.266
+Southeast Asia & Pacific,ifs,windy,730,1.737,1.953,-0.232
+Southeast Asia & Pacific,aifs,hot,840,-1.177,0.136,-1.306
+Southeast Asia & Pacific,aifs,cold,730,0.462,0.032,0.427
+Southeast Asia & Pacific,aifs,windy,730,0.703,1.339,-0.65
+Southeast Asia & Pacific,gfs,hot,840,-0.132,1.463,-1.593
+Southeast Asia & Pacific,gfs,cold,730,-1.106,-0.785,-0.325
+Southeast Asia & Pacific,gfs,windy,730,3.06,2.933,0.125
+Southeast Asia & Pacific,graphcast,hot,840,-1.53,0.155,-1.682
+Southeast Asia & Pacific,graphcast,cold,730,0.272,-0.015,0.28
+Southeast Asia & Pacific,graphcast,windy,730,0.99,1.585,-0.603
+Southeast Asia & Pacific,aigfs,hot,840,-0.646,0.824,-1.472
+Southeast Asia & Pacific,aigfs,cold,730,-0.57,-0.316,-0.281
+Southeast Asia & Pacific,aigfs,windy,730,1.046,1.286,-0.267
+Southeast Asia & Pacific,aigfs_hc,hot,840,-0.231,0.935,-1.163
+Southeast Asia & Pacific,aigfs_hc,cold,730,-0.294,-0.201,-0.094
+Southeast Asia & Pacific,aigfs_hc,windy,730,1.424,1.541,-0.107
