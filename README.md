@@ -1,5 +1,16 @@
 # AI weather models on extremes: a station-based stress test
 
+Open verification of ECMWF's AIFS and NOAA's GraphCast-GFS and AIGFS against their physics partners (IFS, GFS)
+on record heat, cold and wind at 406 airports in Europe and the US, scored against METAR observations,
+Mar 2024 to Dec 2026. Code, result tables and figures are all here and rebuild from public archives.
+
+**In short:** the AI models flag extreme days as often as the physics models, but undersell how extreme they are.
+GraphCast-GFS runs consistently too cool on heat and too calm on wind; NOAA's newer AIGFS fixes most of that.
+AIFS matches IFS in Europe but runs about 1 °C too warm on US cold outbreaks at day 5. The physics models
+overshoot in the other direction, and GFS and IFS differ from each other about as much as AI differs from physics.
+
+![Summary: AI minus physics error on extreme days, 3-day forecasts, Europe and US](figures/summary_day3.png)
+
 How do today's operational AI weather models handle extreme heat, cold and wind compared with the physics
 models they run beside? This repo scores five global models against airport observations (METARs) on each
 airport's own most extreme days, Mar 2024 to Dec 2026.
@@ -80,6 +91,7 @@ for m in ifs aifs gfs graphcast aigfs aigfs_hc; do
 done
 python3 scripts/14_score_europe.py europe/obs_daily.csv europe/obs_daily_stations.csv europe/fc europe/out europe/fig "European airports"
 python3 scripts/15_extreme_skill.py europe/out/european_pairs.parquet europe/out/extreme_skill.csv
+python3 scripts/16_summary_figure.py results figures/summary_day3.png   # the summary figure above
 ```
 Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts rebuild them from the public archives.
 
@@ -90,6 +102,11 @@ Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts r
 - METARs from the Iowa Environmental Mesonet ASOS/METAR archive, Iowa State University.
 - Background: Zhang et al. (2026), Science Advances, doi:10.1126/sciadv.aec1433, which found older AI models
   (GraphCast, Pangu, FuXi) did worse than ECMWF HRES on record-breaking extremes in 2018 and 2020.
+
+## Citing
+
+If you use the results or code, please cite this repository (GitHub's "Cite this repository" button reads
+[CITATION.cff](CITATION.cff)) and the data providers listed above.
 
 ## License
 

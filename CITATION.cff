@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite it as below."
+title: "AI weather models on extremes: a station-based stress test"
+abstract: "Verification of ECMWF AIFS, NOAA GraphCast-GFS and AIGFS against IFS and GFS on each airport's most extreme heat, cold and wind days at 178 European and 228 US airports, scored against METAR observations, March 2024 to December 2026."
+authors:
+  - alias: nizfoo
+type: software
+repository-code: "https://github.com/nizfoo/ai-weather-extremes"
+license: MIT
+date-released: 2026-12-28
+keywords:
+  - weather forecasting
+  - forecast verification
+  - machine learning weather prediction
+  - AIFS
+  - GraphCast
+  - AIGFS
+  - extreme weather
