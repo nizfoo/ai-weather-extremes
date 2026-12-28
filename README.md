@@ -45,12 +45,16 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
 ![Europe](figures/europe/headline.png)
 ![US](figures/us/headline.png)
 
-## A problem in NOAA's open archive
+## Note on NOAA's GraphCast-GFS archive
 
-In `s3://noaa-nws-graphcastgfs-pds`, the GraphCast-GFS files under `graphcastgfs.20251219` to
-`graphcastgfs.20260228` (72 days) were rewritten in March 2026 with AIGFS output: the files shrink from about
-272 MB to about 85 MB, and their values match `hindcast_aigfsdev2.5/` exactly. The paths still say GraphCast.
-This analysis drops those days from GraphCast-GFS.
+In `s3://noaa-nws-graphcastgfs-pds`, the dates `graphcastgfs.20251219` to `graphcastgfs.20260228` (72 days) hold
+AIGFS development output, not GraphCast-GFS, although the paths still say graphcastgfs. The bucket's
+[AWS registry page](https://registry.opendata.aws/noaa-nws-graphcastgfs-pds) does say that the GraphCastGFS-based
+EAGLE SOLO v1.0 ended on Dec 18, 2025 and that AIGFSdev2.1 forecasts began on Dec 19, 2025. What it doesn't say:
+the files now in place were written in March 2026, are about 85 MB instead of about 272 MB, and the 00Z files have
+the same checksums as `hindcast_aigfsdev2.5/`, so they look like a later development version that replaced the
+original files. Files from Mar 1, 2026 are GraphCast-sized again. Anyone pulling a continuous GraphCast-GFS series
+by path gets a different model for that winter. This analysis drops those days from GraphCast-GFS.
 
 ## Method
 

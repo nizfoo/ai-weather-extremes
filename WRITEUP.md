@@ -97,9 +97,9 @@ Each AI model flags as many extreme days as its physics partner or more, and mos
 
 Taken together: AI guidance is at least as good at saying an extreme day is coming, but more conservative about how extreme. Older GraphCast-style models are too conservative; physics models more often oversell.
 
-## A problem in NOAA’s archive
+## A note on NOAA’s archive
 
-NOAA overwrote the GraphCast-GFS files for 72 days, Dec 19, 2025 to Feb 28, 2026, with AIGFS output in Mar 2026. The paths and file names still say GraphCast. Anyone scoring GraphCast-GFS from the open archive over that winter is scoring AIGFS without knowing it. This analysis drops those days from GraphCast-GFS.
+For 72 days, Dec 19, 2025 to Feb 28, 2026, the files under the GraphCast-GFS paths hold AIGFS development output. The bucket’s AWS registry page does note that the GraphCastGFS-based EAGLE SOLO v1.0 ended on Dec 18, 2025 and that AIGFSdev2.1 forecasts began on Dec 19, 2025. It doesn’t say that the files now there were written in Mar 2026 and match the later `hindcast_aigfsdev2.5` runs, or that GraphCast-sized files return from Mar 1, 2026. The paths and file names still say GraphCast, so anyone scoring GraphCast-GFS by path over that winter is scoring AIGFS. This analysis drops those days from GraphCast-GFS.
 
 ## Appendix: single-station pilot (ETAR)
 
@@ -139,7 +139,7 @@ Below zero means the AI model ran colder or calmer than its physics partner, bey
 
 1. Add ensembles (AIFS ENS, IFS ENS, NOAA’s AIGEFS) and probabilistic scores. That is where the forecasting value of AI models is moving.
 2. Look into the AIFS warm miss on US cold outbreaks at day 5, case by case, to see which events drive it.
-3. Tell NOAA about the overwritten GraphCast-GFS files, so the archive gets labeled correctly.
+3. Ask NOAA to label which model each date in the GraphCast-GFS bucket holds.
 
 ## Files
 
