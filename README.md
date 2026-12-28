@@ -90,3 +90,10 @@ Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts r
 - METARs from the Iowa Environmental Mesonet ASOS/METAR archive, Iowa State University.
 - Background: Zhang et al. (2026), Science Advances, doi:10.1126/sciadv.aec1433, which found older AI models
   (GraphCast, Pangu, FuXi) did worse than ECMWF HRES on record-breaking extremes in 2018 and 2020.
+
+## License
+
+Code in `scripts/` is under the [MIT License](LICENSE). The write-up, figures, result tables and station lists are
+under [CC BY 4.0](LICENSE-CONTENT.md): free to use and adapt with credit. Results derived from ECMWF open data
+carry ECMWF's CC BY 4.0 attribution ("Contains modified ECMWF data"); please also credit NOAA and the Iowa
+Environmental Mesonet as listed above.
