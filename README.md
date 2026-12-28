@@ -1,0 +1,92 @@
+# AI weather models on extremes: a station-based stress test
+
+How do today's operational AI weather models handle extreme heat, cold and wind compared with the physics
+models they run beside? This repo scores five global models against airport observations (METARs) on each
+airport's own most extreme days, Mar 2024 to Dec 2026.
+
+| Pair | AI model | Physics partner |
+|---|---|---|
+| ECMWF | AIFS (experimental, then AIFS Single from Feb 2025) | IFS HRES |
+| NOAA | GraphCast-GFS (Mar 2024 to May 2026) | GFS |
+| NOAA | AIGFS (operational from Apr 2026 in the archive; development test runs for Jan 2025 to Feb 2026) | GFS |
+
+Stations: a pilot at Ramstein Air Base (ETAR), then 178 European and 228 US airports (one per 2-degree box).
+
+## Findings
+
+Full write-up with tables: [WRITEUP.md](WRITEUP.md).
+
+1. **AI models spot extremes as often as physics models, or more often.** Judged against each model's own
+   top/bottom 5% at each airport (so bias doesn't matter), every AI model flags as many extreme days as its
+   physics partner, typically 1 to 7 percentage points more.
+2. **They undersell the size.** Beyond its usual gap with GFS, GraphCast-GFS runs 0.4 to 0.7 °C too cool on each
+   airport's 10 hottest days and 0.6 to 1.1 m/s too calm on its windiest hours, in both Europe and the US.
+3. **NOAA's AIGFS removes most of that.** On the same 2025 days its development runs are 0.4 to 0.8 °C warmer than
+   GraphCast-GFS on the hottest days and 0.7 to 1.0 m/s windier on the windiest hours, and close to GFS.
+4. **ECMWF's AIFS matches IFS in Europe.** In the US it runs about 0.3 °C cool on heat and 0.5 to 1.1 °C too warm
+   on the coldest outbreaks at 3 to 5 days out, relative to IFS.
+5. **Physics models fail the other way.** On their own most extreme forecasts they overshoot more: in the US,
+   IFS ran 1.8 °C and GFS 2.6 °C hotter than observed on their hottest forecasts (beyond normal bias), against
+   0.4 to 0.5 °C for AIFS and GraphCast-GFS.
+6. **The two physics models differ about as much as AI differs from physics.** GFS runs 0.8 to 0.9 °C warmer than
+   IFS on Europe's coldest nights.
+
+![Europe](figures/europe/headline.png)
+![US](figures/us/headline.png)
+
+## A problem in NOAA's open archive
+
+In `s3://noaa-nws-graphcastgfs-pds`, the GraphCast-GFS files under `graphcastgfs.20251219` to
+`graphcastgfs.20260228` (72 days) were rewritten in March 2026 with AIGFS output: the files shrink from about
+272 MB to about 85 MB, and their values match `hindcast_aigfsdev2.5/` exactly. The paths still say GraphCast.
+This analysis drops those days from GraphCast-GFS.
+
+## Method
+
+- **Forecasts:** 00Z runs, 0.25° grids, leads of 1, 3 and 5 days, valid at 00/06/12/18Z, bilinearly interpolated
+  to each airport. Read with HTTP byte-range requests from public GRIB2 archives, one download per field for all
+  stations (`scripts/03_fetch.py`, `scripts/12_fetch_grid.py`).
+- **Observations:** routine and special METARs from the Iowa Environmental Mesonet, with reports from other
+  stations removed and >6 °C spikes dropped (`scripts/01_obs.py`, `scripts/13_obs_europe.py`).
+- **Daily values:** the AI models output every 6 hours, so models and observations are both sampled at
+  00/06/12/18Z. Max T = highest of 06/12/18Z, min T = lowest of 00/06Z, wind = highest 10 m speed.
+- **Extremes:** each airport's 10 hottest days (daily max), 10 coldest nights (daily min) and 10 windiest synoptic
+  hours, within each AI/physics pair's common period.
+- **Headline statistic:** AI error minus physics error on extreme days, minus the same gap on that airport's
+  normal days in the same months. This cancels station offsets and the regression-to-the-mean effect of picking
+  days because they were extreme. Uncertainty: 90% bootstrap that resamples whole weeks.
+- **Detection:** `scripts/15_extreme_skill.py` (hit rate and SEDI on top/bottom-5% days, each model against its own
+  quantile).
+
+## Caveats
+
+- 6-hourly sampling misses true peaks (true daily max is about 2.5 °C above the 6-hourly max at Ramstein).
+- A 25 km grid box against one sensor: only differences beyond each airport's normal gap are interpreted.
+- Heatwaves and storms hit many airports at once, so each category rests on roughly 20 to 150 independent weeks.
+- Deterministic runs only; no ensembles.
+- The AIGFS 2025 runs are a development version made after the fact and may overlap its training data.
+- Model versions change within the period (AIFS experimental to AIFS Single v1; AIGFS v1.0 to v1.1 on Jul 27, 2026).
+
+## Reproduce
+
+```
+pip install eccodes pandas numpy requests matplotlib pyarrow
+# Europe example (US: use scripts/10 with US networks, see stations/us_stations.csv)
+python3 scripts/10_pick_stations.py <dir with IEM network geojson> europe/candidates.csv
+python3 scripts/11_fetch_obs.py europe/candidates.csv europe/obs
+python3 scripts/13_obs_europe.py europe/obs europe/candidates.csv europe/obs_daily.csv
+for m in ifs aifs gfs graphcast aigfs aigfs_hc; do
+  python3 scripts/12_fetch_grid.py $m europe/candidates.csv europe/fc/fc_$m.csv 2024-03-01 2026-12-26 8
+done
+python3 scripts/14_score_europe.py europe/obs_daily.csv europe/obs_daily_stations.csv europe/fc europe/out europe/fig "European airports"
+python3 scripts/15_extreme_skill.py europe/out/european_pairs.parquet europe/out/extreme_skill.csv
+```
+Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts rebuild them from the public archives.
+
+## Data sources
+
+- ECMWF open data (IFS, AIFS), via the Google Cloud mirror `ecmwf-open-data`. Licensed CC BY 4.0, © ECMWF.
+- NOAA open data on AWS: `noaa-gfs-bdp-pds` (GFS) and `noaa-nws-graphcastgfs-pds` (GraphCast-GFS, AIGFS).
+- METARs from the Iowa Environmental Mesonet ASOS/METAR archive, Iowa State University.
+- Background: Zhang et al. (2026), Science Advances, doi:10.1126/sciadv.aec1433, which found older AI models
+  (GraphCast, Pangu, FuXi) did worse than ECMWF HRES on record-breaking extremes in 2018 and 2020.
