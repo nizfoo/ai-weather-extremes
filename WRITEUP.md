@@ -18,34 +18,15 @@ A 2026 Science Advances study (Zhang et al., doi:10.1126/sciadv.aec1433) found t
 | NOAA | GraphCast-GFS | GFS | Mar 2024 to May 2026, minus Dec 19 2025 to Feb 28 2026 |
 | NOAA | AIGFS | GFS | Apr 2026 to Dec 2026 |
 
-- **Forecasts:** 00Z runs at 1, 3 and 5 day leads, 0.25° grids, interpolated to ETAR from the four nearest grid points. All from public archives (ECMWF open data, NOAA open data on AWS).
-- **Observations:** ETAR METARs, cleaned of other stations’ reports that leak into the public feed.
+- **Forecasts:** 00Z runs at 1, 3 and 5 day leads, 0.25° grids, interpolated to each airport from the four nearest grid points. All from public archives (ECMWF open data, NOAA open data on AWS).
+- **Stations:** 178 European and 228 US airports, one per 2° box, plus a single-station pilot at ETAR.
+- **Observations:** METARs from the Iowa Environmental Mesonet, cleaned of other stations’ reports that leak into the public feed.
 - **Scoring times:** the AI models only output every 6 hours, so models and obs are both scored at 00, 06, 12 and 18Z. Max T is the highest of 06/12/18Z, min T the lowest of 00/06Z, wind the highest 10 m speed.
-- **Days:** the 15 hottest (7 heat events), 15 coldest (8 cold spells) and 15 windiest (14 events) days from Mar 2024 to Dec 2026, plus 75 random normal days. The hottest was Jun 27 2026, 39.7 °C.
+- **Days:** each airport’s own 10 hottest days, 10 coldest nights and 10 windiest hours from Mar 2024 to Dec 2026, compared with its normal days in the same months.
 
 ## How to read the numbers
 
 Every model has a fixed offset at a single station, because a 25 km grid box is not a runway. So the headline number is: AI error minus physics error on extreme days, minus the same gap on normal days. That cancels the station offset and the built-in tendency for any forecast to look too mild on days picked because they were extreme. Ranges are 90% bootstrap intervals over events.
-
-## Ramstein pilot findings
-
-| Extreme | Lead | AIFS minus IFS | GraphCast-GFS minus GFS | AIGFS minus GFS |
-| --- | --- | --- | --- | --- |
-| Hottest days, max T | day 1 | +0.2 °C (−0.3 to +0.6) | too few days | −0.1 °C (−0.6 to +0.4) |
-| Hottest days, max T | day 3 | +0.2 °C (−0.6 to +0.8) | too few days | −0.9 °C (−1.9 to −0.0) |
-| Hottest days, max T | day 5 | +0.3 °C (−0.5 to +1.3) | too few days | −1.8 °C (−3.8 to −0.6) |
-| Coldest nights, min T | day 1 | −0.5 °C (−0.9 to 0.0) | −2.5 °C (−2.9 to −2.1) | 2 days only |
-| Coldest nights, min T | day 3 | −0.8 °C (−1.3 to −0.0) | −2.4 °C (−3.4 to −1.5) | 2 days only |
-| Windiest hours | day 1 | 0.0 m/s (−0.1 to +0.2) | −0.6 m/s (−1.4 to +0.1) | −1.1 m/s (−2.3 to −0.2) |
-| Windiest hours | day 5 | −0.6 m/s (−1.6 to +0.3) | −0.8 m/s (−1.7 to +0.3) | −0.3 m/s (−1.8 to +1.3) |
-
-Below zero means the AI model ran colder or calmer than its physics partner, beyond their usual gap.
-
-1. **Heat, ECMWF:** AIFS and IFS miss the hottest days by the same amount. Both run 1.5 to 2 °C too cool on hot days, but they run about as cool on normal days too, so most of that is the station offset.
-2. **Heat, NOAA:** AIGFS ran cooler than GFS on the 2026 heatwaves, by about 1 °C at day 3 and 2 °C at day 5. The range excludes zero, but it rests on 5 events in one summer. GFS itself handled the heat well.
-3. **Cold nights:** every model is too warm on ETAR’s coldest nights, by 1 to 3.5 °C. The AI models are less wrong: AIFS beats IFS by about 0.5 to 0.8 °C, and GraphCast-GFS beats GFS by about 2.4 °C. GFS is the worst model on cold nights here.
-4. **Wind:** all models underforecast the windiest hours by 3.5 to 6 m/s. The AI models are calmer than physics, but mostly by the same amount every day. The extra miss on windy days is small and mostly within noise.
-5. **Normal days:** the AI models match or beat physics. AIFS has the lowest max T error of the five.
 
 ## Europe-wide check: 178 airports
 
@@ -65,13 +46,13 @@ Below zero means the first model ran colder or calmer than the second on extreme
 
 1. **AIFS holds up.** On heat it is within 0.15 °C of IFS at every lead. It is slightly warmer than IFS on cold nights (+0.1 to +0.2 °C) and slightly calmer on windy hours (−0.1 to −0.3 m/s). Those gaps are small next to the errors both share.
 2. **GraphCast-GFS shows the warning pattern.** It runs about 0.4 to 0.5 °C cooler than GFS on the hottest days, and the gap is larger on each airport’s top three days (−0.6 to −0.7 °C). It is 0.8 to 1.1 m/s calmer on the windiest hours at days 1 to 3. It does better than GFS on cold nights.
-3. **AIGFS does not repeat it.** Across Europe AIGFS matches GFS on heat and wind and is slightly better on cold nights. The Ramstein heat result for AIGFS was local. AIGFS has only May to Dec 2026 to judge it on (21 weeks of heat days).
+3. **AIGFS does not repeat it.** Across Europe AIGFS matches GFS on heat and wind and is slightly better on cold nights. The pilot station’s heat result for AIGFS was local. AIGFS has only May to Dec 2026 to judge it on (21 weeks of heat days).
 4. **Physics models differ more than AI vs physics.** GFS runs 0.8 to 0.9 °C warmer than IFS on cold nights and 0.7 to 1.0 m/s windier on windy hours. That is larger than any AI-versus-physics gap here.
 5. **The errors every model shares are much bigger.** All five run about 2 to 3 °C too cool on each airport’s hottest days, 1.6 to 3.8 °C too warm on its coldest nights and 2 to 6 m/s too calm on its windiest hours. Part of that is picking days because they were extreme, and part is a 25 km grid box against a single sensor.
 6. **When models forecast an extreme themselves**, at a 3-day lead: on its own 10 hottest forecasts per airport, GraphCast-GFS still came out 0.7 °C cooler than what happened, beyond its usual bias, so its heat forecasts are squashed toward normal. GFS went the other way, running 0.8 °C hot on its hottest forecasts. AIFS and IFS were close to their usual bias.
 7. **On all days**, AIFS has the smallest temperature errors of the five (3-day mean absolute error 1.53 °C for max T, 1.49 °C for min T); IFS has the smallest wind error.
 
-The Ramstein pilot’s finding that AIFS beat IFS on cold nights did not hold across Europe either.
+The single-station pilot’s finding that AIFS beat IFS on cold nights did not hold across Europe either.
 
 ## US check: 228 airports
 
@@ -120,14 +101,37 @@ Taken together: AI guidance is at least as good at saying an extreme day is comi
 
 NOAA overwrote the GraphCast-GFS files for 72 days, Dec 19, 2025 to Feb 28, 2026, with AIGFS output in Mar 2026. The paths and file names still say GraphCast. Anyone scoring GraphCast-GFS from the open archive over that winter is scoring AIGFS without knowing it. This analysis drops those days from GraphCast-GFS.
 
+## Appendix: single-station pilot (ETAR)
+
+The test started at one station, ETAR, with its 15 hottest days (7 heat events), 15 coldest nights (8 cold spells), 15 windiest days (14 events) and 75 random normal days. The hottest was Jun 27 2026, 39.7 °C. Two of its results did not hold across the 406 airports, so treat this section as the record of how the test began.
+
+
+| Extreme | Lead | AIFS minus IFS | GraphCast-GFS minus GFS | AIGFS minus GFS |
+| --- | --- | --- | --- | --- |
+| Hottest days, max T | day 1 | +0.2 °C (−0.3 to +0.6) | too few days | −0.1 °C (−0.6 to +0.4) |
+| Hottest days, max T | day 3 | +0.2 °C (−0.6 to +0.8) | too few days | −0.9 °C (−1.9 to −0.0) |
+| Hottest days, max T | day 5 | +0.3 °C (−0.5 to +1.3) | too few days | −1.8 °C (−3.8 to −0.6) |
+| Coldest nights, min T | day 1 | −0.5 °C (−0.9 to 0.0) | −2.5 °C (−2.9 to −2.1) | 2 days only |
+| Coldest nights, min T | day 3 | −0.8 °C (−1.3 to −0.0) | −2.4 °C (−3.4 to −1.5) | 2 days only |
+| Windiest hours | day 1 | 0.0 m/s (−0.1 to +0.2) | −0.6 m/s (−1.4 to +0.1) | −1.1 m/s (−2.3 to −0.2) |
+| Windiest hours | day 5 | −0.6 m/s (−1.6 to +0.3) | −0.8 m/s (−1.7 to +0.3) | −0.3 m/s (−1.8 to +1.3) |
+
+Below zero means the AI model ran colder or calmer than its physics partner, beyond their usual gap.
+
+1. **Heat, ECMWF:** AIFS and IFS miss the hottest days by the same amount. Both run 1.5 to 2 °C too cool on hot days, but they run about as cool on normal days too, so most of that is the station offset.
+2. **Heat, NOAA:** AIGFS ran cooler than GFS on the 2026 heatwaves, by about 1 °C at day 3 and 2 °C at day 5. The range excludes zero, but it rests on 5 events in one summer. GFS itself handled the heat well.
+3. **Cold nights:** every model is too warm on ETAR’s coldest nights, by 1 to 3.5 °C. The AI models are less wrong: AIFS beats IFS by about 0.5 to 0.8 °C, and GraphCast-GFS beats GFS by about 2.4 °C. GFS is the worst model on cold nights here.
+4. **Wind:** all models underforecast the windiest hours by 3.5 to 6 m/s. The AI models are calmer than physics, but mostly by the same amount every day. The extra miss on windy days is small and mostly within noise.
+5. **Normal days:** the AI models match or beat physics. AIFS has the lowest max T error of the five.
+
 ## Caveats
 
-- The Ramstein pilot rests on one station and about 30 events. The Europe check is the stronger evidence, though heatwaves and storms hit many airports at once, so it covers about 40 to 140 separate weeks per category, not 1,780 independent cases.
-- Scoring every 6 hours misses true peaks: the real daily max runs about 2.5 °C above the 6-hourly max. Both sides are sampled the same way, so comparisons hold, but absolute errors are not TAF-grade numbers.
+- The single-station pilot rests on one station and about 30 events. The Europe check is the stronger evidence, though heatwaves and storms hit many airports at once, so it covers about 40 to 140 separate weeks per category, not 1,780 independent cases.
+- Scoring every 6 hours misses true peaks: the real daily max runs about 2.5 °C above the 6-hourly max. Both sides are sampled the same way, so comparisons hold, but absolute errors understate the true daily extremes.
 - Model versions changed mid-period (AIFS experimental to AIFS Single v1; GraphCast-GFS to AIGFS).
 - Deterministic runs only, no ensembles. Thunderstorm gusts are out of scope for 6-hourly global output.
 - GraphCast-GFS had only 3 hot days in its archive window, so there is no heat verdict for it.
-- None of these days broke ETAR’s all-time records, so this tests “top 1% days”, not true record-breakers like the Science Advances study.
+- Each airport’s 10 most extreme days in under three years are roughly its top 1%, not necessarily all-time records like those in the Science Advances study.
 
 * The AIGFS 2025 test runs are a development version run after the fact. If NOAA’s fine-tuning data included 2025, those scores are optimistic. The operational AIGFS record also spans a version change (v1.0 to v1.1 on Jul 27, 2026).
 

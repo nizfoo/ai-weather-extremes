@@ -10,7 +10,7 @@ airport's own most extreme days, Mar 2024 to Dec 2026.
 | NOAA | GraphCast-GFS (Mar 2024 to May 2026) | GFS |
 | NOAA | AIGFS (operational from Apr 2026 in the archive; development test runs for Jan 2025 to Feb 2026) | GFS |
 
-Stations: a pilot at Ramstein Air Base (ETAR), then 178 European and 228 US airports (one per 2-degree box).
+Stations: 178 European and 228 US airports (one per 2-degree box), plus an initial single-station pilot (ETAR).
 
 ## Findings
 
@@ -60,7 +60,7 @@ This analysis drops those days from GraphCast-GFS.
 
 ## Caveats
 
-- 6-hourly sampling misses true peaks (true daily max is about 2.5 °C above the 6-hourly max at Ramstein).
+- 6-hourly sampling misses true peaks (at the pilot station, the true daily max averaged about 2.5 °C above the 6-hourly max).
 - A 25 km grid box against one sensor: only differences beyond each airport's normal gap are interpreted.
 - Heatwaves and storms hit many airports at once, so each category rests on roughly 20 to 150 independent weeks.
 - Deterministic runs only; no ensembles.
