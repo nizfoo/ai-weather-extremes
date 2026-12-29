@@ -119,6 +119,37 @@ Extreme-day gap beyond the normal-day gap, 3-day lead:
 
 Regional tables, coverage and caveats: [global_south/](global_south/README.md).
 
+## European windstorms: peak gusts
+
+Prompted by a Met Office preprint (EGUsphere egusphere-2026-8059, Dec 2026) that found GraphCast, Pangu and FastNet make 50 strong Atlantic storms too weak, this round scores storm winds against METAR peak gusts at 214 European airports. A storm hit is an airport-day at or above that airport’s 98th-percentile peak gust and at least 18 m/s; days with hits at 12 or more airports form 49 storm events (1,584 hits), 26 of them named by national services.
+
+10 m wind on storm hits, AI minus physics beyond the pair’s usual gap at that airport and month (90% range, resampling storms):
+
+| Pair | Day 1 | Day 3 | Day 5 |
+| --- | --- | --- | --- |
+| AIFS − IFS | −0.25 m/s (−0.34 to −0.16) | +0.01 (−0.15 to +0.16) | +0.06 (−0.20 to +0.30) |
+| AIGFS − GFS | +0.10 (−0.05 to +0.22) | +0.06 (−0.18 to +0.30) | +0.55 (+0.10 to +1.11) |
+| GraphCast-GFS − GFS | −1.69 (−1.89 to −1.46) | −1.25 (−1.48 to −0.99) | −0.89 (−1.36 to −0.34) |
+
+None of the AI models outputs a gust field (IFS and GFS do), so the correction maps each model’s daily highest 10 m wind onto the airport’s observed peak gusts, trained on the other storm seasons. Warning skill for gusts of 25 m/s (50 kt) or more, equitable threat score on the same airport-days:
+
+| | Day 1 | Day 3 | Day 5 |
+| --- | --- | --- | --- |
+| AIFS, stretched | 0.44 | 0.37 | 0.26 |
+| IFS gust field, raw | 0.36 | 0.27 | 0.18 |
+| IFS gust field, stretched | 0.46 | 0.35 | 0.21 |
+| AIGFS, stretched | 0.40 | 0.33 | 0.25 |
+| GFS gust field, raw | 0.29 | 0.22 | 0.14 |
+| GFS gust field, stretched | 0.36 | 0.28 | 0.20 |
+
+- Only GraphCast-GFS shows the preprint’s weakness; the AI models running operationally now do not.
+- Every model undersells storms: models show 57 to 94% of the observed jump in sustained wind, and the raw physics gust fields catch only about a third of 50 kt gusts at day 3.
+- Stretched AIFS catches 271 more 50 kt gust events than IFS’s raw gust field at day 3 and gives 326 more false alarms. Against IFS’s gust field also stretched, AIFS is behind at day 1, level at day 3 and ahead at day 5.
+- After stretching, storm gusts are still too low on average (AIFS −1.7, −2.3, −4.4 m/s at days 1, 3, 5); the biggest storms remain undersold by every model.
+- METAR gusts are snapshots at report times, AI models are sampled 6-hourly, days 2 and 4 were not tested, and IFS gusts are only in open data from Nov 2024.
+
+Details, per-storm table and scripts: [windstorms/](windstorms/README.md).
+
 ## Correcting the undersell
 
 A follow-up tests a simple fix: a quantile stretch that maps each model’s forecast anomalies onto the observed ones, learned from one small table per model. Scored on 203 airports and on days it never saw, it lifts the AI models’ warning skill for each airport’s top 5% heat, cold and wind days well past the raw physics models (AIFS at day 3: 0.43 to 0.57 on heat, 0.11 to 0.27 on wind, equitable threat score), at the cost of more false alarms and slightly larger errors on ordinary days. With both corrected, AIFS and GraphCast-GFS match or beat IFS and GFS; AIGFS trails GFS a little on heat. Details, the table and a script to apply it: [correction/](correction/README.md).
@@ -170,6 +201,7 @@ Below zero means the AI model ran colder or calmer than its physics partner, bey
 3. Ask NOAA to label which model each date in the GraphCast-GFS bucket holds.
 4. Done: a correction for the undersell, tested out of sample. See [correction/](correction/README.md).
 5. Done: the same test outside Europe and the US. See [global_south/](global_south/README.md).
+6. Done: European windstorm gusts and a gust correction. See [windstorms/](windstorms/README.md).
 
 ## Files
 

@@ -23,7 +23,8 @@ airport's own most extreme days, Mar 2024 to Dec 2026.
 | NOAA | AIGFS (operational from Apr 2026 in the archive; development test runs for Jan 2025 to Feb 2026) | GFS |
 
 Stations: 178 European and 228 US airports (one per 2-degree box), 460 airports in 83 countries outside Europe and the US
-([global_south/](global_south/README.md)), plus an initial single-station pilot (ETAR).
+([global_south/](global_south/README.md)), a windstorm gust test at 214 European airports
+([windstorms/](windstorms/README.md)), plus an initial single-station pilot (ETAR).
 
 ## Findings
 
@@ -52,10 +53,19 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
    (0.3 °C in Africa and Southeast Asia), so "AIFS matches IFS on heat" is a European result. GraphCast-GFS damping is
    mostly a mid-latitude problem. Every model catches far fewer of the extremes there than in Europe and the US, and
    many airports' records are too gappy to use. See [global_south/](global_south/README.md).
+9. **On European windstorms, only GraphCast-GFS runs weak, and stretched AI beats the physics gust forecasts.**
+   Across 49 storms since Mar 2024 (1,584 airport storm hits, including Darragh, Éowyn, Amy, Goretti and Austen),
+   GraphCast-GFS's 10 m wind ran 1.7 / 1.2 / 0.9 m/s below GFS at day 1 / 3 / 5 beyond their usual gap; AIFS matched IFS
+   (0.25 m/s weaker at day 1 only) and AIGFS matched GFS. No AI model outputs a gust field, so raw AI output cannot warn
+   of gusts at all; stretched onto each airport's observed peak gusts, with every storm season held out in turn, AIFS
+   beats IFS's own gust field for gusts of 25 m/s (50 kt) or more (ETS 0.37 vs 0.27 at day 3) and AIGFS beats GFS's
+   (0.33 vs 0.22), at the cost of more false alarms. The biggest storms stay too weak in every model.
+   See [windstorms/](windstorms/README.md).
 
 ![Europe](figures/europe/headline.png)
 ![US](figures/us/headline.png)
 ![Outside Europe and the US, by region](global_south/figures/gs_vs_europe_us_day3.png)
+![European windstorms: AI vs physics on storm winds, and gust warning skill](windstorms/figures/windstorm_summary.png)
 
 ## Note on NOAA's GraphCast-GFS archive
 
@@ -119,6 +129,7 @@ Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts r
 ## Data sources
 
 - ECMWF open data (IFS, AIFS), via the Google Cloud mirror `ecmwf-open-data`. Licensed CC BY 4.0, © ECMWF.
+- ECMWF open data's AWS copy `ecmwf-forecasts` for AIFS runs missing from the Google mirror (windstorm test).
 - NOAA open data on AWS: `noaa-gfs-bdp-pds` (GFS) and `noaa-nws-graphcastgfs-pds` (GraphCast-GFS, AIGFS).
 - METARs from the Iowa Environmental Mesonet ASOS/METAR archive, Iowa State University.
 - Background: Zhang et al. (2026), Science Advances, doi:10.1126/sciadv.aec1433, which found older AI models
@@ -131,7 +142,7 @@ If you use the results or code, please cite this repository (GitHub's "Cite this
 
 ## License
 
-Code in `scripts/`, `correction/scripts/` and `global_south/scripts/` is under the [MIT License](LICENSE). The write-up, figures, result tables and station lists are
+Code in `scripts/`, `correction/scripts/`, `global_south/scripts/` and `windstorms/scripts/` is under the [MIT License](LICENSE). The write-up, figures, result tables and station lists are
 under [CC BY 4.0](LICENSE-CONTENT.md): free to use and adapt with credit. Results derived from ECMWF open data
 carry ECMWF's CC BY 4.0 attribution ("Contains modified ECMWF data"); please also credit NOAA and the Iowa
 Environmental Mesonet as listed above.
