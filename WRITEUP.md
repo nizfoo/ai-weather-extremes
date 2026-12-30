@@ -150,6 +150,28 @@ None of the AI models outputs a gust field (IFS and GFS do), so the correction m
 
 Details, per-storm table and scripts: [windstorms/](windstorms/README.md).
 
+## Contrail humidity at cruise level
+
+Persistent contrails form only in air that is supersaturated with respect to ice (ice relative humidity, RHi, of 100% or more) and cold enough. A 2026 review of contrail prediction (Zhu et al., ACP 26, 18261-18299) says the coupling of AI weather models to contrail work still needs evaluation, and I found no published check of AI models on this. This round scores humidity at 200, 250 and 300 hPa against 81 European radiosonde stations (NOAA IGRA v2, 00 and 12 UTC, Jan 2025 to Dec 2026). RHi is computed the same way from each model's specific humidity and temperature. The sondes report ice-supersaturated air in 8.4% of cases.
+
+Ice-supersaturation skill, equitable threat score, each model on all of its own cases:
+
+| | Calls ISSR (day 1 / 3 / 5) | Face value, RHi ≥ 100% | Calibrated threshold, held-out months |
+| --- | --- | --- | --- |
+| IFS | 11.1 / 11.2 / 11.3% | 0.21 / 0.14 / 0.09 | 0.19 / 0.13 / 0.08 |
+| AIFS | 3.4 / 1.4 / 0.9% | 0.10 / 0.04 / 0.02 | 0.21 / 0.17 / 0.12 |
+| GFS | 0.001% | 0.00 / 0.00 / 0.00 | 0.19 / 0.13 / 0.08 |
+| AIGFS | 4.2 / 3.8 / 3.7% | 0.10 / 0.07 / 0.05 | 0.17 / 0.12 / 0.09 |
+| GraphCast-GFS (2025) | 3.0 / 1.9 / 1.7% | 0.07 / 0.04 / 0.02 | 0.19 / 0.16 / 0.11 |
+
+- GFS humidity at these levels stops at saturation over ice, so it never forecasts ice supersaturation.
+- AIFS smooths humidity toward the middle and rarely goes over saturation, worse with lead time: the same undersell as on heat, cold and wind. It still places humid air better than IFS (mean absolute RHi error 12.6 / 15.4 / 19.4 vs 12.8 / 17.4 / 22.8 points), so with its threshold lowered to about 97 / 94 / 92% it is the best ISSR forecaster tested; on paired cases it beats IFS by 0.02 / 0.04 / 0.04 (90% ranges above zero).
+- Calibrated GraphCast-GFS beats GFS at days 3 and 5; calibrated AIGFS is slightly behind GFS at day 1 and level after.
+- AIGFS sometimes outputs impossible humidity: above 160% RHi in about 0.05% of cases, up to 781%, mostly in the 2025 test runs.
+- Radiosondes read dry at cruise-level temperatures and code dew point coarsely, so the calibrated thresholds would need re-fitting against aircraft humidity. The ranking holds with the sonde threshold dropped to 95%, for air at −40 °C or colder, and for both AIFS versions.
+
+Details and scripts: [contrails/](contrails/README.md).
+
 ## Correcting the undersell
 
 A follow-up tests a simple fix: a quantile stretch that maps each model’s forecast anomalies onto the observed ones, learned from one small table per model. Scored on 203 airports and on days it never saw, it lifts the AI models’ warning skill for each airport’s top 5% heat, cold and wind days well past the raw physics models (AIFS at day 3: 0.43 to 0.57 on heat, 0.11 to 0.27 on wind, equitable threat score), at the cost of more false alarms and slightly larger errors on ordinary days. With both corrected, AIFS and GraphCast-GFS match or beat IFS and GFS; AIGFS trails GFS a little on heat. Details, the table and a script to apply it: [correction/](correction/README.md).
@@ -202,7 +224,8 @@ Below zero means the AI model ran colder or calmer than its physics partner, bey
 4. Done: a correction for the undersell, tested out of sample. See [correction/](correction/README.md).
 5. Done: the same test outside Europe and the US. See [global_south/](global_south/README.md).
 6. Done: European windstorm gusts and a gust correction. See [windstorms/](windstorms/README.md).
+7. Done: cruise-level humidity for contrail avoidance. See [contrails/](contrails/README.md). Next there: calibrate against IAGOS aircraft humidity instead of radiosondes.
 
 ## Files
 
-Scripts are in `scripts/`, result tables in `results/`, figures in `figures/` and station lists in `stations/`. See README.md to reproduce. Observations come from the Iowa Environmental Mesonet METAR archive; forecasts from ECMWF open data and NOAA open data on AWS.
+Scripts are in `scripts/`, result tables in `results/`, figures in `figures/` and station lists in `stations/`. See README.md to reproduce. Observations come from the Iowa Environmental Mesonet METAR archive (and NOAA IGRA radiosondes for the contrail test); forecasts from ECMWF open data and NOAA open data on AWS.

@@ -24,7 +24,8 @@ airport's own most extreme days, Mar 2024 to Dec 2026.
 
 Stations: 178 European and 228 US airports (one per 2-degree box), 460 airports in 83 countries outside Europe and the US
 ([global_south/](global_south/README.md)), a windstorm gust test at 214 European airports
-([windstorms/](windstorms/README.md)), plus an initial single-station pilot (ETAR).
+([windstorms/](windstorms/README.md)), a cruise-level humidity test for contrail avoidance against 81 European radiosonde
+stations ([contrails/](contrails/README.md)), plus an initial single-station pilot (ETAR).
 
 ## Findings
 
@@ -61,11 +62,21 @@ Full write-up with tables: [WRITEUP.md](WRITEUP.md).
    beats IFS's own gust field for gusts of 25 m/s (50 kt) or more (ETS 0.37 vs 0.27 at day 3) and AIGFS beats GFS's
    (0.33 vs 0.22), at the cost of more false alarms. The biggest storms stay too weak in every model.
    See [windstorms/](windstorms/README.md).
+10. **For contrail avoidance, AI humidity at cruise level is unusable as is but the best of the five once calibrated.**
+   Against 81 European radiosonde stations at 200-300 hPa (Jan 2025 to Dec 2026), the sondes report ice-supersaturated
+   air in 8.4% of cases. GFS never forecasts it (its humidity stops at 100% over ice). AIFS calls it only 3.4 / 1.4 / 0.9%
+   of the time at day 1 / 3 / 5 and catches 16 / 5 / 3% of it, the same undersell as on heat, cold and wind; GraphCast-GFS
+   does the same. IFS, the only model usable as is, catches 48 / 38 / 29% (ETS 0.21 / 0.14 / 0.09). With each model's
+   supersaturation threshold calibrated out of sample (AIFS about 97 / 94 / 92% ice humidity), AIFS beats IFS
+   (ETS 0.21 / 0.17 / 0.12 vs 0.19 / 0.13 / 0.08). AIGFS sometimes outputs impossible humidity (above 160% over ice in
+   about 0.05% of cases). This appears to be the first published check of AI weather models on cruise-level humidity.
+   See [contrails/](contrails/README.md).
 
 ![Europe](figures/europe/headline.png)
 ![US](figures/us/headline.png)
 ![Outside Europe and the US, by region](global_south/figures/gs_vs_europe_us_day3.png)
 ![European windstorms: AI vs physics on storm winds, and gust warning skill](windstorms/figures/windstorm_summary.png)
+![Contrail humidity: what each model forecasts at cruise level, and ice-supersaturation skill](contrails/figures/contrail_humidity.png)
 
 ## Note on NOAA's GraphCast-GFS archive
 
@@ -132,6 +143,7 @@ Raw forecast extracts (about 1 GB per region) are not in the repo; the scripts r
 - ECMWF open data's AWS copy `ecmwf-forecasts` for AIFS runs missing from the Google mirror (windstorm test).
 - NOAA open data on AWS: `noaa-gfs-bdp-pds` (GFS) and `noaa-nws-graphcastgfs-pds` (GraphCast-GFS, AIGFS).
 - METARs from the Iowa Environmental Mesonet ASOS/METAR archive, Iowa State University.
+- Radiosondes from NOAA NCEI's Integrated Global Radiosonde Archive (IGRA) v2 (contrail humidity test).
 - Background: Zhang et al. (2026), Science Advances, doi:10.1126/sciadv.aec1433, which found older AI models
   (GraphCast, Pangu, FuXi) did worse than ECMWF HRES on record-breaking extremes in 2018 and 2020.
 
